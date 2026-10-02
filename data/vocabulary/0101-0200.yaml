@@ -1,0 +1,1305 @@
+# Spanish From Zero · canonical vocabulary, positions 101–200.
+# Field reference: docs/DATA.md. `id` is stable and never reused; `position` is the teaching order.
+- id: sfz-0101
+  position: 101
+  headword: se
+  pos: pronoun
+  meaning: "himself, herself, itself, yourself (formal), themselves"
+  example: "¿Cómo se llama?"
+  target: "se"
+  translation: "What's his name?"
+  source: tatoeba:461028
+  translation_source: tatoeba:1886702
+  forms: "me llamo · te llamas · se llama · nos llamamos · se llaman"
+  resolve: {llama: llamarse}
+  usage: "se is the reflexive pronoun for él, ella, usted, ellos and ustedes. ¿Cómo se llama? can mean his, her or your (formal) name. ¿Cómo se dice…? = How do you say…?"
+  tags: [pronoun, reflexive]
+- id: sfz-0102
+  position: 102
+  headword: su
+  pos: determiner
+  meaning: "your (formal); his, her, its, their"
+  example: "Está usted en su casa."
+  target: "su"
+  translation: "Make yourself at home."
+  source: tatoeba:3087
+  translation_source: tatoeba:2378
+  forms: "su (one thing) · sus (several things): sus amigos"
+  usage: "su can mean his, her, its, their or your (usted, ustedes); context decides. Literally “You are in your house”, a warm welcome."
+  tags: [function-word]
+- id: sfz-0103
+  position: 103
+  headword: si
+  pos: conjunction
+  meaning: "if"
+  example: "Hazme saber si hay algo que yo pueda hacer."
+  target: "si"
+  translation: "Let me know if there's anything I can do."
+  source: tatoeba:2720
+  translation_source: tatoeba:512945
+  resolve: {hay: hay}
+  usage: "No accent: si = if. With an accent, sí = yes. Also “whether”: No sé si viene."
+  tags: [function-word]
+- id: sfz-0104
+  position: 104
+  headword: cuánto
+  pos: adverb
+  meaning: "how much"
+  example: "¿Cuánto es?"
+  target: "Cuánto"
+  translation: "How much is it?"
+  source: tatoeba:988375
+  translation_source: tatoeba:2418
+  forms: "cuánto, cuánta (how much) · cuántos, cuántas (how many)"
+  usage: "Before a noun it agrees with it: ¿Cuánto dinero? ¿Cuántos años? ¿Cuánto es? is the standard way to ask a price."
+  tags: [question, money]
+- id: sfz-0105
+  position: 105
+  headword: como
+  pos: conjunction
+  meaning: "like, as"
+  example: "Habla como su papá."
+  target: "como"
+  translation: "He talks like his dad."
+  source: authored
+  translation_source: authored
+  usage: "No accent: como = like, as. With an accent, cómo asks how. como is also “I eat” (from comer); context tells you which."
+  resolve: {como: como}
+  tags: [function-word]
+- id: sfz-0106
+  position: 106
+  headword: le
+  pos: pronoun
+  meaning: "to him, to her, to you (formal)"
+  example: "¿Le gusta el café?"
+  target: "Le"
+  translation: "Do you like the coffee?"
+  source: authored
+  translation_source: authored
+  forms: "le (to him, her, you formal) · les (to them, to you all)"
+  usage: "With gustar, le shows who likes it: Le gusta = he/she likes it, or you (usted) like it. Add a él, a ella or a usted to be clear."
+  tags: [pronoun]
+- id: sfz-0107
+  position: 107
+  headword: nos
+  pos: pronoun
+  meaning: "us, to us, ourselves"
+  example: "Nos vemos mañana."
+  target: "Nos"
+  translation: "See you tomorrow."
+  source: tatoeba:2216149
+  translation_source: authored
+  usage: "Literally “we see each other”. nos goes before a conjugated verb and means us, to us or each other: ¿Nos das agua?"
+  tags: [pronoun]
+- id: sfz-0108
+  position: 108
+  headword: otro
+  pos: determiner
+  meaning: "another; other"
+  example: "Otro café, por favor."
+  target: "Otro"
+  translation: "Another coffee, please."
+  source: tatoeba:1713852
+  translation_source: tatoeba:3757248
+  forms: "otro, otra · otros, otras"
+  usage: "Never put un before otro: otro café, not “un otro café”. otra vez = again."
+  tags: [function-word, description]
+- id: sfz-0109
+  position: 109
+  headword: cosa
+  pos: noun
+  gender: f
+  display: "la cosa"
+  meaning: "thing"
+  example: "Tengo muchas cosas que hacer."
+  target: "cosas"
+  translation: "I have many things to do."
+  source: tatoeba:751828
+  translation_source: tatoeba:254047
+  usage: "tener que + infinitive = to have to; tener cosas que hacer = to have things to do. otra cosa = something else."
+  tags: [function-word]
+- id: sfz-0110
+  position: 110
+  headword: cuando
+  pos: conjunction
+  meaning: "when"
+  example: "Lo haremos cuando tengamos tiempo."
+  target: "cuando"
+  translation: "We'll do it when we have time."
+  source: tatoeba:503196
+  translation_source: tatoeba:707383
+  usage: "No accent when it joins two ideas; cuándo with an accent asks a question. About the future, the next verb is subjunctive: cuando tengamos."
+  tags: [function-word, time]
+- id: sfz-0111
+  position: 111
+  headword: pasar
+  pos: verb
+  meaning: "to happen"
+  example: "¿Qué pasa?"
+  target: "pasa"
+  translation: "What's going on?"
+  source: tatoeba:461060
+  translation_source: tatoeba:25125
+  forms: "paso (I pass) · pasas · pasa · pasamos · pasan · past: pasó (it happened)"
+  usage: "Also to pass, to come in and to spend time: ¡Pasa! = Come in! Pasamos el día en casa. ¿Qué pasó? = What happened?"
+  tags: [core-verb]
+- id: sfz-0112
+  position: 112
+  headword: ese
+  pos: determiner
+  meaning: "that"
+  example: "¿Quién es ese hombre?"
+  target: "ese"
+  translation: "Who is that man?"
+  source: tatoeba:562144
+  translation_source: tatoeba:67951
+  forms: "ese, esa (that) · esos, esas (those)"
+  usage: "ese goes before a noun: ese hombre, esa casa. For an idea or unnamed thing use eso: ¿Qué es eso?"
+  tags: [function-word]
+- id: sfz-0113
+  position: 113
+  headword: vez
+  pos: noun
+  gender: f
+  display: "la vez"
+  meaning: "time (occasion)"
+  example: "No pasará otra vez."
+  target: "vez"
+  translation: "It won't happen again."
+  source: tatoeba:1704819
+  translation_source: tatoeba:1702534
+  forms: "una vez (once) · dos veces (twice) · a veces (sometimes)"
+  usage: "vez counts occasions; time as an amount is tiempo. Plural veces: the z becomes c."
+  tags: [time]
+- id: sfz-0114
+  position: 114
+  headword: cuándo
+  pos: adverb
+  meaning: "when (in questions)"
+  example: "¿Cuándo comemos?"
+  target: "Cuándo"
+  translation: "When are we eating?"
+  source: tatoeba:7984971
+  translation_source: adapted from tatoeba:268727
+  usage: "With an accent in direct and indirect questions: No sé cuándo. Without an accent, cuando just links ideas: when."
+  tags: [question, time]
+- id: sfz-0115
+  position: 115
+  headword: así
+  pos: adverb
+  meaning: "like this, like that"
+  example: "No puedo vivir así."
+  target: "así"
+  translation: "I can't live like this."
+  source: tatoeba:2521
+  translation_source: adapted from tatoeba:1315
+  usage: "Así es = That's right. Así, así = so-so. Stress the end: a-SÍ."
+  tags: [function-word]
+- id: sfz-0116
+  position: 116
+  headword: creer
+  pos: verb
+  meaning: "to think, to believe"
+  example: "¿Con quién crees que vive ella?"
+  target: "crees"
+  translation: "Who do you think she lives with?"
+  source: tatoeba:1115594
+  translation_source: tatoeba:315732
+  forms: "creo (I think) · crees · cree · creemos · creen · past: creyó"
+  usage: "Creo que sí = I think so. Creo que no = I don't think so. creer en = to believe in."
+  tags: [core-verb]
+- id: sfz-0117
+  position: 117
+  headword: año
+  pos: noun
+  gender: m
+  display: "el año"
+  meaning: "year"
+  example: "¿Cuántos años tiene Tony?"
+  target: "años"
+  translation: "How old is Tony?"
+  source: tatoeba:451626
+  translation_source: tatoeba:37696
+  usage: "Age uses tener: Tengo veinte años = I'm twenty. Keep the ñ: ano is a different (anatomical) word."
+  tags: [time]
+- id: sfz-0118
+  position: 118
+  headword: dejar
+  pos: verb
+  meaning: "to let, to allow; to leave (something)"
+  example: "Vive y deja vivir."
+  target: "deja"
+  translation: "Live and let live."
+  source: tatoeba:505660
+  translation_source: tatoeba:239913
+  forms: "dejo (I leave, let) · dejas · deja · dejamos · dejan"
+  usage: "dejar = to let, or to leave something or someone behind. ¡Déjame! = Let me (be)! dejar de + infinitive = to stop doing."
+  tags: [everyday-verb]
+- id: sfz-0119
+  position: 119
+  headword: nuestro
+  pos: determiner
+  meaning: "our"
+  example: "Esta es nuestra casa."
+  target: "nuestra"
+  translation: "This is our home."
+  source: tatoeba:2840746
+  translation_source: tatoeba:2648743
+  forms: "nuestro, nuestra · nuestros, nuestras"
+  usage: "Unlike mi and su, nuestro agrees in gender with the thing owned: nuestra casa, nuestro dinero."
+  tags: [function-word]
+- id: sfz-0120
+  position: 120
+  headword: sin
+  pos: preposition
+  meaning: "without"
+  example: "Mucho tiempo sin vernos."
+  target: "sin"
+  translation: "Long time, no see."
+  source: tatoeba:1167161
+  translation_source: tatoeba:417003
+  usage: "sin + infinitive = without doing: sin hablar. Café sin azúcar = coffee without sugar."
+  tags: [function-word]
+- id: sfz-0121
+  position: 121
+  headword: solo
+  pos: adverb
+  meaning: "only, just"
+  example: "Solo quiero hablar."
+  target: "Solo"
+  translation: "I just want to talk."
+  source: tatoeba:2114498
+  translation_source: tatoeba:1887451
+  usage: "As an adjective, solo means alone and agrees: Vive solo, Está sola. Older texts write the adverb with an accent: sólo."
+  tags: [function-word]
+- id: sfz-0122
+  position: 122
+  headword: mismo
+  pos: adjective
+  meaning: "-self (yourself, himself…); same"
+  example: "¿Por qué no lo haces tú mismo?"
+  target: "mismo"
+  translation: "Why don't you do it yourself?"
+  source: tatoeba:454973
+  translation_source: adapted from tatoeba:54459
+  forms: "mismo, misma · mismos, mismas"
+  usage: "After a pronoun it means -self: yo mismo, ella misma. Before a noun it means same: el mismo día. ahora mismo = right now."
+  tags: [function-word, description]
+- id: sfz-0123
+  position: 123
+  headword: deber
+  pos: verb
+  meaning: "should, ought to; must"
+  example: "Lo deberías dejar para mañana."
+  target: "deberías"
+  translation: "You should leave it for tomorrow."
+  source: tatoeba:1713387
+  translation_source: tatoeba:42612
+  forms: "debo (I must) · debes · debe · debemos · deben · debería (I/he/she should) · deberías (you should)"
+  usage: "deber + infinitive = must, should; the debería forms give softer advice. With a noun it means to owe: Te debo dinero."
+  tags: [core-verb]
+- id: sfz-0124
+  position: 124
+  headword: pensar
+  pos: verb
+  meaning: "to think"
+  example: "¿Piensas lo mismo que yo?"
+  target: "Piensas"
+  translation: "Are you thinking the same thing I am?"
+  source: tatoeba:1136150
+  translation_source: tatoeba:1334582
+  forms: "pienso (I think) · piensas · piensa · pensamos · piensan"
+  usage: "Stem change e → ie when stressed: pienso, but pensamos. pensar en = to think about: Pienso en ti."
+  tags: [core-verb]
+- id: sfz-0125
+  position: 125
+  headword: sobre
+  pos: preposition
+  meaning: "about"
+  example: "Ellos hablan sobre nosotros."
+  target: "sobre"
+  translation: "They're talking about us."
+  source: tatoeba:1697820
+  translation_source: adapted from tatoeba:1697614
+  usage: "sobre also means on (top of): sobre la mesa. As a noun, el sobre = envelope."
+  tags: [function-word]
+- id: sfz-0126
+  position: 126
+  headword: venir
+  pos: verb
+  meaning: "to come"
+  example: "¿Vienes aquí todos los días?"
+  target: "Vienes"
+  translation: "Do you come here every day?"
+  source: tatoeba:457869
+  translation_source: tatoeba:457633
+  forms: "vengo (I come) · vienes · viene · venimos · vienen · ¡ven! (come!) · past: vine, vino"
+  usage: "venir is movement towards the speaker; ir is away. Answer ¿Vienes? with Sí, voy (Yes, I'm coming)."
+  tags: [core-verb, movement]
+- id: sfz-0127
+  position: 127
+  headword: llamar
+  pos: verb
+  meaning: "to call (phone)"
+  example: "Te llamo mañana."
+  target: "llamo"
+  translation: "I'll call you tomorrow."
+  source: tatoeba:9820548
+  translation_source: tatoeba:2546709
+  forms: "llamo (I call) · llamas · llama · llamamos · llaman · ¡llámame! (call me!)"
+  usage: "The present often states a near plan: Te llamo mañana. Compare llamarse: Me llamo Ana = My name is Ana."
+  tags: [communication, everyday-verb]
+- id: sfz-0128
+  position: 128
+  headword: volver
+  pos: verb
+  meaning: "to come back, to return"
+  example: "No sé cuándo volverá."
+  target: "volverá"
+  translation: "I don't know when he'll come back."
+  source: tatoeba:452975
+  translation_source: tatoeba:282931
+  forms: "vuelvo (I come back) · vuelves · vuelve · volvemos · vuelven"
+  usage: "Stem change o → ue: vuelvo, but volvemos. volver a + infinitive = to do again: Volví a llamar."
+  tags: [movement, everyday-verb]
+- id: sfz-0129
+  position: 129
+  headword: nuevo
+  pos: adjective
+  meaning: "new"
+  example: "¿Eres nuevo aquí?"
+  target: "nuevo"
+  translation: "Are you new here?"
+  source: tatoeba:580845
+  translation_source: tatoeba:502232
+  forms: "nuevo, nueva · nuevos, nuevas"
+  usage: "de nuevo = again. ¿Qué hay de nuevo? = What's new? Before a noun it can mean another: un nuevo trabajo."
+  tags: [description]
+- id: sfz-0130
+  position: 130
+  headword: encontrar
+  pos: verb
+  meaning: "to find"
+  example: "¡Lo encontré!"
+  target: "encontré"
+  translation: "I found it!"
+  source: tatoeba:1198052
+  translation_source: tatoeba:1057970
+  forms: "encuentro (I find) · encuentras · encuentra · encontramos · encuentran · past: encontré, encontró"
+  usage: "Stem change o → ue in the present: No encuentro mi celular. encontrarse con = to run into someone."
+  tags: [everyday-verb]
+- id: sfz-0131
+  position: 131
+  headword: esperar
+  pos: verb
+  meaning: "to wait"
+  example: "Esperemos aquí."
+  target: "Esperemos"
+  translation: "Let's wait here."
+  source: tatoeba:1713631
+  translation_source: tatoeba:1418699
+  forms: "espero (I wait; I hope) · esperas · espera · esperamos · esperan · esperemos (let's wait)"
+  usage: "One verb for wait, hope and expect: Espero que sí = I hope so. Wait for someone needs no por: Espérame."
+  tags: [everyday-verb]
+- id: sfz-0132
+  position: 132
+  headword: hasta
+  pos: preposition
+  meaning: "until"
+  example: "Hasta mañana."
+  target: "Hasta"
+  translation: "See you tomorrow."
+  source: tatoeba:497587
+  translation_source: tatoeba:497969
+  usage: "Goodbyes: hasta luego (see you later), hasta pronto (see you soon). hasta can also mean even: Hasta mi mamá sabe."
+  tags: [function-word, greetings]
+- id: sfz-0133
+  position: 133
+  headword: tan
+  pos: adverb
+  meaning: "so, as (before an adjective or adverb)"
+  example: "¿Qué tan grande es tu casa?"
+  target: "tan"
+  translation: "How big is your house?"
+  source: tatoeba:1699299
+  translation_source: tatoeba:1699204
+  usage: "tan + adjective = so: ¡Es tan grande! tan… como = as… as. With a noun or verb use tanto."
+  region: "¿Qué tan…? (how…?) is everyday Latin American usage; Spain prefers ¿Cómo de grande…?"
+  tags: [function-word, description]
+- id: sfz-0134
+  position: 134
+  headword: poner
+  pos: verb
+  meaning: "to put"
+  example: "Ponlo aquí."
+  target: "Ponlo"
+  translation: "Put it here."
+  source: tatoeba:13878961
+  translation_source: tatoeba:6805368
+  forms: "pongo (I put) · pones · pone · ponemos · ponen · ¡pon! (put!) · past: puse, puso"
+  usage: "Irregular yo form pongo and short command pon. ponerse = to put on (clothes) or to become: Se puso triste."
+  tags: [core-verb]
+- id: sfz-0135
+  position: 135
+  headword: llevar
+  pos: verb
+  meaning: "to take (someone somewhere), to give a ride"
+  example: "¿Te llevo?"
+  target: "llevo"
+  translation: "Can I give you a ride?"
+  source: tatoeba:855997
+  translation_source: tatoeba:265475
+  forms: "llevo (I take, carry) · llevas · lleva · llevamos · llevan"
+  usage: "llevar is to take or carry something with you, and also to wear: Lleva lentes. For taking a bus or a pill, use tomar."
+  tags: [everyday-verb, movement]
+- id: sfz-0136
+  position: 136
+  headword: salir
+  pos: verb
+  meaning: "to go out, to leave"
+  example: "Él salió a comer."
+  target: "salió"
+  translation: "He went out to eat."
+  source: tatoeba:1131307
+  translation_source: tatoeba:507997
+  forms: "salgo (I go out) · sales · sale · salimos · salen · ¡sal! (get out!) · past: salí, salió"
+  usage: "Leave a place takes de: salir de casa. salir con alguien = to go out with (date) someone."
+  tags: [movement, everyday-verb]
+- id: sfz-0137
+  position: 137
+  headword: vida
+  pos: noun
+  gender: f
+  display: "la vida"
+  meaning: "life"
+  example: "Así es la vida."
+  target: "vida"
+  translation: "That's life."
+  source: tatoeba:2017007
+  translation_source: tatoeba:515472
+  usage: "mi vida is a common term of endearment, like “darling”. ¿Qué es de tu vida? = What have you been up to?"
+  tags: [people]
+- id: sfz-0138
+  position: 138
+  headword: alguno
+  pos: determiner
+  meaning: "some; one (algún día = someday)"
+  example: "Algún día voy a ir a México."
+  target: "Algún"
+  translation: "Someday I'm going to go to Mexico."
+  source: authored
+  translation_source: authored
+  forms: "algún (before a masculine noun) · alguna · algunos, algunas (some, a few)"
+  usage: "alguno shortens to algún before a masculine noun: algún día. ir a + infinitive = going to do."
+  tags: [function-word]
+- id: sfz-0139
+  position: 139
+  headword: llegar
+  pos: verb
+  meaning: "to arrive, to come"
+  example: "Esperamos, pero él no llegó."
+  target: "llegó"
+  translation: "We waited, but he didn't come."
+  source: tatoeba:1694360
+  translation_source: tatoeba:3764900
+  forms: "llego (I arrive) · llegas · llega · llegamos · llegan · past: llegué, llegó"
+  usage: "Arrive at a place takes a, not en: Llegamos a casa. llegar tarde = to be late."
+  tags: [movement, everyday-verb]
+- id: sfz-0140
+  position: 140
+  headword: seguir
+  pos: verb
+  meaning: "to keep (doing), to go on"
+  example: "Ella siguió trabajando."
+  target: "siguió"
+  translation: "She kept on working."
+  source: tatoeba:491152
+  translation_source: tatoeba:388558
+  forms: "sigo (I follow, keep on) · sigues · sigue · seguimos · siguen · past: siguió"
+  usage: "seguir + -ando/-iendo = to keep doing. It also means to follow: Sígueme. The u after g is silent: SEE-go."
+  tags: [core-verb]
+- id: sfz-0141
+  position: 141
+  headword: parecer
+  pos: verb
+  meaning: "to seem, to look (like)"
+  example: "Esto no es lo que parece."
+  target: "parece"
+  translation: "This isn't what it looks like."
+  source: tatoeba:1695139
+  translation_source: tatoeba:1693886
+  forms: "parezco (I seem) · pareces · parece · parecemos · parecen"
+  usage: "Works like gustar for opinions: ¿Qué te parece? = What do you think? Me parece bien = Sounds good to me."
+  tags: [core-verb]
+- id: sfz-0142
+  position: 142
+  headword: haber
+  pos: verb
+  meaning: "to have (done) — helper verb"
+  example: "¿Qué ha pasado?"
+  target: "ha"
+  translation: "What happened?"
+  source: tatoeba:477219
+  translation_source: tatoeba:375822
+  forms: "he (I have) · has · ha · hemos · han + -ado/-ido: he comido, ha pasado"
+  usage: "haber only builds tenses; for possession use tener. Its impersonal form hay means there is/are."
+  region: "Mexicans often prefer the simple past for recent events: ¿Qué pasó? Spain uses ¿Qué ha pasado? more."
+  tags: [core-verb]
+- id: sfz-0143
+  position: 143
+  headword: tomar
+  pos: verb
+  meaning: "to drink; to take"
+  example: "¿Quieres tomar algo?"
+  target: "tomar"
+  translation: "Do you want to drink something?"
+  source: tatoeba:434721
+  translation_source: tatoeba:5036637
+  forms: "tomo (I take, drink) · tomas · toma · tomamos · toman"
+  usage: "In Latin America tomar is the everyday verb for drinking: tomar café, tomar agua. Also take a bus, a photo or a pill. ¡Toma! = Here you go!"
+  tags: [food-drink, everyday-verb]
+- id: sfz-0144
+  position: 144
+  headword: quedarse
+  pos: verb
+  meaning: "to stay"
+  example: "Lo siento, no puedo quedarme mucho tiempo."
+  target: "quedarme"
+  translation: "I'm sorry, I can't stay long."
+  source: tatoeba:2733
+  translation_source: tatoeba:1541
+  forms: "me quedo (I stay) · te quedas · se queda · nos quedamos · se quedan · ¡quédate! (stay!)"
+  usage: "The pronoun matches the subject and attaches to an infinitive: quedarme, quedarte. Without se, quedar means to be left: No queda café."
+  tags: [reflexive, everyday-verb]
+- id: sfz-0145
+  position: 145
+  headword: necesitar
+  pos: verb
+  meaning: "to need"
+  example: "¿Qué necesitas?"
+  target: "necesitas"
+  translation: "What do you need?"
+  source: tatoeba:464547
+  translation_source: tatoeba:464546
+  forms: "necesito (I need) · necesitas · necesita · necesitamos · necesitan"
+  usage: "Takes a noun or an infinitive directly: Necesito dinero. Necesito trabajar. No “de” is needed."
+  tags: [everyday-verb]
+- id: sfz-0146
+  position: 146
+  headword: desde
+  pos: preposition
+  meaning: "from; since"
+  example: "Estoy trabajando desde casa."
+  target: "desde"
+  translation: "I'm working from home."
+  source: tatoeba:9422274
+  translation_source: tatoeba:9422449
+  usage: "desde marks a starting point in space or time: desde México, desde 2010. ¿Desde cuándo? = Since when? desde… hasta = from… to."
+  tags: [function-word, time]
+- id: sfz-0147
+  position: 147
+  headword: nunca
+  pos: adverb
+  meaning: "never"
+  example: "Nunca he hecho esto en mi vida."
+  target: "Nunca"
+  translation: "I've never done this in my life."
+  source: tatoeba:1690680
+  translation_source: tatoeba:1690398
+  usage: "Before the verb on its own: Nunca como carne. After the verb it needs no: No como nunca. Spanish double negatives are normal."
+  tags: [time, function-word]
+- id: sfz-0148
+  position: 148
+  headword: siempre
+  pos: adverb
+  meaning: "always"
+  example: "No siempre fue así."
+  target: "siempre"
+  translation: "It wasn't always this way."
+  source: tatoeba:1690656
+  translation_source: tatoeba:2724118
+  usage: "para siempre = forever. como siempre = as usual. Its opposite is nunca."
+  tags: [time, function-word]
+- id: sfz-0149
+  position: 149
+  headword: conocer
+  pos: verb
+  meaning: "to know (a person or place); to meet"
+  example: "¿Nos conocemos?"
+  target: "conocemos"
+  translation: "Do we know each other?"
+  source: tatoeba:1710880
+  translation_source: tatoeba:3123597
+  forms: "conozco (I know) · conoces · conoce · conocemos · conocen · past: conocí (I met)"
+  usage: "conocer = be familiar with people and places; saber = know facts or how to. A person takes a: Conozco a Ana. Past tense: Lo conocí ayer = I met him."
+  tags: [core-verb, people]
+- id: sfz-0150
+  position: 150
+  headword: mirar
+  pos: verb
+  meaning: "to look (at)"
+  example: "Mira, esta es mi familia."
+  target: "Mira"
+  translation: "Look, this is my family."
+  source: authored
+  translation_source: authored
+  forms: "miro (I look) · miras · mira · miramos · miran · ¡mira! (look!) · ¡mírame! (look at me!)"
+  usage: "mirar is to look at on purpose; ver is simply to see. ¡Mira! also introduces a point, like English “look,…”."
+  tags: [everyday-verb]
+- id: sfz-0151
+  position: 151
+  headword: gente
+  pos: noun
+  gender: f
+  display: "la gente"
+  meaning: "people"
+  example: "Hay mucha gente."
+  target: "gente"
+  translation: "There are a lot of people."
+  source: tatoeba:1687675
+  translation_source: tatoeba:1687426
+  resolve: {hay: hay}
+  usage: "gente is singular and feminine: La gente es buena, mucha gente. Use personas when counting: tres personas."
+  tags: [people]
+- id: sfz-0152
+  position: 152
+  headword: verdad
+  pos: noun
+  gender: f
+  display: "la verdad"
+  meaning: "right? (tag question); truth"
+  example: "Es bueno, ¿verdad?"
+  target: "verdad"
+  translation: "It's good, isn't it?"
+  source: tatoeba:2380263
+  translation_source: authored
+  usage: "Added to a statement, ¿verdad? asks for agreement, like “right?”. Es verdad = It's true. ¿De verdad? = Really?"
+  tags: [communication, expression]
+- id: sfz-0153
+  position: 153
+  headword: entonces
+  pos: adverb
+  meaning: "so, then"
+  example: "¿Entonces dónde estabas?"
+  target: "Entonces"
+  translation: "So where were you?"
+  source: tatoeba:459233
+  translation_source: tatoeba:1664988
+  usage: "Starts a conclusion, like “so” or “then”. It also means at that time: desde entonces = since then."
+  tags: [function-word]
+- id: sfz-0154
+  position: 154
+  headword: así que
+  pos: expression
+  meaning: "so (as a result)"
+  example: "Tengo tiempo, así que lo haré."
+  target: "así que"
+  translation: "I have time, so I'll do it."
+  source: tatoeba:1430150
+  translation_source: tatoeba:559403
+  usage: "así que links a cause to its result, after a comma. At the start of a question it means “so…?”: Así que, ¿vienes?"
+  tags: [function-word, expression]
+- id: sfz-0155
+  position: 155
+  headword: persona
+  pos: noun
+  gender: f
+  display: "la persona"
+  meaning: "person"
+  example: "Es una buena persona."
+  target: "persona"
+  translation: "She's a good person."
+  source: tatoeba:449793
+  translation_source: tatoeba:593241
+  usage: "Always feminine, even for a man: Juan es una buena persona. Counting people: dos personas; in general, la gente."
+  tags: [people]
+- id: sfz-0156
+  position: 156
+  headword: ayudar
+  pos: verb
+  meaning: "to help"
+  example: "¿Puedo ayudarle?"
+  target: "ayudarle"
+  translation: "May I help you?"
+  source: tatoeba:459242
+  translation_source: tatoeba:456357
+  forms: "ayudo (I help) · ayudas · ayuda · ayudamos · ayudan · ¡ayúdame! (help me!)"
+  usage: "Polite shop phrase with usted. ayudar a + infinitive = help to do: Te ayudo a buscar. ¡Ayuda! = Help!"
+  tags: [everyday-verb]
+- id: sfz-0157
+  position: 157
+  headword: ni
+  pos: conjunction
+  meaning: "not even; nor"
+  example: "No dijo ni adiós."
+  target: "ni"
+  translation: "He didn't even say goodbye."
+  source: tatoeba:2266186
+  translation_source: tatoeba:2266185
+  usage: "ni… ni = neither… nor: ni café ni agua. Ni yo = Me neither. Ni idea = No idea."
+  tags: [function-word]
+- id: sfz-0158
+  position: 158
+  headword: después
+  pos: adverb
+  meaning: "afterwards, next, later"
+  example: "¿Qué pasa después?"
+  target: "después"
+  translation: "What happens next?"
+  source: tatoeba:1711143
+  translation_source: tatoeba:1532177
+  resolve: {pasa: pasar}
+  usage: "Before a noun or infinitive add de: después de comer = after eating. Its opposite is antes."
+  tags: [time]
+- id: sfz-0159
+  position: 159
+  headword: mal
+  pos: adverb
+  meaning: "wrong, badly"
+  example: "Lo hice mal."
+  target: "mal"
+  translation: "I did it wrong."
+  source: tatoeba:6670384
+  translation_source: tatoeba:5852327
+  usage: "mal is the opposite of bien: Estoy mal = I'm not well. Before a masculine noun, malo also shortens to mal: un mal día."
+  tags: [description]
+- id: sfz-0160
+  position: 160
+  headword: entre
+  pos: preposition
+  meaning: "among; between"
+  example: "Estás entre amigos."
+  target: "entre"
+  translation: "You're among friends."
+  source: tatoeba:2228351
+  translation_source: tatoeba:2218079
+  usage: "One word for between and among: entre tú y yo. Pronouns after entre are yo and tú, not mí and ti."
+  tags: [function-word]
+- id: sfz-0161
+  position: 161
+  headword: momento
+  pos: noun
+  gender: m
+  display: "el momento"
+  meaning: "moment"
+  example: "Quédate aquí por un momento."
+  target: "momento"
+  translation: "Stay here for a moment."
+  source: tatoeba:1706627
+  translation_source: tatoeba:1634904
+  resolve: {quédate: quedarse}
+  usage: "Un momento = Just a moment. en este momento = right now. Like most -o nouns, it is masculine."
+  tags: [time]
+- id: sfz-0162
+  position: 162
+  headword: usar
+  pos: verb
+  meaning: "to use"
+  example: "Lo uso todos los días."
+  target: "uso"
+  translation: "I use it every day."
+  source: tatoeba:452944
+  translation_source: tatoeba:261829
+  forms: "uso (I use) · usas · usa · usamos · usan"
+  usage: "Regular -ar verb. It also means to wear (clothes, glasses): Uso lentes. todos los días = every day."
+  tags: [everyday-verb]
+- id: sfz-0163
+  position: 163
+  headword: menos
+  pos: adverb
+  meaning: "less"
+  example: "Quiero trabajar menos."
+  target: "menos"
+  translation: "I want to work less."
+  source: tatoeba:5963745
+  translation_source: tatoeba:8170331
+  usage: "Opposite of más. Also minus and, in time, to: las dos menos diez (ten to two). ¡Menos mal! = Thank goodness! al menos = at least."
+  tags: [function-word]
+- id: sfz-0164
+  position: 164
+  headword: problema
+  pos: noun
+  gender: m
+  display: "el problema"
+  meaning: "problem"
+  example: "¿Dónde está el problema?"
+  target: "problema"
+  translation: "Where's the problem?"
+  source: tatoeba:2636
+  translation_source: tatoeba:12402802
+  usage: "Masculine despite the -a, like el día and other Greek -ma words (el sistema, el tema). No hay problema = No problem."
+  tags: [work]
+- id: sfz-0165
+  position: 165
+  headword: entrar
+  pos: verb
+  meaning: "to go in, to come in, to enter"
+  example: "No puedes entrar con esto."
+  target: "entrar"
+  translation: "You can't go in with this."
+  source: tatoeba:1705672
+  translation_source: tatoeba:3752922
+  forms: "entro (I go in) · entras · entra · entramos · entran · ¡entra! / ¡pase! (come in!)"
+  usage: "Enter a place takes a (en in Spain): entrar a la casa. Don't confuse entre (between) with the form entre (come in, usted)."
+  tags: [movement, everyday-verb]
+- id: sfz-0166
+  position: 166
+  headword: preguntar
+  pos: verb
+  meaning: "to ask (a question)"
+  example: "¿Por qué lo preguntas?"
+  target: "preguntas"
+  translation: "Why do you ask?"
+  source: tatoeba:2574
+  translation_source: tatoeba:1368
+  forms: "pregunto (I ask) · preguntas · pregunta · preguntamos · preguntan"
+  usage: "preguntar asks for information; to ask for something is pedir. preguntar por = ask about someone. una pregunta = a question."
+  tags: [communication, everyday-verb]
+- id: sfz-0167
+  position: 167
+  headword: entender
+  pos: verb
+  meaning: "to understand"
+  example: "No entiendo."
+  target: "entiendo"
+  translation: "I don't understand."
+  source: tatoeba:2874
+  translation_source: tatoeba:376611
+  forms: "entiendo (I understand) · entiendes · entiende · entendemos · entienden"
+  usage: "Stem change e → ie: entiendo, but entendemos. ¿Me entiendes? = Do you understand me? A key survival phrase."
+  tags: [communication, everyday-verb]
+- id: sfz-0168
+  position: 168
+  headword: hora
+  pos: noun
+  gender: f
+  display: "la hora"
+  meaning: "time (of day); hour"
+  example: "¿Qué hora es?"
+  target: "hora"
+  translation: "What time is it?"
+  source: tatoeba:2830
+  translation_source: tatoeba:428402
+  usage: "Clock time is hora, not tiempo. ¿A qué hora? = At what time? The h is silent: OH-ra."
+  tags: [time]
+- id: sfz-0169
+  position: 169
+  headword: buscar
+  pos: verb
+  meaning: "to look for"
+  example: "Ellos te están buscando."
+  target: "buscando"
+  translation: "They're looking for you."
+  source: tatoeba:1704840
+  translation_source: tatoeba:1702743
+  forms: "busco (I look for) · buscas · busca · buscamos · buscan · past: busqué (I looked for)"
+  usage: "“For” is built in: Busco trabajo = I'm looking for work. Don't add para or por."
+  tags: [everyday-verb]
+- id: sfz-0170
+  position: 170
+  headword: cada
+  pos: determiner
+  meaning: "every, each"
+  example: "Voy cada año."
+  target: "cada"
+  translation: "I go every year."
+  source: tatoeba:607851
+  translation_source: tatoeba:322472
+  usage: "cada never changes form: cada día, cada semana. cada vez más = more and more. todos los días also means every day."
+  tags: [function-word, time]
+- id: sfz-0171
+  position: 171
+  headword: perder
+  pos: verb
+  meaning: "to lose"
+  example: "Tom perdió su trabajo."
+  target: "perdió"
+  translation: "Tom lost his job."
+  source: tatoeba:500116
+  translation_source: tatoeba:37096
+  forms: "pierdo (I lose) · pierdes · pierde · perdemos · pierden · past: perdí, perdió"
+  usage: "Also to miss a bus or a chance: Perdí el camión (Mexico) = I missed the bus. perder el tiempo = to waste time. perderse = to get lost."
+  tags: [everyday-verb]
+- id: sfz-0172
+  position: 172
+  headword: nadie
+  pos: pronoun
+  meaning: "nobody, no one"
+  example: "Nadie me entiende."
+  target: "Nadie"
+  translation: "Nobody understands me."
+  source: tatoeba:2687
+  translation_source: tatoeba:1484
+  usage: "Before the verb on its own; after it, add no: No viene nadie. As a person object it takes a: No conozco a nadie."
+  tags: [function-word, people]
+- id: sfz-0173
+  position: 173
+  headword: donde
+  pos: adverb
+  meaning: "where (not a question)"
+  example: "Ponlo donde quieras."
+  target: "donde"
+  translation: "Put it where you like."
+  source: tatoeba:449768
+  translation_source: tatoeba:240670
+  usage: "No accent when it links ideas: la casa donde vivo. The question word ¿dónde? has an accent."
+  tags: [function-word, places]
+- id: sfz-0174
+  position: 174
+  headword: tanto
+  pos: adverb
+  meaning: "so much"
+  example: "Te queremos tanto."
+  target: "tanto"
+  translation: "We love you so much."
+  source: tatoeba:1096965
+  translation_source: tatoeba:954476
+  forms: "tanto (so much) · before a noun: tanto, tanta, tantos, tantas · before an adjective: tan"
+  usage: "tanto goes with verbs and nouns (tanta gente); tan goes before adjectives (tan grande). ¡No es para tanto! = It's not that big a deal!"
+  tags: [function-word]
+- id: sfz-0175
+  position: 175
+  headword: ahí
+  pos: adverb
+  meaning: "there"
+  example: "Déjalo ahí."
+  target: "ahí"
+  translation: "Leave it there."
+  source: tatoeba:1020486
+  translation_source: tatoeba:41894
+  usage: "ahí is there, near you; allí or allá is farther away. Stress the end: a-Í. ¡Ahí está! = There it is!"
+  region: "Por ahí (around there, roughly) and ahí nos vemos (see you) are everyday Mexican phrases."
+  tags: [places, function-word]
+- id: sfz-0176
+  position: 176
+  headword: contar
+  pos: verb
+  meaning: "to tell (a story, news)"
+  example: "Cuéntanos más."
+  target: "Cuéntanos"
+  translation: "Tell us more."
+  source: tatoeba:1535571
+  translation_source: tatoeba:1224954
+  forms: "cuento (I tell, count) · cuentas · cuenta · contamos · cuentan · ¡cuéntame! (tell me!)"
+  usage: "Two meanings: to count (contar hasta tres) and to tell a story or news. contar con = to count on. Stem change o → ue."
+  tags: [communication, everyday-verb]
+- id: sfz-0177
+  position: 177
+  headword: antes
+  pos: adverb
+  meaning: "before"
+  example: "Hemos estado aquí antes."
+  target: "antes"
+  translation: "We've been here before."
+  source: tatoeba:1704792
+  translation_source: tatoeba:1702602
+  usage: "Before a noun or infinitive add de: antes de comer. It also means earlier or used to: Antes vivía aquí = I used to live here."
+  tags: [time]
+- id: sfz-0178
+  position: 178
+  headword: cambiar
+  pos: verb
+  meaning: "to change"
+  example: "Eso no va a cambiar nada."
+  target: "cambiar"
+  translation: "That won't change anything."
+  source: tatoeba:2503
+  translation_source: tatoeba:24801
+  forms: "cambio (I change) · cambias · cambia · cambiamos · cambian"
+  usage: "cambiar de = to switch: cambiar de trabajo. cambiarse = to change clothes. el cambio = change, also coins."
+  tags: [everyday-verb]
+- id: sfz-0179
+  position: 179
+  headword: último
+  pos: adjective
+  meaning: "last"
+  example: "Es la última vez."
+  target: "última"
+  translation: "It's the last time."
+  source: tatoeba:9435697
+  translation_source: authored
+  forms: "último, última · últimos, últimas"
+  usage: "Usually before the noun: el último día. Stress on the first syllable: ÚL-ti-mo. por última vez = for the last time."
+  tags: [description, time]
+- id: sfz-0180
+  position: 180
+  headword: hijo
+  pos: noun
+  gender: m/f
+  display: "el hijo · la hija"
+  meaning: "son; children (plural)"
+  example: "Él no tiene hijos."
+  target: "hijos"
+  translation: "He doesn't have any children."
+  source: tatoeba:474301
+  translation_source: tatoeba:424239
+  usage: "hijos can mean sons or children of either sex. The h is silent and j sounds like a breathy h: EE-ho."
+  region: "¡Híjole! is a Mexican exclamation of surprise, like “Wow!” or “Oh no!”"
+  tags: [family]
+- id: sfz-0181
+  position: 181
+  headword: mí
+  pos: pronoun
+  meaning: "me (after a preposition)"
+  example: "¿Es para mí?"
+  target: "mí"
+  translation: "Is this for me?"
+  source: tatoeba:2177068
+  translation_source: tatoeba:4500172
+  usage: "After para, por, de, sin, a: para mí, a mí me gusta. With con it becomes conmigo. Without an accent, mi means my."
+  tags: [pronoun]
+- id: sfz-0182
+  position: 182
+  headword: ti
+  pos: pronoun
+  meaning: "you (after a preposition, informal)"
+  example: "Tengo un trabajo para ti."
+  target: "ti"
+  translation: "I have a job for you."
+  source: tatoeba:500432
+  translation_source: tatoeba:237724
+  resolve: {para: para}
+  usage: "The tú form after para, por, de, sin, a: para ti, a ti te gusta. With con it becomes contigo. Never written with an accent."
+  tags: [pronoun]
+- id: sfz-0183
+  position: 183
+  headword: claro
+  pos: adjective
+  meaning: "of course; clear"
+  example: "¡Claro que sí!"
+  target: "Claro"
+  translation: "Of course!"
+  source: tatoeba:456534
+  translation_source: tatoeba:433730
+  forms: "claro, clara · claros, claras"
+  usage: "On its own, ¡Claro! = Sure! Of course! As an adjective it means clear or light: ¿Está claro? agua clara. Claro que no = Of course not."
+  tags: [expression, description]
+- id: sfz-0184
+  position: 184
+  headword: pedir
+  pos: verb
+  meaning: "to ask for, to order"
+  example: "Esto no es lo que pedí."
+  target: "pedí"
+  translation: "This isn't what I asked for."
+  source: tatoeba:1699281
+  translation_source: tatoeba:1699187
+  forms: "pido (I ask for) · pides · pide · pedimos · piden · past: pedí, pidió"
+  usage: "pedir = ask for or order something; preguntar = ask a question. Stem change e → i: pido. pedir perdón = to apologise."
+  tags: [communication, food-drink, everyday-verb]
+- id: sfz-0185
+  position: 185
+  headword: escuchar
+  pos: verb
+  meaning: "to listen (to)"
+  example: "Escúchame."
+  target: "Escúchame"
+  translation: "Listen to me."
+  source: tatoeba:1738989
+  translation_source: tatoeba:1479370
+  forms: "escucho (I listen) · escuchas · escucha · escuchamos · escuchan · ¡escucha! (listen!)"
+  usage: "“To” is built in: escuchar música, not “escuchar a música” (but a for people: escucho a Ana). oír is simply to hear."
+  tags: [communication, everyday-verb]
+- id: sfz-0186
+  position: 186
+  headword: primero
+  pos: adjective
+  meaning: "first"
+  example: "¿Quieres ir primero?"
+  target: "primero"
+  translation: "Do you want to go first?"
+  source: tatoeba:1713620
+  translation_source: tatoeba:1446469
+  forms: "primer (before a masculine noun) · primero · primera · primeros, primeras"
+  usage: "Shortens to primer before a masculine noun: el primer día. por primera vez = for the first time. On its own it also means first (adverb), as here."
+  tags: [description, numbers]
+- id: sfz-0187
+  position: 187
+  headword: padre
+  pos: noun
+  gender: m
+  display: "el padre"
+  meaning: "father"
+  example: "Mi padre vive y trabaja en Tokio."
+  target: "padre"
+  translation: "My father lives and works in Tokyo."
+  source: tatoeba:488840
+  translation_source: tatoeba:319310
+  usage: "padre is more formal than papá. los padres = parents. It also means a priest: el padre López."
+  region: "In Mexico padre also means cool: ¡Qué padre! = How cool!"
+  tags: [family]
+- id: sfz-0188
+  position: 188
+  headword: madre
+  pos: noun
+  gender: f
+  display: "la madre"
+  meaning: "mother"
+  example: "Ella es mi madre."
+  target: "madre"
+  translation: "She's my mother."
+  source: tatoeba:5015693
+  translation_source: tatoeba:12742978
+  usage: "madre is more formal than mamá; in everyday speech, mamá is more common."
+  region: "In Mexico madre appears in many slang phrases, several of them rude, so mamá is the safer everyday word."
+  tags: [family]
+- id: sfz-0189
+  position: 189
+  headword: empezar
+  pos: verb
+  meaning: "to start, to begin"
+  example: "¿Cuándo empieza?"
+  target: "empieza"
+  translation: "When does it start?"
+  source: tatoeba:503562
+  translation_source: tatoeba:1125757
+  forms: "empiezo (I start) · empiezas · empieza · empezamos · empiezan · past: empecé, empezó"
+  usage: "Stem change e → ie: empieza, but empezamos. empezar a + infinitive = to start doing: Empezó a hablar."
+  tags: [everyday-verb, time]
+- id: sfz-0190
+  position: 190
+  headword: acabar
+  pos: verb
+  meaning: "to have just (done) (acabar de)"
+  example: "Acabo de llegar."
+  target: "Acabo de"
+  translation: "I arrived just now."
+  source: tatoeba:449692
+  translation_source: tatoeba:818054
+  forms: "acabo (I finish) · acabas · acaba · acabamos · acaban"
+  usage: "acabar de + infinitive = to have just done something. On its own, acabar = to finish, to end: Se acabó = It's over."
+  tags: [everyday-verb, time]
+- id: sfz-0191
+  position: 191
+  headword: irse
+  pos: verb
+  meaning: "to leave, to go (away)"
+  example: "Ya me voy."
+  target: "me voy"
+  translation: "I'm leaving now."
+  source: tatoeba:4423690
+  translation_source: tatoeba:242131
+  forms: "me voy (I'm leaving) · te vas · se va · nos vamos · se van · ¡vete! (go away!) · past: se fue (he left)"
+  usage: "ir names a destination: Voy a casa. irse stresses leaving where you are: Me voy. ¡Vámonos! = Let's go!"
+  tags: [reflexive, movement]
+- id: sfz-0192
+  position: 192
+  headword: luego
+  pos: adverb
+  meaning: "later"
+  example: "Hablamos luego."
+  target: "luego"
+  translation: "Talk to you later."
+  source: tatoeba:475565
+  translation_source: tatoeba:139279
+  usage: "¡Hasta luego! = See you later. In a sequence it means then: Primero comemos, luego salimos."
+  region: "In Mexico luego luego means right away."
+  tags: [time]
+- id: sfz-0193
+  position: 193
+  headword: jugar
+  pos: verb
+  meaning: "to play (a game, sport)"
+  example: "¿Quieres jugar conmigo?"
+  target: "jugar"
+  translation: "Do you want to play with me?"
+  source: tatoeba:1769264
+  translation_source: authored
+  resolve: {conmigo: mí}
+  forms: "juego (I play) · juegas · juega · jugamos · juegan · past: jugué, jugó"
+  usage: "Stem change u → ue: juego. For music use tocar: tocar la guitarra. Sports often take a: jugar al fútbol (Mexico also says jugar fútbol)."
+  tags: [everyday-verb]
+- id: sfz-0194
+  position: 194
+  headword: recordar
+  pos: verb
+  meaning: "to remember"
+  example: "No recuerdo tu nombre."
+  target: "recuerdo"
+  translation: "I don't remember your name."
+  source: tatoeba:1081872
+  translation_source: tatoeba:383640
+  forms: "recuerdo (I remember) · recuerdas · recuerda · recordamos · recuerdan"
+  usage: "Stem change o → ue. It also means to remind: Recuérdame = Remind me. un recuerdo = a memory, a souvenir."
+  region: "In everyday Mexican speech acordarse (de) is more common: No me acuerdo."
+  false_friend: "recordar = remember or remind, not record (grabar)."
+  tags: [everyday-verb]
+- id: sfz-0195
+  position: 195
+  headword: mano
+  pos: noun
+  gender: f
+  display: "la mano"
+  meaning: "hand"
+  example: "Ella tiene algo en la mano."
+  target: "mano"
+  translation: "She has something in her hand."
+  source: tatoeba:502060
+  translation_source: tatoeba:314869
+  usage: "Feminine despite the -o: la mano, las manos. Body parts usually take the, not my/her: en la mano. dar la mano = shake hands."
+  region: "In Mexico mano (from hermano) is also slang for “bro”."
+  tags: [body]
+- id: sfz-0196
+  position: 196
+  headword: ninguno
+  pos: determiner
+  meaning: "no, not any"
+  example: "Ningún problema."
+  target: "Ningún"
+  translation: "No problem."
+  source: tatoeba:760003
+  translation_source: tatoeba:551443
+  forms: "ningún (before a masculine noun) · ninguna · ninguno (on its own: none, no one)"
+  usage: "Shortens to ningún before a masculine noun. After a verb it needs no: No tengo ningún problema. Almost never plural."
+  tags: [function-word]
+- id: sfz-0197
+  position: 197
+  headword: cualquiera
+  pos: pronoun
+  meaning: "anyone, anybody"
+  example: "Cualquiera puede hacerlo."
+  target: "Cualquiera"
+  translation: "Anyone can do it."
+  source: tatoeba:558419
+  translation_source: tatoeba:276466
+  usage: "Before a noun it shortens to cualquier: cualquier cosa (anything), en cualquier momento (any time). Stress on -QUIE-."
+  tags: [function-word, people]
+- id: sfz-0198
+  position: 198
+  headword: quien
+  pos: pronoun
+  meaning: "whoever, those who"
+  example: "Quien busca, encuentra."
+  target: "Quien"
+  translation: "Those who search, find."
+  source: tatoeba:2915
+  translation_source: tatoeba:453904
+  forms: "quien (one person) · quienes (several)"
+  usage: "No accent when it is not a question: la persona con quien vivo. The question word ¿quién? has an accent."
+  tags: [function-word, people]
+- id: sfz-0199
+  position: 199
+  headword: de nada
+  pos: expression
+  meaning: "you're welcome"
+  example: "De nada."
+  target: "De nada"
+  translation: "You're welcome."
+  source: tatoeba:332228
+  translation_source: tatoeba:403068
+  usage: "The standard reply to gracias; literally “of nothing”. A warmer option: Con gusto (Mexico) or No hay de qué."
+  region: "In Mexico you will also hear Para servirle (at your service) in shops."
+  tags: [greetings, expression]
+- id: sfz-0200
+  position: 200
+  headword: intentar
+  pos: verb
+  meaning: "to try"
+  example: "Estoy intentando recordar."
+  target: "intentando"
+  translation: "I'm trying to remember."
+  source: tatoeba:491513
+  translation_source: tatoeba:491511
+  forms: "intento (I try) · intentas · intenta · intentamos · intentan"
+  usage: "intentar + infinitive needs no preposition: Intento hablar. tratar de means the same. un intento = an attempt."
+  tags: [everyday-verb]

@@ -1,0 +1,1353 @@
+# Spanish From Zero · canonical vocabulary, positions 201–300.
+# Field reference: docs/DATA.md. `id` is stable and never reused; `position` is the teaching order.
+- id: sfz-0201
+  position: 201
+  headword: "terminar"
+  pos: verb
+  meaning: "to finish"
+  example: "¿A qué hora terminas de trabajar?"
+  target: "terminas"
+  translation: "What time do you finish work?"
+  source: authored
+  translation_source: authored
+  forms: "termino (I finish) · terminas · termina · terminamos · terminan · past: terminé, terminó"
+  usage: "terminar de + infinitive = to finish doing something: terminar de comer. Used alone it can also mean to end: La película termina a las diez."
+  tags: [everyday-verb, time]
+- id: sfz-0202
+  position: 202
+  headword: "semana"
+  pos: noun
+  gender: f
+  display: "la semana"
+  meaning: "week"
+  example: "Nos vemos la semana que viene."
+  target: "semana"
+  translation: "See you next week."
+  source: authored
+  translation_source: authored
+  usage: "la semana que viene = next week; la semana pasada = last week; el fin de semana = the weekend."
+  tags: [time]
+- id: sfz-0203
+  position: 203
+  headword: "ciudad"
+  pos: noun
+  gender: f
+  display: "la ciudad"
+  meaning: "city; town"
+  example: "Ellos viven en esta ciudad."
+  target: "ciudad"
+  translation: "They live in this city."
+  source: tatoeba:499734
+  translation_source: adapted from tatoeba:305628
+  usage: "Nouns ending in -dad are feminine: la ciudad, la verdad. In Mexico, la Ciudad de México is often called CDMX or simply México."
+  tags: [places]
+- id: sfz-0204
+  position: 204
+  headword: "pagar"
+  pos: verb
+  meaning: "to pay; to pay for"
+  example: "¿Cuánto pagaste?"
+  target: "pagaste"
+  translation: "How much did you pay?"
+  source: tatoeba:3777983
+  translation_source: tatoeba:2912577
+  forms: "pago (I pay) · pagas · paga · pagamos · pagan · past: pagué (I paid), pagaste, pagó"
+  usage: "No word for “for” is needed: pagar la cuenta = to pay the bill, pagar el café = to pay for the coffee."
+  tags: [money, everyday-verb]
+- id: sfz-0205
+  position: 205
+  headword: "oír"
+  pos: verb
+  meaning: "to hear"
+  example: "Ya lo he oído antes."
+  target: "he oído"
+  translation: "I've heard it before."
+  source: tatoeba:1137098
+  translation_source: tatoeba:1137365
+  forms: "oigo (I hear) · oyes · oye · oímos · oyen · past: oí, oyó"
+  usage: "oír is to hear (sound reaches you); escuchar is to listen on purpose. ¡Oye! = Hey! (to get a friend's attention)."
+  tags: [everyday-verb, communication]
+- id: sfz-0206
+  position: 206
+  headword: "abrir"
+  pos: verb
+  meaning: "to open"
+  example: "¿A qué hora abre?"
+  target: "abre"
+  translation: "What time does it open?"
+  source: tatoeba:1712677
+  translation_source: tatoeba:24558
+  forms: "abro (I open) · abres · abre · abrimos · abren · past: abrí, abrió · abierto (opened, open)"
+  usage: "Regular in the present, but its participle is irregular: abierto. Está abierto = it's open."
+  tags: [everyday-verb]
+- id: sfz-0207
+  position: 207
+  headword: "leer"
+  pos: verb
+  meaning: "to read"
+  example: "La mujer está leyendo."
+  target: "está leyendo"
+  translation: "The woman is reading."
+  source: tatoeba:455028
+  translation_source: tatoeba:392338
+  forms: "leo (I read) · lees · lee · leemos · leen · past: leí, leyó · leyendo (reading)"
+  usage: "Between vowels the i becomes y: leyendo, leyó. estar + -ndo describes what is happening right now."
+  tags: [everyday-verb, school]
+- id: sfz-0208
+  position: 208
+  headword: "escribir"
+  pos: verb
+  meaning: "to write; to spell"
+  example: "¿Cómo se escribe tu nombre?"
+  target: "se escribe"
+  translation: "How do you spell your name?"
+  source: authored
+  translation_source: authored
+  forms: "escribo (I write) · escribes · escribe · escribimos · escriben · past: escribí, escribió · escrito (written)"
+  usage: "¿Cómo se escribe…? is the everyday way to ask how something is spelled. Participle is irregular: escrito."
+  tags: [everyday-verb, communication, school]
+- id: sfz-0209
+  position: 209
+  headword: "comprar"
+  pos: verb
+  meaning: "to buy"
+  example: "Te compraste una casa nueva."
+  target: "compraste"
+  translation: "You bought a new house."
+  source: tatoeba:1713316
+  translation_source: tatoeba:1712961
+  forms: "compro (I buy) · compras · compra · compramos · compran · past: compré, compraste, compró"
+  usage: "comprarse (with me, te, se…) stresses buying something for yourself. comprar algo a alguien = to buy something from or for someone."
+  tags: [money, everyday-verb]
+- id: sfz-0210
+  position: 210
+  headword: "traer"
+  pos: verb
+  meaning: "to bring"
+  example: "¿Me traes un café, por favor?"
+  target: "traes"
+  translation: "Can you bring me a coffee, please?"
+  source: authored
+  translation_source: authored
+  forms: "traigo (I bring) · traes · trae · traemos · traen · past: traje (I brought), trajo"
+  usage: "traer = bring here, towards the speaker; llevar = take there, away from the speaker."
+  tags: [everyday-verb, movement]
+- id: sfz-0211
+  position: 211
+  headword: "beber"
+  pos: verb
+  meaning: "to drink"
+  example: "No teníamos agua que beber."
+  target: "beber"
+  translation: "We had no water to drink."
+  source: tatoeba:1697918
+  translation_source: tatoeba:247342
+  forms: "bebo (I drink) · bebes · bebe · bebemos · beben"
+  usage: "beber is understood everywhere, but in everyday speech Latin Americans usually say tomar: ¿Qué quieres tomar?"
+  region: "In Mexico and most of Latin America tomar is the usual verb for drinking; beber sounds more formal or written."
+  tags: [food-drink, everyday-verb]
+- id: sfz-0212
+  position: 212
+  headword: "dormir"
+  pos: verb
+  meaning: "to sleep"
+  example: "Estoy intentando dormir."
+  target: "dormir"
+  translation: "I'm trying to sleep."
+  source: tatoeba:475701
+  translation_source: tatoeba:322742
+  forms: "duermo (I sleep) · duermes · duerme · dormimos · duermen · past: dormí, durmió"
+  usage: "Stem change o → ue when stressed: duermo, but dormimos. dormirse = to fall asleep."
+  tags: [everyday-verb, home]
+- id: sfz-0213
+  position: 213
+  headword: "cerrar"
+  pos: verb
+  meaning: "to close, to shut"
+  example: "Ya cerraron."
+  target: "cerraron"
+  translation: "They've already closed."
+  source: authored
+  translation_source: authored
+  forms: "cierro (I close) · cierras · cierra · cerramos · cierran · past: cerré, cerró, cerraron"
+  usage: "Stem change e → ie when stressed: cierro, cierra, but cerramos. Está cerrado = it's closed."
+  tags: [everyday-verb]
+- id: sfz-0214
+  position: 214
+  headword: "puerta"
+  pos: noun
+  gender: f
+  display: "la puerta"
+  meaning: "door"
+  example: "Jim abre la puerta."
+  target: "puerta"
+  translation: "Jim opens the door."
+  source: tatoeba:488819
+  translation_source: tatoeba:53357
+  usage: "Common phrases: abrir la puerta (open the door; also answer the door), cerrar la puerta. A gate is often also called puerta or portón."
+  tags: [home]
+- id: sfz-0215
+  position: 215
+  headword: "cuatro"
+  pos: numeral
+  meaning: "four"
+  example: "Son las cuatro."
+  target: "cuatro"
+  translation: "It's four o'clock."
+  source: tatoeba:2717725
+  translation_source: tatoeba:2714673
+  usage: "Telling the time: Son las cuatro (it's four). Only one o'clock is singular: Es la una."
+  tags: [numbers, time]
+- id: sfz-0216
+  position: 216
+  headword: "cinco"
+  pos: numeral
+  meaning: "five"
+  example: "Dame cinco días."
+  target: "cinco"
+  translation: "Give me five days."
+  source: tatoeba:748916
+  translation_source: tatoeba:72493
+  usage: "Numbers don't change for gender or number, except uno and the hundreds: cinco días, cinco horas."
+  tags: [numbers]
+- id: sfz-0217
+  position: 217
+  headword: "seis"
+  pos: numeral
+  meaning: "six"
+  example: "Volvió a las seis."
+  target: "seis"
+  translation: "He came back at six."
+  source: tatoeba:759916
+  translation_source: tatoeba:2805881
+  usage: "a las + number = at … o'clock: a las seis = at six. Say seis like “sace”, one syllable."
+  tags: [numbers, time]
+- id: sfz-0218
+  position: 218
+  headword: "siete"
+  pos: numeral
+  meaning: "seven"
+  example: "Tiene siete hijos."
+  target: "siete"
+  translation: "She has seven children."
+  source: tatoeba:535036
+  translation_source: adapted from tatoeba:640686
+  usage: "Two syllables: sie-te. The plural hijos can mean sons or children of both sexes."
+  tags: [numbers, family]
+- id: sfz-0219
+  position: 219
+  headword: "ocho"
+  pos: numeral
+  meaning: "eight"
+  example: "Su hijo tiene ocho años."
+  target: "ocho"
+  translation: "His son is eight years old."
+  source: tatoeba:504475
+  translation_source: tatoeba:287051
+  usage: "Age uses tener, not ser: tiene ocho años = he is eight (literally “has eight years”)."
+  tags: [numbers]
+- id: sfz-0220
+  position: 220
+  headword: "nueve"
+  pos: numeral
+  meaning: "nine"
+  example: "Dormí nueve horas."
+  target: "nueve"
+  translation: "I slept for nine hours."
+  source: tatoeba:558588
+  translation_source: tatoeba:443064
+  usage: "Don't confuse nueve (nine) with nuevo (new). Two syllables: nue-ve."
+  tags: [numbers]
+- id: sfz-0221
+  position: 221
+  headword: "diez"
+  pos: numeral
+  meaning: "ten"
+  example: "Nos vemos a las diez."
+  target: "diez"
+  translation: "See you at ten."
+  source: authored
+  translation_source: authored
+  usage: "In Mexico and Latin America z sounds like s: diez sounds like “dyes”."
+  tags: [numbers, time]
+- id: sfz-0222
+  position: 222
+  headword: "aprender"
+  pos: verb
+  meaning: "to learn"
+  example: "Tienes que aprender más."
+  target: "aprender"
+  translation: "You have to learn more."
+  source: tatoeba:1705620
+  translation_source: tatoeba:3105048
+  forms: "aprendo (I learn) · aprendes · aprende · aprendemos · aprenden · past: aprendí, aprendió"
+  usage: "aprender a + infinitive = to learn to do something: aprender a manejar."
+  tags: [everyday-verb, school]
+- id: sfz-0223
+  position: 223
+  headword: "cuál"
+  pos: pronoun
+  meaning: "what; which (one)"
+  example: "¿Cuál es su nombre, señor?"
+  target: "Cuál"
+  translation: "What is your name, sir?"
+  source: tatoeba:1713586
+  translation_source: tatoeba:1493518
+  forms: "cuál (one) · cuáles (more than one)"
+  usage: "Before es/son, “what” is usually cuál: ¿Cuál es tu número? Use qué to ask for a definition: ¿Qué es esto?"
+  tags: [question]
+- id: sfz-0224
+  position: 224
+  headword: "lugar"
+  pos: noun
+  gender: m
+  display: "el lugar"
+  meaning: "place"
+  example: "Me gusta mucho este lugar."
+  target: "lugar"
+  translation: "I really like this place."
+  source: authored
+  translation_source: authored
+  usage: "en lugar de = instead of. lugar can also mean room or a seat: ¿Hay lugar? = Is there room?"
+  tags: [places]
+- id: sfz-0225
+  position: 225
+  headword: "mundo"
+  pos: noun
+  gender: m
+  display: "el mundo"
+  meaning: "world"
+  example: "No lo haría por nada del mundo."
+  target: "mundo"
+  translation: "I wouldn't do it for anything in the world."
+  resolve: {nada: nada}
+  source: tatoeba:499666
+  translation_source: adapted from tatoeba:36795
+  usage: "todo el mundo = everybody (not “the whole world” in most contexts), and it takes a singular verb: Todo el mundo lo sabe."
+  tags: [places]
+- id: sfz-0226
+  position: 226
+  headword: "aquel"
+  pos: determiner
+  meaning: "that (over there)"
+  example: "Aquella casa es grande."
+  target: "Aquella"
+  translation: "That house is big."
+  source: tatoeba:477160
+  translation_source: tatoeba:68536
+  forms: "aquel (masculine) · aquella (feminine) · aquellos, aquellas (plural)"
+  usage: "este = near me, ese = near you or just mentioned, aquel = far from both of us. In speech ese often covers both."
+  tags: [function-word]
+- id: sfz-0227
+  position: 227
+  headword: "alguien"
+  pos: pronoun
+  meaning: "someone, somebody; anyone"
+  example: "Ella necesita a alguien con quien hablar."
+  target: "alguien"
+  translation: "She needs someone to talk to."
+  source: tatoeba:449709
+  translation_source: tatoeba:315730
+  usage: "As an object it takes the personal a: Busco a alguien. In questions it means anyone: ¿Hay alguien aquí? The opposite is nadie."
+  tags: [function-word, people]
+- id: sfz-0228
+  position: 228
+  headword: "parte"
+  pos: noun
+  gender: f
+  display: "la parte"
+  meaning: "part"
+  example: "¿De qué parte de Canadá eres?"
+  target: "parte"
+  translation: "What part of Canada are you from?"
+  source: tatoeba:490897
+  translation_source: tatoeba:411302
+  usage: "Useful phrases: en todas partes = everywhere; ¿De parte de quién? = Who's calling? (on the phone)."
+  tags: [places]
+- id: sfz-0229
+  position: 229
+  headword: "cuenta"
+  pos: noun
+  gender: f
+  display: "la cuenta"
+  meaning: "bill, check (in a restaurant)"
+  example: "La cuenta, por favor."
+  target: "cuenta"
+  translation: "The check, please."
+  source: tatoeba:2876
+  translation_source: tatoeba:1710
+  usage: "Also an account (bank, email). darse cuenta = to realize: No me di cuenta = I didn't notice."
+  tags: [money, food-drink]
+- id: sfz-0230
+  position: 230
+  headword: "idea"
+  pos: noun
+  gender: f
+  display: "la idea"
+  meaning: "idea"
+  example: "¡Es una buena idea!"
+  target: "idea"
+  translation: "That's a good idea!"
+  source: tatoeba:486930
+  translation_source: tatoeba:1568
+  usage: "No tengo idea or Ni idea = I have no idea. Stress the e: i-DE-a."
+  tags: [communication]
+- id: sfz-0231
+  position: 231
+  headword: "importar"
+  pos: verb
+  meaning: "to matter"
+  example: "No importa."
+  target: "importa"
+  translation: "It doesn't matter."
+  source: tatoeba:1202440
+  translation_source: tatoeba:37894
+  forms: "importa (it matters) · importan (they matter) · me importa (it matters to me)"
+  usage: "Works like gustar: No me importa = I don't care. ¿Te importa si…? = Do you mind if…?"
+  tags: [everyday-verb, feelings]
+- id: sfz-0232
+  position: 232
+  headword: "mejor"
+  pos: adjective
+  meaning: "better; best"
+  example: "Es uno de mis mejores amigos."
+  target: "mejores"
+  translation: "He's one of my best friends."
+  source: tatoeba:452925
+  translation_source: tatoeba:13200398
+  forms: "mejor (one) · mejores (more than one) · el/la mejor (the best)"
+  usage: "mejor replaces “más bueno” and “más bien”: Hoy estoy mejor = I'm better today. Mejor vamos mañana = Let's go tomorrow instead."
+  tags: [description]
+- id: sfz-0233
+  position: 233
+  headword: "peor"
+  pos: adjective
+  meaning: "worse; worst"
+  example: "Pensemos en lo peor que podría pasar."
+  target: "peor"
+  translation: "Let's consider the worst that could happen."
+  source: tatoeba:2559
+  translation_source: tatoeba:1353
+  forms: "peor · peores · lo peor (the worst thing)"
+  usage: "peor replaces “más malo”. lo + adjective = the … thing: lo peor = the worst (part)."
+  tags: [description]
+- id: sfz-0234
+  position: 234
+  headword: "malo"
+  pos: adjective
+  meaning: "bad"
+  example: "No es mala idea."
+  target: "mala"
+  translation: "That's not a bad idea."
+  source: authored
+  translation_source: authored
+  forms: "malo, mala, malos, malas · mal before a masculine noun: un mal día"
+  usage: "malo is the adjective; mal is the adverb (Estoy mal = I'm not well). Like bueno, it shortens to mal before a masculine noun."
+  tags: [description]
+- id: sfz-0235
+  position: 235
+  headword: "hermano"
+  pos: noun
+  gender: m/f
+  display: "el hermano · la hermana"
+  meaning: "brother · sister"
+  example: "Tengo dos hermanos y una hermana."
+  target: "hermanos"
+  translation: "I have two brothers and a sister."
+  source: tatoeba:459185
+  translation_source: tatoeba:453869
+  usage: "Plural hermanos can mean brothers or siblings: ¿Tienes hermanos? = Do you have any brothers or sisters?"
+  tags: [family, people]
+- id: sfz-0236
+  position: 236
+  headword: "pan"
+  pos: noun
+  gender: m
+  display: "el pan"
+  meaning: "bread"
+  example: "No tenemos más pan."
+  target: "pan"
+  translation: "We don't have any more bread."
+  source: tatoeba:1702648
+  translation_source: tatoeba:31118
+  usage: "pan is usually uncountable. In Mexico pan dulce means sweet pastries, often eaten at breakfast or with coffee."
+  tags: [food-drink]
+- id: sfz-0237
+  position: 237
+  headword: "leche"
+  pos: noun
+  gender: f
+  display: "la leche"
+  meaning: "milk"
+  example: "¿Quieres café con leche?"
+  target: "leche"
+  translation: "Do you want coffee with milk?"
+  source: authored
+  translation_source: authored
+  usage: "leche is feminine despite the -e ending: la leche fría."
+  tags: [food-drink]
+- id: sfz-0238
+  position: 238
+  headword: "carne"
+  pos: noun
+  gender: f
+  display: "la carne"
+  meaning: "meat"
+  example: "Carne, por favor."
+  target: "Carne"
+  translation: "Meat, please."
+  source: tatoeba:501961
+  translation_source: tatoeba:281018
+  usage: "carne on its own often means beef. Specific meats: carne de res (beef, Mexico), carne de cerdo or puerco (pork)."
+  tags: [food-drink]
+- id: sfz-0239
+  position: 239
+  headword: "pollo"
+  pos: noun
+  gender: m
+  display: "el pollo"
+  meaning: "chicken (as food)"
+  example: "Hoy vamos a comer pollo."
+  target: "pollo"
+  translation: "We're having chicken today."
+  source: authored
+  translation_source: authored
+  usage: "pollo is chicken as food or a young bird. The live hen is la gallina."
+  tags: [food-drink]
+- id: sfz-0240
+  position: 240
+  headword: "huevo"
+  pos: noun
+  gender: m
+  display: "el huevo"
+  meaning: "egg"
+  example: "Por favor, ¿dónde están los huevos?"
+  target: "huevos"
+  translation: "Where are the eggs, please?"
+  source: tatoeba:2756
+  translation_source: tatoeba:1565
+  usage: "The h is silent: say “WEH-vo”. huevos a la mexicana = scrambled with tomato, onion and chile."
+  region: "In Mexico huevos is also crude slang, so some speakers say blanquillos for eggs to avoid jokes."
+  tags: [food-drink]
+- id: sfz-0241
+  position: 241
+  headword: "fruta"
+  pos: noun
+  gender: f
+  display: "la fruta"
+  meaning: "fruit"
+  example: "Ella come mucha fruta."
+  target: "fruta"
+  translation: "She eats a lot of fruit."
+  source: authored
+  translation_source: authored
+  usage: "Like English, fruta is often uncountable: mucha fruta. Plural frutas = kinds or pieces of fruit."
+  tags: [food-drink]
+- id: sfz-0242
+  position: 242
+  headword: "cocina"
+  pos: noun
+  gender: f
+  display: "la cocina"
+  meaning: "kitchen"
+  example: "¿Está papá en la cocina?"
+  target: "cocina"
+  translation: "Is Dad in the kitchen?"
+  source: tatoeba:1129865
+  translation_source: tatoeba:5229074
+  usage: "Also cooking or cuisine: la cocina mexicana. Without an article, cocina is also “he/she cooks”: Mi papá cocina muy bien."
+  tags: [home, food-drink]
+- id: sfz-0243
+  position: 243
+  headword: "mesa"
+  pos: noun
+  gender: f
+  display: "la mesa"
+  meaning: "table"
+  example: "La comida está en la mesa."
+  target: "mesa"
+  translation: "The food is on the table."
+  source: authored
+  translation_source: authored
+  usage: "en la mesa = on the table or at the table. poner la mesa = to set the table."
+  tags: [home]
+- id: sfz-0244
+  position: 244
+  headword: "cama"
+  pos: noun
+  gender: f
+  display: "la cama"
+  meaning: "bed"
+  example: "¡Me voy a la cama!"
+  target: "cama"
+  translation: "I'm going to bed."
+  source: tatoeba:475569
+  translation_source: tatoeba:139763
+  usage: "Note the article: ir a la cama = to go to bed; estar en la cama = to be in bed."
+  tags: [home]
+- id: sfz-0245
+  position: 245
+  headword: "baño"
+  pos: noun
+  gender: m
+  display: "el baño"
+  meaning: "bathroom, restroom; bath"
+  example: "¿Dónde está el baño?"
+  target: "baño"
+  translation: "Where is the bathroom?"
+  source: authored
+  translation_source: authored
+  usage: "The polite way to ask for a toilet anywhere, including restaurants. ñ sounds like the ny in canyon: BA-nyo."
+  region: "In Mexico public restrooms may also be labelled sanitarios; Spain also says el servicio or el aseo."
+  tags: [home, places]
+- id: sfz-0246
+  position: 246
+  headword: "cuarto"
+  pos: noun
+  gender: m
+  display: "el cuarto"
+  meaning: "room; bedroom"
+  example: "Mi cuarto es muy pequeño."
+  target: "cuarto"
+  translation: "My room is very small."
+  source: authored
+  translation_source: authored
+  usage: "Also a quarter: las ocho y cuarto = a quarter past eight. In Mexico mi cuarto usually means my bedroom."
+  region: "Mexico favours cuarto (or recámara for bedroom); Spain prefers habitación or dormitorio."
+  tags: [home]
+- id: sfz-0247
+  position: 247
+  headword: "ventana"
+  pos: noun
+  gender: f
+  display: "la ventana"
+  meaning: "window"
+  example: "Por favor, cierra la ventana."
+  target: "ventana"
+  translation: "Please close the window."
+  source: tatoeba:495332
+  translation_source: tatoeba:274242
+  usage: "A car or ticket window is la ventanilla. por la ventana = through or out of the window."
+  tags: [home]
+- id: sfz-0248
+  position: 248
+  headword: "calle"
+  pos: noun
+  gender: f
+  display: "la calle"
+  meaning: "street"
+  example: "¿Cuál es el nombre de esta calle, por favor?"
+  target: "calle"
+  translation: "What's the name of this street, please?"
+  source: tatoeba:475340
+  translation_source: tatoeba:61662
+  usage: "Feminine despite -e. en la calle = in the street, also outside or out of the house. In Mexico ll sounds like y: CA-ye."
+  tags: [places]
+- id: sfz-0249
+  position: 249
+  headword: "carro"
+  pos: noun
+  gender: m
+  display: "el carro"
+  meaning: "car"
+  example: "Mi papá tiene un carro nuevo."
+  target: "carro"
+  translation: "My dad has a new car."
+  source: authored
+  translation_source: authored
+  usage: "Roll the double rr strongly. Compare caro (expensive), with a single tap r."
+  region: "carro: Mexico, Central America, Colombia, Venezuela. auto: Argentina, Chile. coche: Spain."
+  tags: [transport]
+- id: sfz-0250
+  position: 250
+  headword: "escuela"
+  pos: noun
+  gender: f
+  display: "la escuela"
+  meaning: "school"
+  example: "La escuela empieza a las nueve."
+  target: "escuela"
+  translation: "School starts at nine."
+  source: tatoeba:445683
+  translation_source: tatoeba:716137
+  usage: "Spanish keeps the article where English drops it: ir a la escuela = to go to school."
+  tags: [school, places]
+- id: sfz-0251
+  position: 251
+  headword: "tienda"
+  pos: noun
+  gender: f
+  display: "la tienda"
+  meaning: "store, shop"
+  example: "¿Qué compró ella en la tienda?"
+  target: "tienda"
+  translation: "What did she buy at the store?"
+  source: tatoeba:488855
+  translation_source: adapted from tatoeba:311372
+  usage: "In Mexico la tienda often means the small corner store. tienda de campaña = tent."
+  tags: [places, money]
+- id: sfz-0252
+  position: 252
+  headword: "mercado"
+  pos: noun
+  gender: m
+  display: "el mercado"
+  meaning: "market"
+  example: "Compramos la fruta en el mercado."
+  target: "mercado"
+  translation: "We buy our fruit at the market."
+  source: authored
+  translation_source: authored
+  usage: "In Mexico el mercado is usually a covered public market with food stalls; a weekly street market is a tianguis."
+  tags: [places, food-drink]
+- id: sfz-0253
+  position: 253
+  headword: "desayuno"
+  pos: noun
+  gender: m
+  display: "el desayuno"
+  meaning: "breakfast"
+  example: "¿Qué hay de desayuno?"
+  target: "desayuno"
+  translation: "What's for breakfast?"
+  source: authored
+  translation_source: authored
+  usage: "¿Qué hay de…? = What's for…? The verb is desayunar (to have breakfast); desayuno is also “I have breakfast”."
+  tags: [food-drink, time]
+- id: sfz-0254
+  position: 254
+  headword: "cena"
+  pos: noun
+  gender: f
+  display: "la cena"
+  meaning: "dinner, supper (evening meal)"
+  example: "La cena es a las ocho."
+  target: "cena"
+  translation: "Dinner is at eight."
+  source: authored
+  translation_source: authored
+  usage: "la cena is the evening meal; in Mexico the main meal, la comida, is eaten mid-afternoon. Verb: cenar = to have dinner."
+  tags: [food-drink, time]
+- id: sfz-0255
+  position: 255
+  headword: "hambre"
+  pos: noun
+  gender: el-f
+  display: "el hambre"
+  meaning: "hunger"
+  example: "¿Cuándo comemos? ¡Tengo hambre!"
+  target: "hambre"
+  translation: "When are we eating? I'm hungry!"
+  source: tatoeba:2963
+  translation_source: tatoeba:2073
+  usage: "Use tener, not estar: tengo hambre = I'm hungry; tengo mucha hambre = I'm very hungry (feminine, like agua)."
+  tags: [food-drink, body]
+- id: sfz-0256
+  position: 256
+  headword: "sed"
+  pos: noun
+  gender: f
+  display: "la sed"
+  meaning: "thirst"
+  example: "Tenía hambre y sed."
+  target: "sed"
+  translation: "I was hungry and thirsty."
+  source: tatoeba:473471
+  translation_source: tatoeba:475748
+  usage: "Like hambre, it goes with tener: tengo sed = I'm thirsty; tengo mucha sed = I'm very thirsty."
+  tags: [food-drink, body]
+- id: sfz-0257
+  position: 257
+  headword: "frío"
+  pos: adjective
+  meaning: "cold"
+  example: "¿Me darías algo frío de beber?"
+  target: "frío"
+  translation: "Would you give me something cold to drink?"
+  source: tatoeba:1134288
+  translation_source: tatoeba:25014
+  forms: "frío, fría, fríos, frías · el frío (the cold)"
+  usage: "Weather: hace frío. A person: tengo frío. A thing: está frío (el café está frío)."
+  tags: [description, weather]
+- id: sfz-0258
+  position: 258
+  headword: "calor"
+  pos: noun
+  gender: m
+  display: "el calor"
+  meaning: "heat"
+  example: "¡Qué calor hace!"
+  target: "calor"
+  translation: "It's so hot!"
+  resolve: {hace: hacer}
+  source: tatoeba:1705361
+  translation_source: authored
+  usage: "Weather: hace calor = it's hot. A person: tengo calor = I'm hot. Never estoy caliente for feeling hot."
+  tags: [weather]
+- id: sfz-0259
+  position: 259
+  headword: "tarde"
+  pos: noun
+  gender: f
+  display: "la tarde"
+  meaning: "afternoon; early evening"
+  example: "Vamos mañana por la tarde."
+  target: "tarde"
+  translation: "Let's go tomorrow afternoon."
+  source: tatoeba:1713890
+  translation_source: tatoeba:1907151
+  usage: "por la tarde (en la tarde in Mexico) = in the afternoon; buenas tardes = good afternoon. As an adverb, tarde means late: llegar tarde."
+  tags: [time]
+- id: sfz-0260
+  position: 260
+  headword: "temprano"
+  pos: adverb
+  meaning: "early"
+  example: "Mañana tengo que salir temprano."
+  target: "temprano"
+  translation: "Tomorrow I have to leave early."
+  source: authored
+  translation_source: authored
+  usage: "The opposite of tarde (late). más temprano = earlier."
+  tags: [time]
+- id: sfz-0261
+  position: 261
+  headword: "ayer"
+  pos: adverb
+  meaning: "yesterday"
+  example: "Ayer terminé el trabajo."
+  target: "Ayer"
+  translation: "I finished the work yesterday."
+  source: tatoeba:503565
+  translation_source: tatoeba:47635
+  usage: "ayer usually goes with the simple past: terminé, fui. anoche = last night; antier (Mexico) = the day before yesterday."
+  tags: [time]
+- id: sfz-0262
+  position: 262
+  headword: "mes"
+  pos: noun
+  gender: m
+  display: "el mes"
+  meaning: "month"
+  example: "Solo nos vemos una vez al mes."
+  target: "mes"
+  translation: "We only see each other once a month."
+  source: authored
+  translation_source: authored
+  forms: "el mes · los meses"
+  usage: "una vez al mes = once a month; el mes que viene = next month. hace un mes = a month ago."
+  tags: [time]
+- id: sfz-0263
+  position: 263
+  headword: "número"
+  pos: noun
+  gender: m
+  display: "el número"
+  meaning: "number"
+  example: "¿Me das tu número?"
+  target: "número"
+  translation: "Can I have your number?"
+  source: authored
+  translation_source: authored
+  usage: "¿Me das…? is a casual, polite way to ask for something. número also means size for shoes: ¿Qué número calzas?"
+  tags: [numbers, communication]
+- id: sfz-0264
+  position: 264
+  headword: "teléfono"
+  pos: noun
+  gender: m
+  display: "el teléfono"
+  meaning: "telephone, phone"
+  example: "Él está hablando por teléfono."
+  target: "teléfono"
+  translation: "He is talking on the phone."
+  source: tatoeba:534045
+  translation_source: tatoeba:1869018
+  usage: "On the phone = por teléfono, with no article. teléfono can mean a landline or any phone; a mobile is usually el celular."
+  tags: [communication]
+- id: sfz-0265
+  position: 265
+  headword: "celular"
+  pos: noun
+  gender: m
+  display: "el celular"
+  meaning: "cell phone, mobile phone"
+  example: "No encuentro mi celular."
+  target: "celular"
+  translation: "I can't find my phone."
+  source: authored
+  translation_source: authored
+  usage: "Short for teléfono celular, so it's masculine. Spanish often uses a plain verb where English adds can: No encuentro = I can't find."
+  region: "celular: Mexico and most of Latin America. Spain says el móvil."
+  tags: [communication]
+- id: sfz-0266
+  position: 266
+  headword: "libro"
+  pos: noun
+  gender: m
+  display: "el libro"
+  meaning: "book"
+  example: "¿Quién escribió este libro?"
+  target: "libro"
+  translation: "Who wrote this book?"
+  source: tatoeba:449956
+  translation_source: tatoeba:40452
+  usage: "A bookshop is una librería; a library is una biblioteca."
+  tags: [school, media]
+- id: sfz-0267
+  position: 267
+  headword: "papel"
+  pos: noun
+  gender: m
+  display: "el papel"
+  meaning: "paper"
+  example: "No hay papel en el baño."
+  target: "papel"
+  translation: "There's no toilet paper in the bathroom."
+  source: authored
+  translation_source: authored
+  usage: "un papel = a piece of paper. Also a role: el papel de… = the role of…"
+  region: "Toilet paper: papel de baño (Mexico), papel higiénico (general), papel confort (Chile)."
+  tags: [home, school]
+- id: sfz-0268
+  position: 268
+  headword: "foto"
+  pos: noun
+  gender: f
+  display: "la foto"
+  meaning: "photo, picture"
+  example: "¿Nos tomas una foto?"
+  target: "foto"
+  translation: "Can you take a photo of us?"
+  source: authored
+  translation_source: authored
+  usage: "Feminine despite -o: it's short for la fotografía. Latin America says tomar una foto; Spain also says hacer una foto."
+  tags: [media]
+- id: sfz-0269
+  position: 269
+  headword: "música"
+  pos: noun
+  gender: f
+  display: "la música"
+  meaning: "music"
+  example: "¿Qué música te gusta?"
+  target: "música"
+  translation: "What kind of music do you like?"
+  source: authored
+  translation_source: authored
+  usage: "The stress is on the first syllable: MÚ-si-ca. A musician is un músico or una música."
+  tags: [media]
+- id: sfz-0270
+  position: 270
+  headword: "película"
+  pos: noun
+  gender: f
+  display: "la película"
+  meaning: "movie, film"
+  example: "¿Cómo termina la película?"
+  target: "película"
+  translation: "How does the movie end?"
+  source: tatoeba:1695566
+  translation_source: adapted from tatoeba:49562
+  usage: "ver una película = to watch a movie. In Mexico people often say ir al cine for going to the movies; informal: una peli."
+  tags: [media]
+- id: sfz-0271
+  position: 271
+  headword: "fiesta"
+  pos: noun
+  gender: f
+  display: "la fiesta"
+  meaning: "party"
+  example: "Nadie vino a la fiesta."
+  target: "fiesta"
+  translation: "Nobody came to the party."
+  resolve: {vino: venir}
+  source: tatoeba:454580
+  translation_source: tatoeba:276610
+  usage: "fiesta is a party of any size; it can also mean a public holiday or festival: las fiestas patrias."
+  tags: [people]
+- id: sfz-0272
+  position: 272
+  headword: "juego"
+  pos: noun
+  gender: m
+  display: "el juego"
+  meaning: "game"
+  example: "Es solo un juego."
+  target: "juego"
+  translation: "It's only a game."
+  source: tatoeba:1114324
+  translation_source: tatoeba:1112294
+  usage: "Noun from jugar; juego is also “I play”. A sports match is usually un partido, not un juego, in many countries."
+  tags: [media]
+- id: sfz-0273
+  position: 273
+  headword: "perro"
+  pos: noun
+  gender: m/f
+  display: "el perro · la perra"
+  meaning: "dog"
+  example: "Ese perro es grande."
+  target: "perro"
+  translation: "That dog is big."
+  source: tatoeba:449740
+  translation_source: tatoeba:68734
+  usage: "Roll the rr: pe-rro. Compare pero (but), with a single tap."
+  tags: [animals]
+- id: sfz-0274
+  position: 274
+  headword: "gato"
+  pos: noun
+  gender: m/f
+  display: "el gato · la gata"
+  meaning: "cat"
+  example: "Hay un gato en la cocina."
+  target: "gato"
+  translation: "There is a cat in the kitchen."
+  source: tatoeba:490858
+  translation_source: tatoeba:275410
+  usage: "el gato is also a car jack. Use el gato for a cat of unknown sex."
+  tags: [animals]
+- id: sfz-0275
+  position: 275
+  headword: "viejo"
+  pos: adjective
+  meaning: "old"
+  example: "Mi padre no es tan viejo como parece."
+  target: "viejo"
+  translation: "My father is not as old as he looks."
+  source: tatoeba:495345
+  translation_source: tatoeba:319119
+  forms: "viejo, vieja, viejos, viejas"
+  usage: "For people, mayor is more polite than viejo: una señora mayor. tan … como = as … as."
+  more: "Before a noun viejo can mean long-standing: un viejo amigo = an old (long-time) friend. In Mexico, mi viejo / mi vieja is a casual way to say my dad, my mom or my partner."
+  tags: [description]
+- id: sfz-0276
+  position: 276
+  headword: "joven"
+  pos: adjective
+  meaning: "young"
+  example: "Ya no soy joven."
+  target: "joven"
+  translation: "I'm not young anymore."
+  source: tatoeba:1698588
+  translation_source: tatoeba:2547146
+  forms: "joven (masculine and feminine) · jóvenes (plural, note the accent)"
+  usage: "Same form for both genders. As a noun, un / una joven = a young person; in Mexico ¡Joven! politely calls a waiter or shop assistant."
+  tags: [description, people]
+- id: sfz-0277
+  position: 277
+  headword: "bonito"
+  pos: adjective
+  meaning: "pretty, nice"
+  example: "Tu casa es muy bonita."
+  target: "bonita"
+  translation: "Your house is very nice."
+  source: authored
+  translation_source: authored
+  forms: "bonito, bonita, bonitos, bonitas"
+  usage: "bonito is pretty or lovely for things, places and people. bello and hermoso are stronger; lindo is very common in Latin America."
+  tags: [description]
+- id: sfz-0278
+  position: 278
+  headword: "feliz"
+  pos: adjective
+  meaning: "happy"
+  example: "Él parecía muy feliz."
+  target: "feliz"
+  translation: "He looked very happy."
+  source: tatoeba:452941
+  translation_source: tatoeba:292051
+  forms: "feliz (masculine and feminine) · felices (plural: z becomes c)"
+  usage: "Both ser feliz (a happy person) and estar feliz (happy right now) are used. ¡Feliz cumpleaños! = Happy birthday!"
+  tags: [feelings, description]
+- id: sfz-0279
+  position: 279
+  headword: "triste"
+  pos: adjective
+  meaning: "sad"
+  example: "¡Pero qué triste fue la película!"
+  target: "triste"
+  translation: "What a sad movie it was!"
+  source: tatoeba:1705359
+  translation_source: tatoeba:36064
+  forms: "triste (masculine and feminine) · tristes (plural)"
+  usage: "estar triste = to feel sad; ser triste = to be a sad thing (una película triste). ¡Qué triste! = How sad!"
+  tags: [feelings, description]
+- id: sfz-0280
+  position: 280
+  headword: "cansado"
+  pos: adjective
+  meaning: "tired"
+  example: "Estoy cansado, creo que me voy a la cama."
+  target: "cansado"
+  translation: "I'm tired; I think I'm going to go to bed."
+  resolve: {creo: creer}
+  source: tatoeba:475263
+  translation_source: tatoeba:474803
+  forms: "cansado, cansada, cansados, cansadas"
+  usage: "Use estar for feeling tired: estoy cansada (a woman speaking). ser cansado means to be tiring."
+  tags: [feelings, body]
+- id: sfz-0281
+  position: 281
+  headword: "ocupado"
+  pos: adjective
+  meaning: "busy"
+  example: "Ahora no estoy ocupado."
+  target: "ocupado"
+  translation: "I'm not busy now."
+  source: tatoeba:1703010
+  translation_source: tatoeba:257627
+  forms: "ocupado, ocupada, ocupados, ocupadas"
+  usage: "With estar. It also means taken or occupied: ¿Está ocupado? = Is this seat taken? / Is someone in there? (bathroom)."
+  tags: [description, work]
+- id: sfz-0282
+  position: 282
+  headword: "fácil"
+  pos: adjective
+  meaning: "easy"
+  example: "Aprender español no es fácil."
+  target: "fácil"
+  translation: "Learning Spanish isn't easy."
+  source: authored
+  translation_source: authored
+  forms: "fácil (masculine and feminine) · fáciles (plural)"
+  usage: "An infinitive can be the subject: Aprender español… = Learning Spanish… The stress is on the first syllable: FÁ-cil."
+  tags: [description]
+- id: sfz-0283
+  position: 283
+  headword: "difícil"
+  pos: adjective
+  meaning: "difficult, hard"
+  example: "Eso es difícil de decir."
+  target: "difícil"
+  translation: "That's hard to say."
+  source: tatoeba:1713366
+  translation_source: tatoeba:42129
+  forms: "difícil (masculine and feminine) · difíciles (plural)"
+  usage: "difícil de + infinitive when the thing is the subject: difícil de decir. Es difícil + infinitive for the general case: Es difícil decir."
+  tags: [description]
+- id: sfz-0284
+  position: 284
+  headword: "caro"
+  pos: adjective
+  meaning: "expensive"
+  example: "No puedo comprar un libro tan caro."
+  target: "caro"
+  translation: "I can't buy a book this expensive."
+  source: tatoeba:1115721
+  translation_source: tatoeba:41375
+  forms: "caro, cara, caros, caras"
+  usage: "Single tap r: caro (expensive) vs carro (car). Also an adverb: Cuesta caro = it costs a lot."
+  tags: [money, description]
+- id: sfz-0285
+  position: 285
+  headword: "barato"
+  pos: adjective
+  meaning: "cheap, inexpensive"
+  example: "Aquí la fruta es muy barata."
+  target: "barata"
+  translation: "Fruit is very cheap here."
+  source: authored
+  translation_source: authored
+  forms: "barato, barata, baratos, baratas"
+  usage: "barato is neutral, not insulting: something good and cheap. The opposite is caro."
+  tags: [money, description]
+- id: sfz-0286
+  position: 286
+  headword: "rápido"
+  pos: adjective
+  meaning: "fast, quick"
+  example: "Es un carro muy rápido."
+  target: "rápido"
+  translation: "It's a very fast car."
+  source: authored
+  translation_source: authored
+  forms: "rápido, rápida, rápidos, rápidas"
+  usage: "In Latin America rápido is also used as an adverb: Habla muy rápido = He talks very fast. ¡Rápido! = Quick!"
+  tags: [description]
+- id: sfz-0287
+  position: 287
+  headword: "lento"
+  pos: adjective
+  meaning: "slow"
+  example: "Mi celular es muy lento."
+  target: "lento"
+  translation: "My phone is very slow."
+  source: authored
+  translation_source: authored
+  forms: "lento, lenta, lentos, lentas"
+  usage: "The opposite of rápido. As an adverb, lento or despacio = slowly: Habla más lento, por favor."
+  tags: [description]
+- id: sfz-0288
+  position: 288
+  headword: "caliente"
+  pos: adjective
+  meaning: "hot (to the touch)"
+  example: "El café está muy caliente."
+  target: "caliente"
+  translation: "The coffee is very hot."
+  source: authored
+  translation_source: authored
+  forms: "caliente (masculine and feminine) · calientes (plural)"
+  usage: "For things and food. For weather say hace calor; for feeling hot say tengo calor. Estoy caliente about yourself sounds sexual."
+  tags: [description, food-drink]
+- id: sfz-0289
+  position: 289
+  headword: "listo"
+  pos: adjective
+  meaning: "ready"
+  example: "Estoy listo para irme."
+  target: "listo"
+  translation: "I'm ready to go."
+  resolve: {para: para}
+  source: tatoeba:1127400
+  translation_source: tatoeba:1110317
+  forms: "listo, lista, listos, listas"
+  usage: "estar listo = to be ready; ser listo = to be clever. Alone, ¡Listo! = Done! / All set!"
+  tags: [description]
+- id: sfz-0290
+  position: 290
+  headword: "seguro"
+  pos: adjective
+  meaning: "sure"
+  example: "¿Estás seguro?"
+  target: "seguro"
+  translation: "Are you sure?"
+  source: tatoeba:2532
+  translation_source: tatoeba:1326
+  forms: "seguro, segura, seguros, seguras"
+  usage: "estar seguro = to be sure; ser seguro = to be safe (Es un lugar seguro). As a noun, el seguro = insurance."
+  tags: [description]
+- id: sfz-0291
+  position: 291
+  headword: "cierto"
+  pos: adjective
+  meaning: "true"
+  example: "No puede ser cierto."
+  target: "cierto"
+  translation: "It can't be true."
+  source: tatoeba:449685
+  translation_source: tatoeba:42088
+  forms: "cierto, cierta, ciertos, ciertas"
+  usage: "Es cierto = it's true (like Es verdad). Before a noun it means certain: cierta persona. Por cierto = by the way."
+  tags: [description, communication]
+- id: sfz-0292
+  position: 292
+  headword: "posible"
+  pos: adjective
+  meaning: "possible"
+  example: "¿Cómo es posible?"
+  target: "posible"
+  translation: "How's this possible?"
+  source: tatoeba:1153723
+  translation_source: tatoeba:2844951
+  forms: "posible (masculine and feminine) · posibles (plural)"
+  usage: "lo antes posible = as soon as possible. The opposite is imposible."
+  tags: [description]
+- id: sfz-0293
+  position: 293
+  headword: "importante"
+  pos: adjective
+  meaning: "important"
+  example: "¡Nunca tienes tiempo para las cosas importantes!"
+  target: "importantes"
+  translation: "You never have time for important things!"
+  resolve: {para: para}
+  source: tatoeba:2697
+  translation_source: tatoeba:1494
+  forms: "importante (masculine and feminine) · importantes (plural)"
+  usage: "Lo importante es… = The important thing is… Related verb: importar (to matter)."
+  tags: [description]
+- id: sfz-0294
+  position: 294
+  headword: "diferente"
+  pos: adjective
+  meaning: "different"
+  example: "Hoy pareces diferente."
+  target: "diferente"
+  translation: "You look different today."
+  source: tatoeba:831401
+  translation_source: tatoeba:242663
+  forms: "diferente (masculine and feminine) · diferentes (plural)"
+  usage: "different from = diferente de (or a). distinto is a common synonym."
+  tags: [description]
+- id: sfz-0295
+  position: 295
+  headword: "igual"
+  pos: adjective
+  meaning: "the same; equal"
+  example: "Los dos son iguales."
+  target: "iguales"
+  translation: "They're both the same."
+  source: authored
+  translation_source: authored
+  forms: "igual (masculine and feminine) · iguales (plural)"
+  usage: "igual a = the same as. Me da igual = I don't mind / It's all the same to me. In Mexico igual can also mean maybe."
+  tags: [description]
+- id: sfz-0296
+  position: 296
+  headword: "largo"
+  pos: adjective
+  meaning: "long"
+  example: "Bueno, la noche es muy larga, ¿no?"
+  target: "larga"
+  translation: "Well, the night is quite long, isn't it?"
+  source: tatoeba:2750
+  translation_source: tatoeba:1559
+  forms: "largo, larga, largos, largas"
+  usage: "The opposite is corto (short). A sentence-final ¿no? asks for agreement, like “isn't it?”."
+  false_friend: "largo = long, not large. Large is grande."
+  tags: [description]
+- id: sfz-0297
+  position: 297
+  headword: "alto"
+  pos: adjective
+  meaning: "tall"
+  example: "Tu padre es alto."
+  target: "alto"
+  translation: "Your father is tall."
+  source: tatoeba:445794
+  translation_source: tatoeba:70957
+  forms: "alto, alta, altos, altas"
+  usage: "Also high or loud: en voz alta = out loud. ¡Alto! = Stop! (on road signs in Mexico)."
+  tags: [description]
+- id: sfz-0298
+  position: 298
+  headword: "bajo"
+  pos: adjective
+  meaning: "short (height); low"
+  example: "Mi hermano es más bajo que yo."
+  target: "bajo"
+  translation: "My brother is shorter than me."
+  source: authored
+  translation_source: authored
+  forms: "bajo, baja, bajos, bajas"
+  usage: "For people, short = bajo; for things like hair or time, short = corto. Also quiet: en voz baja = quietly."
+  tags: [description]
+- id: sfz-0299
+  position: 299
+  headword: "fuerte"
+  pos: adjective
+  meaning: "strong"
+  example: "El café está muy fuerte."
+  target: "fuerte"
+  translation: "The coffee is very strong."
+  source: authored
+  translation_source: authored
+  forms: "fuerte (masculine and feminine) · fuertes (plural)"
+  usage: "For people, drinks, flavours and wind. Also loud: Habla más fuerte = Speak louder."
+  tags: [description, food-drink]
+- id: sfz-0300
+  position: 300
+  headword: "rico"
+  pos: adjective
+  meaning: "tasty, delicious"
+  example: "¡Qué rico está el pollo!"
+  target: "rico"
+  translation: "The chicken is so good!"
+  source: authored
+  translation_source: authored
+  forms: "rico, rica, ricos, ricas"
+  usage: "estar rico = to taste good; ser rico = to be rich. ¡Qué rico! is a very common Mexican way to say “Yum!”."
+  tags: [food-drink, description]

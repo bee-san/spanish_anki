@@ -20,6 +20,10 @@ validate = [
 asr = [
     "faster-whisper==1.2.1",
 ]
+fonts = [
+    "fonttools==4.66.1",
+    "brotli==1.2.0",
+]
 
 [tool.uv]
 package = false

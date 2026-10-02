@@ -1,0 +1,1359 @@
+# Spanish From Zero · canonical vocabulary, positions 701–800.
+# Field reference: docs/DATA.md. `id` is stable and never reused; `position` is the teaching order.
+- id: "sfz-0701"
+  position: 701
+  headword: "pena"
+  pos: noun
+  gender: f
+  display: "la pena"
+  meaning: "pity; sorrow"
+  example: "Siento pena por Tom."
+  target: "pena"
+  translation: "I feel sorry for Tom."
+  source: "tatoeba:1713624"
+  translation_source: "tatoeba:1422798"
+  usage: "¡Qué pena! = What a shame! In Mexico pena also means embarrassment: Me da pena = I'm embarrassed, I feel shy."
+  tags: [feelings]
+- id: "sfz-0702"
+  position: 702
+  headword: "vale la pena"
+  pos: expression
+  meaning: "it's worth it"
+  example: "Valió la pena."
+  target: "Valió la pena"
+  translation: "It was worth it."
+  source: "tatoeba:9706596"
+  translation_source: "tatoeba:1897737"
+  forms: "vale la pena (it's worth it) · valió la pena (it was worth it) · no vale la pena (it's not worth it)"
+  usage: "Add an infinitive for what is worth doing: Vale la pena ver esta película. Only valer changes; la pena stays the same."
+  tags: [expression]
+- id: "sfz-0703"
+  position: 703
+  headword: "mente"
+  pos: noun
+  gender: f
+  display: "la mente"
+  meaning: "mind"
+  example: "Él puede leer mentes."
+  target: "mentes"
+  translation: "He can read minds."
+  source: "tatoeba:1684101"
+  translation_source: "adapted from tatoeba:1667919"
+  usage: "Useful pattern: tener en mente = to keep in mind. The adverb ending -mente (rápidamente) comes from this word."
+  tags: [body]
+- id: "sfz-0704"
+  position: 704
+  headword: "exactamente"
+  pos: adverb
+  meaning: "exactly"
+  example: "¿Qué dijiste exactamente?"
+  target: "exactamente"
+  translation: "What exactly did you say?"
+  source: "tatoeba:2061263"
+  translation_source: "tatoeba:1886742"
+  usage: "-mente turns an adjective into an adverb, like English -ly: exacto → exactamente. ¡Exacto! alone is the usual way to say “Exactly!”."
+  tags: [description]
+- id: "sfz-0705"
+  position: 705
+  headword: "habitación"
+  pos: noun
+  gender: f
+  display: "la habitación"
+  meaning: "room; bedroom"
+  example: "Tengo que limpiar mi habitación."
+  target: "habitación"
+  translation: "I have to clean my room."
+  source: "tatoeba:445679"
+  translation_source: "tatoeba:258316"
+  usage: "Words ending in -ción are feminine and lose the accent in the plural: las habitaciones. In hotels it means a room you book."
+  region: "In Mexico a bedroom at home is more often el cuarto or la recámara."
+  tags: [home]
+- id: "sfz-0706"
+  position: 706
+  headword: "llenar"
+  pos: verb
+  meaning: "to fill out (a form); to fill"
+  example: "Tengo que llenar estos papeles para el banco."
+  target: "llenar"
+  translation: "I have to fill out these papers for the bank."
+  source: authored
+  translation_source: authored
+  forms: "lleno (I fill) · llenas · llena · llenamos · llenan"
+  usage: "Related to the adjective lleno (full). Llenar works for both filling a glass and filling in a form."
+  tags: [everyday-verb]
+- id: "sfz-0707"
+  position: 707
+  headword: "lindo"
+  pos: adjective
+  meaning: "lovely; pretty; nice"
+  example: "¡Qué lindo día!"
+  target: "lindo"
+  translation: "What a beautiful day!"
+  source: "tatoeba:1101081"
+  translation_source: "tatoeba:1108267"
+  forms: "lindo, linda, lindos, lindas"
+  usage: "Warmer and more everyday than hermoso. It describes people, places, things and kind gestures: ¡Qué lindo! = How sweet!"
+  region: "Very common in Mexico and Latin America; Spain prefers bonito."
+  tags: [description]
+- id: "sfz-0708"
+  position: 708
+  headword: "sociedad"
+  pos: noun
+  gender: f
+  display: "la sociedad"
+  meaning: "society"
+  example: "La sociedad está cambiando."
+  target: "sociedad"
+  translation: "Society is changing."
+  source: "tatoeba:2884269"
+  translation_source: "tatoeba:2423889"
+  usage: "Nouns ending in -dad are feminine. Spanish uses the article for general ideas where English has none: la sociedad = society."
+  tags: [people]
+- id: "sfz-0709"
+  position: 709
+  headword: "común"
+  pos: adjective
+  meaning: "common"
+  example: "Tenemos algo en común."
+  target: "común"
+  translation: "We have something in common."
+  source: "tatoeba:1248393"
+  translation_source: "tatoeba:2064769"
+  forms: "común (m/f) · comunes (plural, no accent)"
+  usage: "en común = in common. Also: sentido común = common sense; es común = it's usual."
+  tags: [description]
+- id: "sfz-0710"
+  position: 710
+  headword: "lanzar"
+  pos: verb
+  meaning: "to launch, to release; to throw"
+  example: "Ella va a lanzar su nueva canción mañana."
+  target: "lanzar"
+  translation: "She's going to release her new song tomorrow."
+  source: authored
+  translation_source: authored
+  forms: "lanzo (I throw) · lanzas · lanza · lanzamos · lanzan · past: lancé (z → c before e)"
+  usage: "Used for throwing a ball and for launching a product, song or rocket. lanzarse = to throw yourself, to dive in."
+  tags: [everyday-verb]
+- id: "sfz-0711"
+  position: 711
+  headword: "encargarse"
+  pos: verb
+  meaning: "to take care of; to be in charge of"
+  example: "No te preocupes, yo me encargo."
+  target: "me encargo"
+  translation: "Don't worry, I'll take care of it."
+  source: authored
+  translation_source: authored
+  forms: "me encargo · te encargas · se encarga · nos encargamos · se encargan · past: me encargué"
+  usage: "Followed by de: Ella se encarga de la cocina. Without -se, encargar means to order or entrust: Te encargo a mi perro."
+  tags: [everyday-verb, reflexive]
+- id: "sfz-0712"
+  position: 712
+  headword: "durar"
+  pos: verb
+  meaning: "to last"
+  example: "La película dura dos horas."
+  target: "dura"
+  translation: "The movie lasts two hours."
+  source: authored
+  translation_source: authored
+  forms: "dura (it lasts) · duran (they last) · duró (it lasted)"
+  usage: "Ask length with ¿Cuánto dura? = How long does it last? Don't confuse dura (it lasts) with the adjective duro, dura (hard)."
+  tags: [time, everyday-verb]
+- id: "sfz-0713"
+  position: 713
+  headword: "desarrollar"
+  pos: verb
+  meaning: "to develop"
+  example: "Leer desarrolla la mente."
+  target: "desarrolla"
+  translation: "Reading develops the mind."
+  source: "tatoeba:968547"
+  translation_source: "tatoeba:280624"
+  forms: "desarrollo (I develop) · desarrollas · desarrolla · desarrollamos · desarrollan"
+  usage: "Regular -ar verb. Common in un país desarrollado (a developed country) and desarrollar un programa (to develop software)."
+  tags: [work]
+- id: "sfz-0714"
+  position: 714
+  headword: "mitad"
+  pos: noun
+  gender: f
+  display: "la mitad"
+  meaning: "half"
+  example: "Dame la mitad."
+  target: "mitad"
+  translation: "Give me half."
+  source: "tatoeba:795885"
+  translation_source: "tatoeba:2043700"
+  usage: "la mitad is the noun (half of something): la mitad del dinero. Medio is the adjective: media hora."
+  tags: [numbers]
+- id: "sfz-0715"
+  position: 715
+  headword: "increíble"
+  pos: adjective
+  meaning: "incredible, amazing"
+  example: "¡Es increíble!"
+  target: "increíble"
+  translation: "It's incredible!"
+  source: "tatoeba:1034720"
+  translation_source: "tatoeba:1037184"
+  forms: "increíble (m/f) · increíbles"
+  usage: "Literally unbelievable (in- + creer). Used for both good surprises and annoyance: ¡Es increíble que no llamó!"
+  tags: [description]
+- id: "sfz-0716"
+  position: 716
+  headword: "daño"
+  pos: noun
+  gender: m
+  display: "el daño"
+  meaning: "harm; damage"
+  example: "Demasiado sol te hace daño."
+  target: "daño"
+  translation: "Too much sun is bad for you."
+  source: authored
+  translation_source: authored
+  usage: "hacer daño = to hurt, to be bad for: Me hice daño = I hurt myself. For physical damage to things, also los daños."
+  tags: [health]
+- id: "sfz-0717"
+  position: 717
+  headword: "reunión"
+  pos: noun
+  gender: f
+  display: "la reunión"
+  meaning: "meeting"
+  example: "La reunión está a punto de terminar."
+  target: "reunión"
+  translation: "The meeting is almost over."
+  source: "tatoeba:1706392"
+  translation_source: "tatoeba:3752309"
+  usage: "Used for work meetings and family get-togethers. Feminine like most -ión nouns; plural reuniones has no accent."
+  tags: [work]
+- id: "sfz-0718"
+  position: 718
+  headword: "experiencia"
+  pos: noun
+  gender: f
+  display: "la experiencia"
+  meaning: "experience"
+  example: "Hablo por experiencia."
+  target: "experiencia"
+  translation: "I speak from experience."
+  source: "tatoeba:4293872"
+  translation_source: "tatoeba:1578533"
+  usage: "Note por experiencia = from experience. For a job: tener experiencia = to have experience."
+  tags: [work]
+- id: "sfz-0719"
+  position: 719
+  headword: "maestro"
+  pos: noun
+  gender: m/f
+  display: "el maestro · la maestra"
+  meaning: "teacher"
+  example: "Soy maestra."
+  target: "maestra"
+  translation: "I am a teacher."
+  source: "tatoeba:436304"
+  translation_source: "tatoeba:259069"
+  usage: "No article after ser for jobs: Soy maestra, not Soy una maestra. maestro is typical for school; profesor for high school and university."
+  more: "maestro also means a master of a craft or art: un maestro de la cocina."
+  tags: [school, people, work]
+- id: "sfz-0720"
+  position: 720
+  headword: "estudio"
+  pos: noun
+  gender: m
+  display: "el estudio"
+  meaning: "studio; study"
+  example: "Mi hermano tiene un estudio de música en casa."
+  target: "estudio"
+  resolve: {música: música}
+  translation: "My brother has a music studio at home."
+  source: authored
+  translation_source: authored
+  usage: "Plural los estudios = studies, education: Terminó sus estudios. Watch out: estudio is also “I study” (from estudiar)."
+  tags: [school, work]
+- id: "sfz-0721"
+  position: 721
+  headword: "acá"
+  pos: adverb
+  meaning: "here (over here)"
+  example: "Acá estoy otra vez."
+  target: "Acá"
+  translation: "Here I am again."
+  source: "tatoeba:1683871"
+  translation_source: "tatoeba:3765039"
+  usage: "acá is a little vaguer than aquí and common with movement: Ven acá = Come over here. Its partner is allá (over there)."
+  region: "Used across Latin America; in Spain aquí is far more common."
+  tags: [places, function-word]
+- id: "sfz-0722"
+  position: 722
+  headword: "reunir"
+  pos: verb
+  meaning: "to gather, to collect"
+  example: "Tenemos que reunir información."
+  target: "reunir"
+  translation: "We have to gather information."
+  source: "tatoeba:1344956"
+  translation_source: "tatoeba:268519"
+  forms: "reúno (I gather) · reúnes · reúne · reunimos · reúnen"
+  usage: "reunirse = to meet, to get together: Nos reunimos los lunes. Note the written accent on reúno, reúne."
+  tags: [everyday-verb]
+- id: "sfz-0723"
+  position: 723
+  headword: "perdonar"
+  pos: verb
+  meaning: "to forgive"
+  example: "Nunca te perdonaré."
+  target: "perdonaré"
+  translation: "I will never forgive you."
+  source: "tatoeba:1684177"
+  translation_source: "tatoeba:1670005"
+  forms: "perdono (I forgive) · perdonas · perdona · perdonamos · perdonan · perdonaré (I will forgive)"
+  usage: "Polite commands work as “excuse me”: ¡Perdone! (formal), ¡Perdona! (informal), to get attention or say sorry."
+  tags: [feelings, everyday-verb]
+- id: "sfz-0724"
+  position: 724
+  headword: "suyo"
+  pos: pronoun
+  meaning: "his; hers; yours (formal); theirs"
+  example: "Es mío, no suyo."
+  target: "suyo"
+  translation: "It's mine, not his."
+  source: "tatoeba:458750"
+  translation_source: "tatoeba:458056"
+  forms: "suyo, suya, suyos, suyas (agrees with the thing owned)"
+  usage: "suyo can mean his, hers, yours or theirs; context decides. To be clear, say de él, de ella, de usted."
+  tags: [function-word]
+- id: "sfz-0725"
+  position: 725
+  headword: "cual"
+  pos: pronoun
+  meaning: "which (referring back)"
+  example: "Llegó tarde, lo cual no es normal en él."
+  target: "lo cual"
+  translation: "He arrived late, which isn't like him."
+  source: authored
+  translation_source: authored
+  forms: "el cual, la cual, los cuales, las cuales · lo cual (refers to a whole idea)"
+  usage: "Without an accent, cual links clauses, mostly in writing. With an accent, ¿cuál? asks which one."
+  tags: [function-word]
+- id: "sfz-0726"
+  position: 726
+  headword: "víctima"
+  pos: noun
+  gender: f
+  display: "la víctima"
+  meaning: "victim"
+  example: "La víctima fui yo."
+  target: "víctima"
+  translation: "I was the victim."
+  source: "tatoeba:7843315"
+  translation_source: "tatoeba:9525053"
+  usage: "Always feminine, even for a man: Él fue la víctima. Stress on the first syllable: VÍC-ti-ma."
+  tags: [people]
+- id: "sfz-0727"
+  position: 727
+  headword: "norte"
+  pos: noun
+  gender: m
+  display: "el norte"
+  meaning: "north"
+  example: "Ella viene del norte."
+  target: "norte"
+  translation: "She comes from the north."
+  source: "tatoeba:3981635"
+  translation_source: "tatoeba:2731737"
+  usage: "del norte = from the north. perder el norte = to lose your way, to lose your head."
+  region: "In Mexico el norte often means northern Mexico, or the United States."
+  tags: [places]
+- id: "sfz-0728"
+  position: 728
+  headword: "detrás"
+  pos: adverb
+  meaning: "behind"
+  example: "¡Mira detrás de ti!"
+  target: "detrás"
+  form_notes: {Mira: "look (tú command)"}
+  translation: "Look behind you!"
+  source: "tatoeba:474262"
+  translation_source: "tatoeba:473820"
+  usage: "Before a noun or pronoun add de: detrás de la casa, detrás de mí. atrás is used more for direction: ¡Vamos atrás!"
+  tags: [places, function-word]
+- id: "sfz-0729"
+  position: 729
+  headword: "publicar"
+  pos: verb
+  meaning: "to publish; to post"
+  example: "¿Cuándo se publicará tu libro?"
+  target: "se publicará"
+  translation: "When will your book be published?"
+  source: "tatoeba:1322527"
+  translation_source: "tatoeba:997873"
+  forms: "publico (I publish) · publicas · publica · publicamos · publican · past: publiqué (c → qu before e)"
+  usage: "se + verb often makes a passive: se publicará = it will be published. Also for social media: publicar una foto = to post a photo."
+  tags: [media, communication]
+- id: "sfz-0730"
+  position: 730
+  headword: "establecer"
+  pos: verb
+  meaning: "to establish; to state (a rule)"
+  example: "La ley establece que todos los hombres son iguales."
+  target: "establece"
+  translation: "The law says that all men are equal."
+  source: "tatoeba:886034"
+  translation_source: "tatoeba:321054"
+  forms: "establezco (I establish) · estableces · establece · establecemos · establecen"
+  usage: "Like conocer, the yo form adds z: establezco. establecerse = to settle (in a place)."
+  tags: [work]
+- id: "sfz-0731"
+  position: 731
+  headword: "caja"
+  pos: noun
+  gender: f
+  display: "la caja"
+  meaning: "box"
+  example: "Él puso todo su dinero en la caja."
+  target: "caja"
+  translation: "He put all his money in the box."
+  source: "tatoeba:454581"
+  translation_source: "tatoeba:298594"
+  usage: "In shops la caja is also the checkout or cash register: Pague en la caja. The j sounds like a strong English h."
+  tags: [home, money]
+- id: "sfz-0732"
+  position: 732
+  headword: "mencionar"
+  pos: verb
+  meaning: "to mention"
+  example: "Él lo mencionó."
+  target: "mencionó"
+  translation: "He mentioned it."
+  source: "tatoeba:1019275"
+  translation_source: "tatoeba:291434"
+  forms: "menciono (I mention) · mencionas · menciona · mencionamos · mencionan · mencionó (he/she mentioned)"
+  usage: "Takes a direct object with no preposition: mencionar algo, not mencionar de algo. Ni lo menciones = Don't mention it."
+  tags: [communication]
+- id: "sfz-0733"
+  position: 733
+  headword: "proponer"
+  pos: verb
+  meaning: "to propose, to suggest"
+  example: "¿Qué propones hacer?"
+  target: "propones"
+  translation: "What do you propose to do?"
+  source: "tatoeba:1693600"
+  translation_source: "tatoeba:3763434"
+  forms: "propongo (I propose) · propones · propone · proponemos · proponen · past: propuse, propuso"
+  usage: "Conjugates like poner: propongo, propuse. The noun is la propuesta (proposal)."
+  tags: [communication]
+- id: "sfz-0734"
+  position: 734
+  headword: "duro"
+  pos: adjective
+  meaning: "hard, tough"
+  example: "Él vivió una vida dura."
+  target: "dura"
+  translation: "He lived a hard life."
+  source: "tatoeba:477141"
+  translation_source: "tatoeba:291802"
+  forms: "duro, dura, duros, duras"
+  usage: "Hard to the touch or emotionally tough. As an adverb, trabajar duro = to work hard. For “difficult”, difícil is usual."
+  tags: [description]
+- id: "sfz-0735"
+  position: 735
+  headword: "edificio"
+  pos: noun
+  gender: m
+  display: "el edificio"
+  meaning: "building"
+  example: "¿Qué es aquel edificio?"
+  target: "edificio"
+  translation: "What's that building?"
+  source: "tatoeba:345599"
+  translation_source: "tatoeba:68433"
+  usage: "Five syllables: e-di-FI-cio. It is a building as a structure; the verb “to build” is construir."
+  tags: [places]
+- id: "sfz-0736"
+  position: 736
+  headword: "costar trabajo"
+  pos: expression
+  meaning: "to be hard (for someone) to do"
+  example: "Me cuesta trabajo entender su español."
+  target: "cuesta trabajo"
+  translation: "I find it hard to understand his Spanish."
+  source: authored
+  translation_source: authored
+  forms: "me cuesta trabajo (I find it hard) · te cuesta · le cuesta · me costó trabajo (it was hard for me)"
+  usage: "Works like gustar: the person goes in front as me, te, le. Follow it with an infinitive."
+  region: "Especially common in Mexico; elsewhere people often just say me cuesta."
+  tags: [expression]
+- id: "sfz-0737"
+  position: 737
+  headword: "jamás"
+  pos: adverb
+  meaning: "never (ever)"
+  example: "Si le digo la verdad, ella jamás me perdonará."
+  target: "jamás"
+  translation: "If I tell her the truth, she'll never forgive me."
+  source: "tatoeba:1687698"
+  translation_source: "adapted from tatoeba:1687669"
+  usage: "Stronger than nunca. Before the verb it stands alone; after it you need no: No lo haré jamás. nunca jamás = never ever."
+  tags: [time, function-word]
+- id: "sfz-0738"
+  position: 738
+  headword: "departamento"
+  pos: noun
+  gender: m
+  display: "el departamento"
+  meaning: "apartment"
+  example: "Este es mi departamento."
+  target: "departamento"
+  translation: "This is my apartment."
+  source: "tatoeba:2789770"
+  translation_source: "tatoeba:2647054"
+  usage: "Also a department in a company, store or university. Mexicans often shorten it to el depa."
+  region: "Spain says el piso; el apartamento is also understood everywhere."
+  tags: [home, places]
+- id: "sfz-0739"
+  position: 739
+  headword: "imposible"
+  pos: adjective
+  meaning: "impossible"
+  example: "Pensé que era imposible dormir tanto."
+  target: "imposible"
+  translation: "I thought it was impossible to sleep for so long."
+  source: "tatoeba:1684107"
+  translation_source: "tatoeba:1667909"
+  forms: "imposible (m/f) · imposibles"
+  usage: "Es imposible + infinitive = it's impossible to… ¡Imposible! alone means No way!"
+  tags: [description]
+- id: "sfz-0740"
+  position: 740
+  headword: "destruir"
+  pos: verb
+  meaning: "to destroy"
+  example: "El fuego destruyó el edificio."
+  target: "destruyó"
+  translation: "The fire destroyed the building."
+  source: authored
+  translation_source: authored
+  forms: "destruyo (I destroy) · destruyes · destruye · destruimos · destruyen · past: destruí, destruyó"
+  usage: "Verbs in -uir add y before most endings: destruyo, destruyó. construir works the same way."
+  tags: [everyday-verb]
+- id: "sfz-0741"
+  position: 741
+  headword: "sur"
+  pos: noun
+  gender: m
+  display: "el sur"
+  meaning: "south"
+  example: "Mi familia vive en el sur del país."
+  target: "sur"
+  translation: "My family lives in the south of the country."
+  source: authored
+  translation_source: authored
+  usage: "The compass points are masculine: el norte, el sur, el este, el oeste. Sudamérica = South America."
+  tags: [places]
+- id: "sfz-0742"
+  position: 742
+  headword: "controlar"
+  pos: verb
+  meaning: "to control"
+  example: "Tienes que controlarte."
+  target: "controlarte"
+  translation: "You must control yourself."
+  source: "tatoeba:512343"
+  translation_source: "tatoeba:16061"
+  forms: "controlo (I control) · controlas · controla · controlamos · controlan · controlarse (to control yourself)"
+  usage: "controlarse = to keep calm. Pronouns can attach to the infinitive: tienes que controlarte = te tienes que controlar."
+  tags: [everyday-verb]
+- id: "sfz-0743"
+  position: 743
+  headword: "agradecer"
+  pos: verb
+  meaning: "to thank; to be grateful for"
+  example: "Te lo agradezco."
+  target: "agradezco"
+  translation: "Thank you."
+  source: "tatoeba:534195"
+  translation_source: "tatoeba:1876041"
+  forms: "agradezco (I thank) · agradeces · agradece · agradecemos · agradecen"
+  usage: "The thing you are grateful for is the object: Te agradezco la ayuda. No “for” is needed. The yo form adds z."
+  tags: [communication, greetings]
+- id: "sfz-0744"
+  position: 744
+  headword: "abogado"
+  pos: noun
+  gender: m/f
+  display: "el abogado · la abogada"
+  meaning: "lawyer"
+  example: "Quisiera hablar con mi abogado."
+  target: "abogado"
+  translation: "I'd like to speak with my lawyer."
+  source: "tatoeba:1711139"
+  translation_source: "tatoeba:1534426"
+  usage: "Quisiera (from querer) is a very polite “I would like”. No article for jobs after ser: Es abogada."
+  tags: [work, people]
+- id: "sfz-0745"
+  position: 745
+  headword: "vino"
+  pos: noun
+  gender: m
+  display: "el vino"
+  meaning: "wine"
+  example: "¿Quieres un poco de vino?"
+  target: "vino"
+  translation: "Would you like some wine?"
+  source: authored
+  translation_source: authored
+  usage: "Red wine is vino tinto, not vino rojo; white is vino blanco. Careful: Él vino also means “he came” (from venir)."
+  tags: [food-drink]
+- id: "sfz-0746"
+  position: 746
+  headword: "opción"
+  pos: noun
+  gender: f
+  display: "la opción"
+  meaning: "option, choice"
+  example: "No tengo opción."
+  target: "opción"
+  translation: "I have no choice."
+  source: "tatoeba:1713623"
+  translation_source: "tatoeba:1877019"
+  usage: "No tengo opción = I have no choice. Plural opciones, without the accent."
+  tags: [description]
+- id: "sfz-0747"
+  position: 747
+  headword: "enfrentar"
+  pos: verb
+  meaning: "to face, to confront"
+  example: "Debes enfrentar la realidad."
+  target: "enfrentar"
+  translation: "You should face reality."
+  source: "tatoeba:1387000"
+  translation_source: "tatoeba:239606"
+  forms: "enfrento (I face) · enfrentas · enfrenta · enfrentamos · enfrentan"
+  usage: "Built from frente (front). Also enfrentarse a = to face up to, to take on: enfrentarse a un problema."
+  tags: [everyday-verb]
+- id: "sfz-0748"
+  position: 748
+  headword: "éxito"
+  pos: noun
+  gender: m
+  display: "el éxito"
+  meaning: "success"
+  example: "Te deseo éxito."
+  target: "éxito"
+  translation: "I wish you success."
+  source: "tatoeba:3769387"
+  translation_source: "tatoeba:2548825"
+  usage: "tener éxito = to succeed, to be successful. ¡Mucho éxito! = Good luck! Also a hit: un éxito = a hit song or movie."
+  false_friend: "éxito = success, not exit. An exit is la salida."
+  tags: [work, feelings]
+- id: "sfz-0749"
+  position: 749
+  headword: "comprender"
+  pos: verb
+  meaning: "to understand"
+  example: "No comprendo por qué está tan triste."
+  target: "comprendo"
+  translation: "I don't understand why she's so sad."
+  source: authored
+  translation_source: authored
+  forms: "comprendo (I understand) · comprendes · comprende · comprendemos · comprenden"
+  usage: "A regular synonym of entender, a little more formal or deeper: understanding someone's feelings. In speech, entender is more common."
+  tags: [communication, everyday-verb]
+- id: "sfz-0750"
+  position: 750
+  headword: "efecto"
+  pos: noun
+  gender: m
+  display: "el efecto"
+  meaning: "effect"
+  example: "No tuvo efecto en él."
+  target: "efecto"
+  translation: "It had no effect on him."
+  source: "tatoeba:2090317"
+  translation_source: "adapted from tatoeba:42172"
+  usage: "en efecto = indeed, that's right. tener efecto = to have an effect; efectos especiales = special effects."
+  tags: [description]
+- id: "sfz-0751"
+  position: 751
+  headword: "distinto"
+  pos: adjective
+  meaning: "different"
+  example: "Tenemos opiniones distintas."
+  target: "distintas"
+  translation: "We have different opinions."
+  source: "tatoeba:9858576"
+  translation_source: "tatoeba:2953641"
+  forms: "distinto, distinta, distintos, distintas"
+  usage: "A close synonym of diferente, but it changes for gender: opiniones distintas. distinto de or distinto a = different from."
+  false_friend: "distinto means different, not distinct in the sense of clear. Clear is claro."
+  tags: [description]
+- id: "sfz-0752"
+  position: 752
+  headword: "cantidad"
+  pos: noun
+  gender: f
+  display: "la cantidad"
+  meaning: "amount, quantity"
+  example: "Hay una gran cantidad de gente en la calle."
+  target: "cantidad"
+  translation: "There are a lot of people in the street."
+  source: authored
+  translation_source: authored
+  usage: "una gran cantidad de = a large amount of, lots of. Grande shortens to gran before a singular noun."
+  tags: [numbers]
+- id: "sfz-0753"
+  position: 753
+  headword: "total"
+  pos: adjective
+  meaning: "total; in total (en total)"
+  example: "Somos ocho en total."
+  target: "total"
+  translation: "There are eight of us altogether."
+  source: "tatoeba:746431"
+  translation_source: "adapted from tatoeba:262859"
+  forms: "total (m/f) · totales"
+  usage: "en total = altogether. At the start of a sentence, Total… = in the end, anyway: Total, no fuimos."
+  tags: [numbers]
+- id: "sfz-0754"
+  position: 754
+  headword: "bienvenido"
+  pos: adjective
+  meaning: "welcome"
+  example: "Bienvenidos a mi casa."
+  target: "Bienvenidos"
+  translation: "Welcome to my home."
+  source: authored
+  translation_source: authored
+  forms: "bienvenido, bienvenida, bienvenidos, bienvenidas"
+  usage: "It agrees with the people welcomed: ¡Bienvenida, Ana! Use a: Bienvenido a México. The reply to gracias is de nada, not bienvenido."
+  tags: [greetings, expression]
+- id: "sfz-0755"
+  position: 755
+  headword: "acompañar"
+  pos: verb
+  meaning: "to go with, to accompany"
+  example: "Te acompaño."
+  target: "acompaño"
+  translation: "I'll go with you."
+  source: "tatoeba:1687187"
+  translation_source: "tatoeba:1890911"
+  forms: "acompaño (I go with) · acompañas · acompaña · acompañamos · acompañan"
+  usage: "The present often offers a near future: Te acompaño = I'll come with you. ¿Me acompañas? = Will you come with me?"
+  tags: [movement, everyday-verb]
+- id: "sfz-0756"
+  position: 756
+  headword: "recoger"
+  pos: verb
+  meaning: "to pick up (someone or something)"
+  example: "Gracias por recogerme."
+  target: "recogerme"
+  translation: "Thanks for picking me up."
+  source: "tatoeba:1901468"
+  translation_source: "tatoeba:1898230"
+  forms: "recojo (I pick up, g → j) · recoges · recoge · recogemos · recogen"
+  usage: "Also to tidy up: recoger la casa. The yo form changes g to j to keep the sound: recojo."
+  tags: [movement, everyday-verb]
+- id: "sfz-0757"
+  position: 757
+  headword: "rato"
+  pos: noun
+  gender: m
+  display: "el rato"
+  meaning: "a while, a short time"
+  example: "Descansemos un rato."
+  target: "rato"
+  translation: "Let's rest for a while."
+  source: "tatoeba:970762"
+  translation_source: "adapted from tatoeba:40027"
+  usage: "un rato = a while; un ratito = a little while. al rato = in a bit, later on."
+  region: "In Mexico al rato is a very common, vague “later”."
+  tags: [time]
+- id: "sfz-0758"
+  position: 758
+  headword: "posibilidad"
+  pos: noun
+  gender: f
+  display: "la posibilidad"
+  meaning: "possibility"
+  example: "Hay otra posibilidad."
+  target: "posibilidad"
+  translation: "There's another possibility."
+  source: "tatoeba:4786481"
+  translation_source: "tatoeba:2252645"
+  usage: "Like all -dad nouns, feminine. Also “chance”: Tenemos pocas posibilidades = We don't have much chance."
+  tags: [description]
+- id: "sfz-0759"
+  position: 759
+  headword: "simple"
+  pos: adjective
+  meaning: "simple"
+  example: "No puedo decírselo ahora. Ya no es tan simple."
+  target: "simple"
+  translation: "I can't tell her now. It's not that simple anymore."
+  source: "tatoeba:2576"
+  translation_source: "tatoeba:1370"
+  forms: "simple (m/f) · simples"
+  usage: "Ya no = not anymore. Before a noun, simple can mean “mere”: un simple error = just a mistake."
+  tags: [description]
+- id: "sfz-0760"
+  position: 760
+  headword: "cambio"
+  pos: noun
+  gender: m
+  display: "el cambio"
+  meaning: "change"
+  example: "A él le encantó el cambio."
+  target: "cambio"
+  translation: "He loved the change."
+  source: "tatoeba:1713601"
+  translation_source: "tatoeba:1486066"
+  usage: "Also small change and the change you get back: ¿Tiene cambio? en cambio = on the other hand."
+  tags: [money, description]
+- id: "sfz-0761"
+  position: 761
+  headword: "alma"
+  pos: noun
+  gender: el-f
+  display: "el alma"
+  meaning: "soul"
+  example: "Somos amigos del alma."
+  target: "alma"
+  translation: "We're the closest of friends."
+  source: "tatoeba:1372041"
+  translation_source: "adapted from tatoeba:1372148"
+  usage: "Feminine but el alma, like el agua: el alma buena, las almas. amigo del alma = a very close friend."
+  tags: [feelings, people]
+- id: "sfz-0762"
+  position: 762
+  headword: "resolver"
+  pos: verb
+  meaning: "to solve, to resolve"
+  example: "Resolvimos el problema."
+  target: "Resolvimos"
+  translation: "We've resolved the problem."
+  source: "tatoeba:2977400"
+  translation_source: "tatoeba:2663445"
+  forms: "resuelvo (I solve) · resuelves · resuelve · resolvemos · resuelven · resuelto (solved)"
+  usage: "Stem change o → ue: resuelvo. Irregular participle: resuelto, as in ¡Problema resuelto!"
+  tags: [work, everyday-verb]
+- id: "sfz-0763"
+  position: 763
+  headword: "metro"
+  pos: noun
+  gender: m
+  display: "el metro"
+  meaning: "subway, metro; meter"
+  example: "Vendré en metro."
+  target: "metro"
+  translation: "I'll come by subway."
+  source: "tatoeba:5046748"
+  translation_source: "tatoeba:3820494"
+  usage: "en metro = by subway, like en carro, en tren. Also the unit: dos metros = two meters."
+  region: "Mexico City's subway is el Metro."
+  tags: [transport]
+- id: "sfz-0764"
+  position: 764
+  headword: "energía"
+  pos: noun
+  gender: f
+  display: "la energía"
+  meaning: "energy"
+  example: "¡El café te da energía!"
+  target: "energía"
+  translation: "Coffee gives you energy!"
+  source: "tatoeba:859556"
+  translation_source: "tatoeba:817923"
+  usage: "The accent splits í-a into two syllables: e-ner-GÍ-a. tener energía, estar lleno de energía."
+  tags: [health]
+- id: "sfz-0765"
+  position: 765
+  headword: "cruzar"
+  pos: verb
+  meaning: "to cross"
+  example: "Crucemos la calle."
+  target: "Crucemos"
+  translation: "Let's cross the street."
+  source: "tatoeba:501936"
+  translation_source: "tatoeba:280435"
+  forms: "cruzo (I cross) · cruzas · cruza · cruzamos · cruzan · crucemos (let's cross) · past: crucé"
+  usage: "z changes to c before e: crucemos, crucé. Crucemos is the “let's” form."
+  tags: [movement]
+- id: "sfz-0766"
+  position: 766
+  headword: "recuperar"
+  pos: verb
+  meaning: "to get back, to recover"
+  example: "Por fin recuperé mi dinero."
+  target: "recuperé"
+  translation: "I finally got my money back."
+  source: authored
+  translation_source: authored
+  forms: "recupero (I get back) · recuperas · recupera · recuperamos · recuperan · recuperé (I got back)"
+  usage: "recuperar = to get something back; recuperarse = to get better after an illness: Ya me recuperé."
+  tags: [everyday-verb, health]
+- id: "sfz-0767"
+  position: 767
+  headword: "totalmente"
+  pos: adverb
+  meaning: "totally, completely"
+  example: "Es totalmente normal."
+  target: "totalmente"
+  translation: "It's totally normal."
+  source: "tatoeba:1744864"
+  translation_source: "tatoeba:1737623"
+  usage: "total + -mente. On its own, ¡Totalmente! = Absolutely!"
+  tags: [description]
+- id: "sfz-0768"
+  position: 768
+  headword: "justicia"
+  pos: noun
+  gender: f
+  display: "la justicia"
+  meaning: "justice"
+  example: "Queremos justicia."
+  target: "justicia"
+  translation: "We want justice."
+  source: "tatoeba:2098374"
+  translation_source: "tatoeba:1869775"
+  usage: "Related to justo (fair). hacer justicia = to do justice; la justicia can also mean the courts."
+  tags: [people]
+- id: "sfz-0769"
+  position: 769
+  headword: "pegar"
+  pos: verb
+  meaning: "to stick, to glue; to hit"
+  example: "¿Me ayudas a pegar estas fotos?"
+  target: "pegar"
+  translation: "Can you help me stick these photos up?"
+  source: authored
+  translation_source: authored
+  forms: "pego (I stick) · pegas · pega · pegamos · pegan · past: pegué (g → gu before e)"
+  usage: "Also to hit: No le pegues = Don't hit him. On a computer, copiar y pegar = copy and paste."
+  tags: [everyday-verb]
+- id: "sfz-0770"
+  position: 770
+  headword: "diferencia"
+  pos: noun
+  gender: f
+  display: "la diferencia"
+  meaning: "difference"
+  example: "¿Ves la diferencia?"
+  target: "diferencia"
+  resolve: {Ves: ver}
+  translation: "Do you see the difference?"
+  source: "tatoeba:1268431"
+  translation_source: "tatoeba:4823631"
+  usage: "la diferencia entre A y B = the difference between A and B. a diferencia de = unlike."
+  tags: [description]
+- id: "sfz-0771"
+  position: 771
+  headword: "banda"
+  pos: noun
+  gender: f
+  display: "la banda"
+  meaning: "band (music)"
+  example: "¿Te gusta esta banda?"
+  target: "banda"
+  translation: "Do you like this band?"
+  source: "tatoeba:3215052"
+  translation_source: "tatoeba:3120866"
+  usage: "Also a gang: una banda de ladrones. Context makes the meaning clear."
+  region: "In Mexico banda is also a brass-band music style, and slang for your group of friends: la banda."
+  tags: [media]
+- id: "sfz-0772"
+  position: 772
+  headword: "francés"
+  pos: noun
+  gender: m
+  display: "el francés"
+  meaning: "French (language)"
+  example: "¿Usted habla francés?"
+  target: "francés"
+  translation: "Do you speak French?"
+  source: "tatoeba:452059"
+  translation_source: "tatoeba:415441"
+  forms: "francés (French, m) · francesa (f) · franceses · francesas"
+  usage: "Languages and nationalities are lowercase: el francés, una mujer francesa. The accent disappears in francesa and franceses."
+  tags: [communication, people]
+- id: "sfz-0773"
+  position: 773
+  headword: "tonto"
+  pos: adjective
+  meaning: "silly, foolish"
+  example: "Perdón, fue una idea tonta."
+  target: "tonta"
+  translation: "Sorry, it was a silly idea."
+  source: authored
+  translation_source: authored
+  forms: "tonto, tonta, tontos, tontas"
+  usage: "Mild and often affectionate: ¡No seas tonto! = Don't be silly! For a stronger insult, people use other words."
+  tags: [description]
+- id: "sfz-0774"
+  position: 774
+  headword: "votar"
+  pos: verb
+  meaning: "to vote"
+  example: "Yo voté por Ken."
+  target: "voté"
+  translation: "I voted for Ken."
+  source: "tatoeba:488830"
+  translation_source: "tatoeba:465055"
+  forms: "voto (I vote) · votas · vota · votamos · votan · voté (I voted)"
+  usage: "votar por = to vote for. In Spanish b and v sound the same, so votar sounds like botar (to throw away)."
+  tags: [people]
+- id: "sfz-0775"
+  position: 775
+  headword: "página"
+  pos: noun
+  gender: f
+  display: "la página"
+  meaning: "page"
+  example: "¿En qué página estás?"
+  target: "página"
+  translation: "What page are you on?"
+  source: "tatoeba:4718870"
+  translation_source: "tatoeba:2270135"
+  usage: "Stress on the first syllable: PÁ-gi-na. Also a web page: una página web."
+  tags: [school, media]
+- id: "sfz-0776"
+  position: 776
+  headword: "isla"
+  pos: noun
+  gender: f
+  display: "la isla"
+  meaning: "island"
+  example: "¿Quién descubrió la isla?"
+  target: "isla"
+  translation: "Who discovered the island?"
+  source: "tatoeba:1239231"
+  translation_source: "tatoeba:1042623"
+  usage: "The s is pronounced: IS-la. Unlike English island, there is no silent letter."
+  tags: [nature, places]
+- id: "sfz-0777"
+  position: 777
+  headword: "celebrar"
+  pos: verb
+  meaning: "to celebrate"
+  example: "Celebramos su cumpleaños."
+  target: "Celebramos"
+  translation: "We celebrated his birthday."
+  source: "tatoeba:584427"
+  translation_source: "tatoeba:263218"
+  forms: "celebro (I celebrate) · celebras · celebra · celebramos (we celebrate / we celebrated) · celebran"
+  usage: "For -ar verbs, the nosotros form is the same in present and past: celebramos. Context tells you which."
+  tags: [everyday-verb]
+- id: "sfz-0778"
+  position: 778
+  headword: "aumentar"
+  pos: verb
+  meaning: "to increase, to rise"
+  example: "Los precios seguirán aumentando."
+  target: "aumentando"
+  translation: "Prices will keep on going up."
+  source: "tatoeba:968544"
+  translation_source: "tatoeba:9250986"
+  forms: "aumento (I increase) · aumentas · aumenta · aumentamos · aumentan · aumentando (increasing)"
+  usage: "seguir + -ando form = to keep doing. The noun un aumento also means a pay raise."
+  tags: [money, everyday-verb]
+- id: "sfz-0779"
+  position: 779
+  headword: "diario"
+  pos: adjective
+  meaning: "daily"
+  example: "La vida diaria en esta ciudad es muy cara."
+  target: "diaria"
+  translation: "Daily life in this city is very expensive."
+  source: authored
+  translation_source: authored
+  forms: "diario, diaria, diarios, diarias"
+  usage: "a diario = every day. As a noun, el diario is a diary or a daily newspaper."
+  tags: [time, description]
+- id: "sfz-0780"
+  position: 780
+  headword: "completamente"
+  pos: adverb
+  meaning: "completely, fully"
+  example: "Pronto te recuperarás completamente."
+  target: "completamente"
+  translation: "Soon you'll recover fully."
+  source: "tatoeba:1705609"
+  translation_source: "tatoeba:3752933"
+  usage: "completo + -mente. In a list of -mente adverbs, only the last keeps the ending: total y completamente."
+  tags: [description]
+- id: "sfz-0781"
+  position: 781
+  headword: "siglo"
+  pos: noun
+  gender: m
+  display: "el siglo"
+  meaning: "century"
+  example: "¿Cuántos años hay en un siglo?"
+  target: "siglo"
+  translation: "How many years are there in a century?"
+  source: "tatoeba:1822861"
+  translation_source: "tatoeba:1821144"
+  usage: "Centuries are written in Roman numerals: el siglo XXI (veintiuno). hace siglos = ages ago."
+  tags: [time]
+- id: "sfz-0782"
+  position: 782
+  headword: "producir"
+  pos: verb
+  meaning: "to produce, to make"
+  example: "Japón produce muchas cámaras buenas."
+  target: "produce"
+  translation: "Japan produces a lot of good cameras."
+  source: "tatoeba:1125135"
+  translation_source: "tatoeba:281554"
+  forms: "produzco (I produce) · produces · produce · producimos · producen · past: produje, produjo"
+  usage: "Irregular past with j: produjo. The yo form adds z: produzco."
+  tags: [work]
+- id: "sfz-0783"
+  position: 783
+  headword: "finalmente"
+  pos: adverb
+  meaning: "finally, in the end"
+  example: "Finalmente decidió casarse."
+  target: "Finalmente"
+  translation: "He finally decided to get married."
+  source: "tatoeba:477148"
+  translation_source: "tatoeba:291775"
+  usage: "In speech por fin is more common for relief: ¡Por fin! = Finally! finalmente often introduces the last step of a story."
+  tags: [time]
+- id: "sfz-0784"
+  position: 784
+  headword: "obligar"
+  pos: verb
+  meaning: "to force, to make (someone do)"
+  example: "A mí me obligaron a aprender español."
+  target: "obligaron"
+  translation: "They made me learn Spanish."
+  source: "tatoeba:1116619"
+  translation_source: "tatoeba:9400965"
+  forms: "obligo (I force) · obligas · obliga · obligamos · obligan · past: obligué, obligaron"
+  usage: "Pattern: obligar a alguien a + infinitive. A mí me… adds emphasis: me, not someone else."
+  tags: [everyday-verb]
+- id: "sfz-0785"
+  position: 785
+  headword: "necesidad"
+  pos: noun
+  gender: f
+  display: "la necesidad"
+  meaning: "need, necessity"
+  example: "No hay necesidad de preocuparse."
+  target: "necesidad"
+  translation: "There's no need to worry."
+  source: "tatoeba:4274562"
+  translation_source: "tatoeba:785444"
+  usage: "No hay necesidad de + infinitive = there's no need to… The verb is necesitar."
+  tags: [description]
+- id: "sfz-0786"
+  position: 786
+  headword: "condición"
+  pos: noun
+  gender: f
+  display: "la condición"
+  meaning: "condition; terms"
+  example: "Acepto tus condiciones."
+  target: "condiciones"
+  translation: "I accept your terms."
+  source: "tatoeba:2291937"
+  translation_source: "tatoeba:2291575"
+  usage: "con una condición = on one condition. en buenas condiciones = in good shape. Plural condiciones, no accent."
+  tags: [description]
+- id: "sfz-0787"
+  position: 787
+  headword: "esconder"
+  pos: verb
+  meaning: "to hide"
+  example: "Él se escondió detrás de la puerta."
+  target: "se escondió"
+  translation: "He hid behind the door."
+  source: "tatoeba:454534"
+  translation_source: "adapted from tatoeba:296149"
+  forms: "escondo (I hide) · escondes · esconde · escondemos · esconden · se escondió (he hid)"
+  usage: "esconder algo = to hide something; esconderse = to hide yourself. Hide-and-seek is las escondidas."
+  tags: [everyday-verb]
+- id: "sfz-0788"
+  position: 788
+  headword: "brazo"
+  pos: noun
+  gender: m
+  display: "el brazo"
+  meaning: "arm"
+  example: "¡No puedo quedarme con los brazos cruzados!"
+  target: "brazos"
+  translation: "I can't just stand here with my arms crossed!"
+  source: "tatoeba:1129812"
+  translation_source: "adapted from tatoeba:1405612"
+  usage: "Body parts usually take el, los, not mi: Me duele el brazo. con los brazos cruzados = doing nothing."
+  tags: [body]
+- id: "sfz-0789"
+  position: 789
+  headword: "motivo"
+  pos: noun
+  gender: m
+  display: "el motivo"
+  meaning: "reason, motive"
+  example: "Quiero saber el motivo."
+  target: "motivo"
+  translation: "I want to know the reason."
+  source: "tatoeba:1266992"
+  translation_source: "tatoeba:254721"
+  usage: "A slightly more formal synonym of razón. sin motivo = for no reason; con motivo de = on the occasion of."
+  tags: [communication]
+- id: "sfz-0790"
+  position: 790
+  headword: "juez"
+  pos: noun
+  gender: common
+  display: "el / la juez"
+  meaning: "judge"
+  example: "No me gustaría ser juez."
+  target: "juez"
+  translation: "I wouldn't want to be a judge."
+  source: "tatoeba:962076"
+  translation_source: "tatoeba:962049"
+  forms: "juez · jueces (z → c in the plural) · la jueza is also common for a woman"
+  usage: "Me gustaría = I would like (from gustar). No article for jobs after ser: ser juez."
+  tags: [work, people]
+- id: "sfz-0791"
+  position: 791
+  headword: "cuestión"
+  pos: noun
+  gender: f
+  display: "la cuestión"
+  meaning: "matter, issue"
+  example: "Es cuestión de tiempo."
+  target: "cuestión"
+  translation: "It's a matter of time."
+  source: "tatoeba:1574884"
+  translation_source: "tatoeba:1574874"
+  usage: "A question you ask is una pregunta; una cuestión is a matter or issue. Es cuestión de… = it's a matter of…"
+  tags: [communication]
+- id: "sfz-0792"
+  position: 792
+  headword: "defender"
+  pos: verb
+  meaning: "to defend"
+  example: "Defendieron su país."
+  target: "Defendieron"
+  translation: "They defended their country."
+  source: "tatoeba:2444369"
+  translation_source: "tatoeba:307045"
+  forms: "defiendo (I defend) · defiendes · defiende · defendemos · defienden"
+  usage: "Stem change e → ie in the present: defiendo. defenderse = to defend yourself; in Mexico also to get by: Me defiendo en inglés."
+  tags: [everyday-verb]
+- id: "sfz-0793"
+  position: 793
+  headword: "negar"
+  pos: verb
+  meaning: "to deny"
+  example: "Lo negué."
+  target: "negué"
+  translation: "I denied it."
+  source: "tatoeba:2751709"
+  translation_source: "tatoeba:2751708"
+  forms: "niego (I deny) · niegas · niega · negamos · niegan · past: negué"
+  usage: "Stem change e → ie: niego. negarse a + infinitive = to refuse to: Se negó a pagar."
+  tags: [communication]
+- id: "sfz-0794"
+  position: 794
+  headword: "sorprender"
+  pos: verb
+  meaning: "to surprise"
+  example: "No me sorprende."
+  target: "sorprende"
+  translation: "It doesn't surprise me."
+  source: "tatoeba:2536"
+  translation_source: "tatoeba:1330"
+  forms: "me sorprende (it surprises me) · me sorprendió (it surprised me) · sorprendido (surprised)"
+  usage: "Works like gustar: the thing that surprises is the subject. Estoy sorprendido = I'm surprised."
+  tags: [feelings]
+- id: "sfz-0795"
+  position: 795
+  headword: "dulce"
+  pos: adjective
+  meaning: "sweet"
+  example: "No puedo beber un café tan dulce."
+  target: "dulce"
+  translation: "I can't drink coffee as sweet as this."
+  source: "tatoeba:502007"
+  translation_source: "tatoeba:253834"
+  forms: "dulce (m/f) · dulces"
+  usage: "Also describes people and voices: una voz dulce. As a noun, los dulces = sweets, candy."
+  region: "In Mexico, dulces is the everyday word for candy."
+  tags: [food-drink, description]
+- id: "sfz-0796"
+  position: 796
+  headword: "escena"
+  pos: noun
+  gender: f
+  display: "la escena"
+  meaning: "scene"
+  example: "No hagas una escena."
+  target: "escena"
+  translation: "Don't make a scene."
+  source: "tatoeba:7301067"
+  translation_source: "tatoeba:1860439"
+  usage: "The sc is pronounced s in Latin America: e-SE-na. Used for films, plays and public fuss, as in English."
+  tags: [media]
+- id: "sfz-0797"
+  position: 797
+  headword: "natural"
+  pos: adjective
+  meaning: "natural"
+  example: "No suena natural."
+  target: "natural"
+  translation: "It doesn't sound natural."
+  source: "tatoeba:5163939"
+  translation_source: "tatoeba:2272043"
+  forms: "natural (m/f) · naturales"
+  usage: "Also “room temperature” for drinks: agua natural = still water that isn't cold. Es natural = it's normal, understandable."
+  tags: [description, nature]
+- id: "sfz-0798"
+  position: 798
+  headword: "radio"
+  pos: noun
+  gender: m
+  display: "el radio"
+  meaning: "radio (set)"
+  example: "Apaga el radio, por favor."
+  target: "radio"
+  form_notes: {Apaga: "turn off (tú command)"}
+  translation: "Turn off the radio, please."
+  source: "tatoeba:4474932"
+  translation_source: "tatoeba:29754"
+  usage: "For the medium (broadcasting), use la radio everywhere: Lo escuché en la radio."
+  region: "In Mexico and much of Latin America the device is el radio; Spain uses la radio for both."
+  tags: [media, home]
+- id: "sfz-0799"
+  position: 799
+  headword: "saltar"
+  pos: verb
+  meaning: "to jump"
+  example: "El gato saltó a la mesa."
+  target: "saltó"
+  translation: "The cat jumped onto the table."
+  source: authored
+  translation_source: authored
+  forms: "salto (I jump) · saltas · salta · saltamos · saltan · saltó (he/she/it jumped)"
+  usage: "saltarse = to skip: Me salté el desayuno. Don't confuse salto (I jump) with salgo (I go out)."
+  tags: [movement]
+- id: "sfz-0800"
+  position: 800
+  headword: "estilo"
+  pos: noun
+  gender: m
+  display: "el estilo"
+  meaning: "style; sort, kind (por el estilo)"
+  example: "No dije nada por el estilo."
+  target: "estilo"
+  translation: "I said nothing of the sort."
+  source: "tatoeba:1683835"
+  translation_source: "tatoeba:667761"
+  usage: "algo por el estilo = something like that. tener estilo = to have style."
+  tags: [description]
