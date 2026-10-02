@@ -1,0 +1,1501 @@
+headword	pos	sense
+hola	interjection	hello, hi
+gracias	interjection	thank you, thanks
+sí	adverb	yes
+no	adverb	no; not
+por favor	expression	please
+ser	verb	to be (identity, description)
+yo	pronoun	I
+tú	pronoun	you (informal)
+bien	adverb	well, fine
+y	conjunction	and
+estar	verb	to be (state, location)
+muy	adverb	very
+qué	pronoun	what
+esto	pronoun	this (thing)
+agua	noun	water
+café	noun	coffee
+querer	verb	to want; to love
+un	article	a, an
+bueno	adjective	good
+el	article	the
+mi	determiner	my
+casa	noun	house, home
+en	preposition	in, at, on
+tu	determiner	your (informal)
+tener	verb	to have
+hay	verb	there is, there are
+cómo	adverb	how
+llamarse	verb	to be called (one's name)
+nombre	noun	name
+usted	pronoun	you (formal)
+mucho	adjective	a lot, much, many
+él	pronoun	he; him
+ella	pronoun	she; her
+de	preposition	of, from
+dónde	adverb	where (question)
+aquí	adverb	here
+ya	adverb	already; now
+ir	verb	to go
+a	preposition	to, at
+hacer	verb	to do, to make
+nada	pronoun	nothing
+también	adverb	also, too
+pero	conjunction	but
+ahora	adverb	now
+hoy	adverb	today
+mañana	adverb	tomorrow
+día	noun	day
+noche	noun	night
+amigo	noun	friend
+hombre	noun	man
+mujer	noun	woman
+niño	noun	child, boy
+comer	verb	to eat
+comida	noun	food; meal
+poder	verb	can, to be able to
+hablar	verb	to speak, to talk
+español	noun	Spanish (language); Spaniard
+poco	adjective	little, not much; a bit
+saber	verb	to know (facts, how to)
+ver	verb	to see; to watch
+que	conjunction	that
+me	pronoun	me, to me, myself
+te	pronoun	you, to you, yourself (informal)
+gustar	verb	to like (to be pleasing)
+grande	adjective	big, large
+pequeño	adjective	small, little
+dar	verb	to give
+este	determiner	this
+eso	pronoun	that (thing)
+lo	pronoun	it, him (object)
+nosotros	pronoun	we
+ustedes	pronoun	you (plural)
+ellos	pronoun	they
+con	preposition	with
+para	preposition	for; in order to
+o	conjunction	or
+quién	pronoun	who (question)
+porque	conjunction	because
+dinero	noun	money
+uno	numeral	one
+dos	numeral	two
+tres	numeral	three
+adiós	interjection	goodbye
+perdón	interjection	sorry; excuse me
+señor	noun	sir; Mr.; gentleman
+señora	noun	ma'am; Mrs.; lady
+mamá	noun	mom
+papá	noun	dad
+familia	noun	family
+todo	pronoun	all, everything
+por	preposition	for, by, through, because of
+algo	pronoun	something
+más	adverb	more
+tiempo	noun	time; weather
+trabajo	noun	work, job
+por qué	expression	why
+trabajar	verb	to work
+decir	verb	to say, to tell
+vivir	verb	to live
+lo siento	expression	I'm sorry
+se	pronoun	himself, herself, itself, themselves (reflexive); one (impersonal)
+su	determiner	his, her, its, your (formal), their
+si	conjunction	if
+cuánto	adverb	how much, how many
+como	conjunction	like, as
+le	pronoun	to him, to her, to you (formal)
+nos	pronoun	us, to us, ourselves
+otro	determiner	other, another
+cosa	noun	thing
+cuando	conjunction	when
+pasar	verb	to happen; to pass; to spend (time)
+ese	determiner	that
+vez	noun	time (occasion)
+cuándo	adverb	when (question)
+así	adverb	like this, like that; so
+creer	verb	to believe, to think
+año	noun	year
+dejar	verb	to leave (something); to let
+nuestro	determiner	our
+sin	preposition	without
+solo	adverb	only
+mismo	adjective	same; -self
+deber	verb	must, should; to owe
+pensar	verb	to think
+sobre	preposition	on, about
+venir	verb	to come
+llamar	verb	to call
+volver	verb	to come back, to return
+nuevo	adjective	new
+encontrar	verb	to find
+esperar	verb	to wait; to hope; to expect
+hasta	preposition	until; as far as
+tan	adverb	so, as
+poner	verb	to put
+llevar	verb	to carry, to take (somewhere); to wear
+salir	verb	to go out, to leave
+vida	noun	life
+alguno	determiner	some, any
+llegar	verb	to arrive
+seguir	verb	to follow; to keep (doing), to continue
+parecer	verb	to seem
+haber	verb	to have (auxiliary: he comido = I have eaten)
+tomar	verb	to take; to drink
+quedarse	verb	to stay
+necesitar	verb	to need
+desde	preposition	since, from
+nunca	adverb	never
+siempre	adverb	always
+conocer	verb	to know (be familiar with), to meet
+mirar	verb	to look (at), to watch
+gente	noun	people
+verdad	noun	truth; right?, really?
+entonces	adverb	then; so
+así que	expression	so (as a result)
+persona	noun	person
+ayudar	verb	to help
+ni	conjunction	nor; not even
+después	adverb	after, later, afterwards
+mal	adverb	badly; wrong
+entre	preposition	between, among
+momento	noun	moment
+usar	verb	to use
+menos	adverb	less, fewer; minus
+problema	noun	problem
+entrar	verb	to come in, to go in, to enter
+preguntar	verb	to ask (a question)
+entender	verb	to understand
+hora	noun	hour; time (of day)
+buscar	verb	to look for
+cada	determiner	each, every
+perder	verb	to lose; to miss (a bus, a chance)
+nadie	pronoun	nobody, no one
+donde	adverb	where (not a question)
+tanto	adverb	so much, as much
+ahí	adverb	there
+contar	verb	to count; to tell (a story)
+antes	adverb	before; earlier
+cambiar	verb	to change
+último	adjective	last
+hijo	noun	son; child (sons and daughters)
+mí	pronoun	me (after a preposition)
+ti	pronoun	you (after a preposition, informal)
+claro	adjective	clear; of course
+pedir	verb	to ask for, to order
+escuchar	verb	to listen (to)
+primero	adjective	first
+padre	noun	father; parents (plural)
+madre	noun	mother
+empezar	verb	to start, to begin
+acabar	verb	to finish; to have just (acabar de)
+irse	verb	to leave, to go away
+luego	adverb	later; then
+jugar	verb	to play
+recordar	verb	to remember; to remind
+mano	noun	hand
+ninguno	determiner	no, none, not any
+cualquiera	pronoun	any; anyone (cualquier before a noun)
+quien	pronoun	who (not a question)
+de nada	expression	you're welcome
+intentar	verb	to try
+terminar	verb	to finish, to end
+semana	noun	week
+ciudad	noun	city
+pagar	verb	to pay
+oír	verb	to hear
+abrir	verb	to open
+leer	verb	to read
+escribir	verb	to write
+comprar	verb	to buy
+traer	verb	to bring
+beber	verb	to drink
+dormir	verb	to sleep
+cerrar	verb	to close, to shut
+puerta	noun	door
+cuatro	numeral	four
+cinco	numeral	five
+seis	numeral	six
+siete	numeral	seven
+ocho	numeral	eight
+nueve	numeral	nine
+diez	numeral	ten
+aprender	verb	to learn
+cuál	pronoun	which; what
+lugar	noun	place
+mundo	noun	world
+aquel	determiner	that (over there)
+alguien	pronoun	someone, somebody
+parte	noun	part
+cuenta	noun	bill, check; account
+idea	noun	idea
+importar	verb	to matter
+mejor	adjective	better; best
+peor	adjective	worse; worst
+malo	adjective	bad
+hermano	noun	brother; siblings (plural)
+pan	noun	bread
+leche	noun	milk
+carne	noun	meat
+pollo	noun	chicken
+huevo	noun	egg
+fruta	noun	fruit
+cocina	noun	kitchen; cooking
+mesa	noun	table
+cama	noun	bed
+baño	noun	bathroom; bath
+cuarto	noun	room
+ventana	noun	window
+calle	noun	street
+carro	noun	car
+escuela	noun	school
+tienda	noun	store, shop
+mercado	noun	market
+desayuno	noun	breakfast
+cena	noun	dinner, supper
+hambre	noun	hunger
+sed	noun	thirst
+frío	adjective	cold
+calor	noun	heat
+tarde	noun	afternoon, evening; late (adverb)
+temprano	adverb	early
+ayer	adverb	yesterday
+mes	noun	month
+número	noun	number
+teléfono	noun	telephone
+celular	noun	cell phone
+libro	noun	book
+papel	noun	paper
+foto	noun	photo
+música	noun	music
+película	noun	movie, film
+fiesta	noun	party
+juego	noun	game
+perro	noun	dog
+gato	noun	cat
+viejo	adjective	old
+joven	adjective	young
+bonito	adjective	pretty, nice
+feliz	adjective	happy
+triste	adjective	sad
+cansado	adjective	tired
+ocupado	adjective	busy; taken (seat)
+fácil	adjective	easy
+difícil	adjective	difficult, hard
+caro	adjective	expensive
+barato	adjective	cheap
+rápido	adjective	fast, quick
+lento	adjective	slow
+caliente	adjective	hot
+listo	adjective	ready; clever
+seguro	adjective	sure; safe
+cierto	adjective	true; certain
+posible	adjective	possible
+importante	adjective	important
+diferente	adjective	different
+igual	adjective	equal, the same
+largo	adjective	long
+alto	adjective	tall, high
+bajo	adjective	short (height), low
+fuerte	adjective	strong
+rico	adjective	tasty; rich
+lleno	adjective	full
+libre	adjective	free
+abierto	adjective	open
+cerca	adverb	near, close
+lejos	adverb	far
+allí	adverb	there (farther away)
+allá	adverb	over there
+dentro	adverb	inside
+fuera	adverb	outside
+arriba	adverb	up, upstairs, above
+abajo	adverb	down, downstairs, below
+casi	adverb	almost
+todavía	adverb	still, yet
+pronto	adverb	soon
+bastante	adverb	quite, enough
+demasiado	adverb	too, too much
+además	adverb	besides, also
+quizás	adverb	maybe, perhaps
+tal vez	expression	maybe, perhaps
+a veces	expression	sometimes
+otra vez	expression	again
+de acuerdo	expression	OK, agreed
+claro que sí	expression	of course
+tener que	expression	to have to
+hay que	expression	one has to, you need to
+cuidar	verb	to take care of, to look after
+caminar	verb	to walk
+correr	verb	to run
+viajar	verb	to travel
+manejar	verb	to drive; to handle
+regresar	verb	to go back, to come back
+subir	verb	to go up, to get on
+bajar	verb	to go down, to get off
+sentarse	verb	to sit down
+levantarse	verb	to get up, to stand up
+acostarse	verb	to go to bed, to lie down
+despertarse	verb	to wake up
+lavar	verb	to wash
+limpiar	verb	to clean
+cocinar	verb	to cook
+vender	verb	to sell
+mandar	verb	to send; to order
+enviar	verb	to send
+recibir	verb	to receive
+mostrar	verb	to show
+enseñar	verb	to teach; to show
+estudiar	verb	to study
+explicar	verb	to explain
+contestar	verb	to answer
+responder	verb	to reply, to answer
+olvidar	verb	to forget
+acordarse	verb	to remember
+sentir	verb	to feel; to be sorry
+morir	verb	to die
+nacer	verb	to be born
+crecer	verb	to grow (up)
+amar	verb	to love
+odiar	verb	to hate
+reír	verb	to laugh
+llorar	verb	to cry
+gritar	verb	to shout
+cantar	verb	to sing
+bailar	verb	to dance
+nadar	verb	to swim
+tocar	verb	to touch; to play (an instrument); to knock
+sacar	verb	to take out, to get out
+meter	verb	to put in
+tirar	verb	to throw (away); to pull
+romper	verb	to break
+caer	verb	to fall
+ganar	verb	to win; to earn
+costar	verb	to cost
+gastar	verb	to spend (money)
+valer	verb	to be worth, to cost
+faltar	verb	to be missing, to lack
+sobrar	verb	to be left over
+preparar	verb	to prepare, to make (food)
+probar	verb	to try, to taste
+decidir	verb	to decide
+elegir	verb	to choose
+aceptar	verb	to accept
+permitir	verb	to allow
+prometer	verb	to promise
+mentir	verb	to lie (tell lies)
+suponer	verb	to suppose
+significar	verb	to mean
+imaginar	verb	to imagine
+preferir	verb	to prefer
+platicar	verb	to chat, to talk
+ahorita	adverb	right now; in a moment
+país	noun	country
+aunque	conjunction	although, even though
+tipo	noun	type, kind; guy (informal)
+mientras	conjunction	while
+lado	noun	side
+cabeza	noun	head
+pues	conjunction	well; so, then
+caso	noun	case
+razón	noun	reason; being right (tener razón)
+ojo	noun	eye
+hacia	preposition	toward
+palabra	noun	word
+durante	preposition	during, for (a period)
+manera	noun	way, manner
+conseguir	verb	to get, to obtain; to manage to
+cara	noun	face
+contra	preposition	against
+amor	noun	love
+crear	verb	to create
+forma	noun	shape, form; way
+según	preposition	according to
+fin	noun	end
+aún	adverb	still, yet
+mantener	verb	to keep, to maintain
+punto	noun	point; dot; period
+junto	adjective	together (juntos); next to (junto a)
+minuto	noun	minute
+ocurrir	verb	to happen, to occur
+boca	noun	mouth
+único	adjective	only; unique
+existir	verb	to exist
+pie	noun	foot
+varios	determiner	several, various
+funcionar	verb	to work, to function
+pelo	noun	hair
+sino	conjunction	but (rather)
+cuerpo	noun	body
+servir	verb	to serve; to be useful (for)
+corazón	noun	heart
+tampoco	adverb	not either, neither
+miedo	noun	fear
+matar	verb	to kill
+siguiente	adjective	next, following
+suerte	noun	luck
+mover	verb	to move
+luz	noun	light; electricity
+aparecer	verb	to appear, to show up
+próximo	adjective	next
+camino	noun	way, road, path
+quitar	verb	to remove, to take away
+medio	adjective	half; middle
+oficina	noun	office
+ofrecer	verb	to offer
+segundo	adjective	second
+doctor	noun	doctor
+visitar	verb	to visit
+médico	noun	doctor, physician
+invitar	verb	to invite
+mensaje	noun	message
+continuar	verb	to continue
+esposo	noun	husband; wife (esposa)
+evitar	verb	to avoid
+novio	noun	boyfriend; girlfriend (novia)
+molestar	verb	to bother, to annoy
+voz	noun	voice
+compartir	verb	to share
+respuesta	noun	answer, reply
+arreglar	verb	to fix; to tidy, to arrange
+ejemplo	noun	example
+disfrutar	verb	to enjoy
+carta	noun	letter (mail); menu
+guardar	verb	to keep, to put away; to save
+noticia	noun	news (item)
+descansar	verb	to rest
+error	noun	mistake, error
+devolver	verb	to give back, to return (something)
+profesor	noun	teacher, professor
+repetir	verb	to repeat
+edad	noun	age
+preocuparse	verb	to worry
+ropa	noun	clothes
+casarse	verb	to get married
+dolor	noun	pain, ache
+divertirse	verb	to have fun
+color	noun	color
+equivocarse	verb	to make a mistake, to be wrong
+sol	noun	sun
+extrañar	verb	to miss (someone)
+mar	noun	sea
+doler	verb	to hurt, to ache
+banco	noun	bank; bench
+apagar	verb	to turn off; to put out
+hotel	noun	hotel
+regalar	verb	to give (as a gift)
+hospital	noun	hospital
+practicar	verb	to practice
+precio	noun	price
+cliente	noun	customer, client
+estudiante	noun	student
+tren	noun	train
+avión	noun	plane
+animal	noun	animal
+verano	noun	summer
+lunes	noun	Monday
+domingo	noun	Sunday
+regalo	noun	gift, present
+cumpleaños	noun	birthday
+policía	noun	police; police officer
+clase	noun	class; kind
+pueblo	noun	town, village; people
+blanco	adjective	white
+negro	adjective	black
+rojo	adjective	red
+azul	adjective	blue
+verde	adjective	green
+perfecto	adjective	perfect
+pobre	adjective	poor
+enfermo	adjective	sick, ill
+loco	adjective	crazy
+tranquilo	adjective	calm, quiet
+normal	adjective	normal
+interesante	adjective	interesting
+quedar	verb	to remain, to be left; to fit; to arrange to meet
+o sea	expression	I mean, in other words
+tratar	verb	to treat; to try (tratar de)
+historia	noun	story; history
+dios	noun	God, god
+tal	determiner	such
+favor	noun	favor
+parar	verb	to stop
+chico	noun	boy, kid; guy (chica: girl)
+derecho	noun	right (legal); straight ahead (adverb)
+propio	adjective	own
+presentar	verb	to present; to introduce (someone)
+realmente	adverb	really, actually
+equipo	noun	team; equipment
+comenzar	verb	to begin
+cortar	verb	to cut
+final	noun	end
+muerte	noun	death
+guerra	noun	war
+grupo	noun	group
+realidad	noun	reality
+tierra	noun	land, ground, earth
+mío	pronoun	mine
+general	adjective	general (en general: in general)
+rey	noun	king
+resultar	verb	to turn out (to be)
+convertirse	verb	to become, to turn into
+ley	noun	law
+millón	numeral	million
+incluso	adverb	even; including
+presidente	noun	president
+sistema	noun	system
+público	adjective	public
+mil	numeral	thousand
+jefe	noun	boss
+conmigo	pronoun	with me
+contigo	pronoun	with you (informal)
+real	adjective	real; royal
+orden	noun	order
+suceder	verb	to happen
+servicio	noun	service
+encantar	verb	to love (something), to delight
+a pesar de	expression	despite, in spite of
+gobierno	noun	government
+paso	noun	step
+callarse	verb	to be quiet, to shut up
+salvar	verb	to save, to rescue
+plan	noun	plan
+echar	verb	to throw; to throw out
+desear	verb	to wish, to want
+sitio	noun	place, site
+información	noun	information
+humano	adjective	human
+oportunidad	noun	opportunity, chance
+detener	verb	to stop, to arrest
+robar	verb	to steal, to rob
+serio	adjective	serious
+justo	adjective	fair; just, exactly (adverb)
+considerar	verb	to consider
+lograr	verb	to achieve, to manage to
+seguridad	noun	safety, security
+especial	adjective	special
+modo	noun	way, mode
+político	adjective	political; politician
+relación	noun	relationship
+suficiente	adjective	enough, sufficient
+frente	noun	front (frente a: in front of, facing)
+ambos	determiner	both
+ni siquiera	expression	not even
+luchar	verb	to fight, to struggle
+paz	noun	peace
+situación	noun	situation
+línea	noun	line
+andar	verb	to walk; to go around
+negocio	noun	business
+acercarse	verb	to come closer, to approach
+firmar	verb	to sign
+utilizar	verb	to use
+descubrir	verb	to discover, to find out
+futuro	noun	future
+interesar	verb	to interest
+centro	noun	center; downtown
+asunto	noun	matter, issue
+universidad	noun	university
+aire	noun	air
+mejorar	verb	to improve
+simplemente	adverb	simply
+causar	verb	to cause
+campo	noun	countryside; field
+demás	pronoun	the rest, the others
+resto	noun	rest, remainder
+marcar	verb	to mark; to dial; to score
+dólar	noun	dollar
+apoyar	verb	to support; to lean
+necesario	adjective	necessary
+nivel	noun	level
+obtener	verb	to obtain, to get
+empresa	noun	company, business
+fuerza	noun	strength, force
+principio	noun	beginning; principle
+atención	noun	attention
+control	noun	control
+genial	adjective	great, brilliant
+acción	noun	action
+social	adjective	social
+verdadero	adjective	true, real
+canción	noun	song
+hermoso	adjective	beautiful
+zona	noun	area, zone
+sonar	verb	to ring, to sound
+programa	noun	program, show
+par	noun	pair, couple (un par de)
+cumplir	verb	to fulfill; to turn (an age)
+desaparecer	verb	to disappear
+entregar	verb	to deliver, to hand over
+raro	adjective	strange, weird; rare
+obra	noun	work (of art); play; construction work
+cielo	noun	sky; heaven
+notar	verb	to notice
+principal	adjective	main
+soler	verb	to usually (do)
+falta	noun	lack (hacer falta: to be needed)
+decisión	noun	decision
+probablemente	adverb	probably
+atrás	adverb	back, behind
+imagen	noun	image, picture
+mayoría	noun	majority, most
+reconocer	verb	to recognize; to admit
+adelante	adverb	forward, ahead; come in!
+correcto	adjective	correct, right
+tuyo	pronoun	yours (informal)
+compañía	noun	company
+disparar	verb	to shoot
+dirección	noun	address; direction
+proteger	verb	to protect
+fuego	noun	fire
+sangre	noun	blood
+director	noun	director; principal
+enterarse	verb	to find out
+incluir	verb	to include
+sueño	noun	dream; sleepiness (tener sueño)
+cámara	noun	camera
+proyecto	noun	project
+dudar	verb	to doubt
+alcanzar	verb	to reach; to be enough
+cubrir	verb	to cover
+pelear	verb	to fight, to argue
+miembro	noun	member
+alrededor	adverb	around
+realizar	verb	to carry out, to do
+actuar	verb	to act
+sufrir	verb	to suffer
+confiar	verb	to trust
+salud	noun	health; cheers!, bless you!
+extraño	adjective	strange
+disculpar	verb	to excuse, to forgive (disculpe: excuse me)
+carrera	noun	race; degree (university), career
+fondo	noun	bottom; back; background
+inglés	noun	English (language); Englishman
+tío	noun	uncle; aunt (tía)
+tardar	verb	to take (time), to be late
+mayor	adjective	older; bigger; main
+video	noun	video
+encima	adverb	on top, above
+opinión	noun	opinion
+capaz	adjective	capable, able
+espacio	noun	space, room
+volar	verb	to fly
+abandonar	verb	to abandon, to leave
+iglesia	noun	church
+secreto	noun	secret
+movimiento	noun	movement
+consejo	noun	advice
+libertad	noun	freedom
+construir	verb	to build
+antiguo	adjective	old, ancient; former
+muchacho	noun	boy, young man (muchacha: girl)
+valor	noun	value; courage
+merecer	verb	to deserve
+cariño	noun	affection; darling
+vestirse	verb	to get dressed
+guapo	adjective	good-looking, handsome
+culpa	noun	fault, blame
+cargar	verb	to carry; to load; to charge
+arte	noun	art
+escapar	verb	to escape
+demostrar	verb	to show, to prove
+compañero	noun	classmate, colleague, partner
+pena	noun	sorrow; shame, pity (qué pena)
+vale la pena	expression	to be worth it
+mente	noun	mind
+exactamente	adverb	exactly
+habitación	noun	room, bedroom
+llenar	verb	to fill (in)
+lindo	adjective	lovely, pretty, nice
+sociedad	noun	society
+común	adjective	common
+lanzar	verb	to throw, to launch
+encargarse	verb	to take charge (of), to take care (of)
+durar	verb	to last
+desarrollar	verb	to develop
+mitad	noun	half
+increíble	adjective	incredible, amazing
+daño	noun	damage, harm
+reunión	noun	meeting
+experiencia	noun	experience
+maestro	noun	teacher (maestra)
+estudio	noun	study; studio
+acá	adverb	here (over here)
+reunir	verb	to gather, to bring together
+perdonar	verb	to forgive
+suyo	pronoun	his, hers, yours (formal), theirs
+cual	pronoun	which (el cual, lo cual: which, that)
+víctima	noun	victim
+norte	noun	north
+detrás	adverb	behind
+publicar	verb	to publish, to post
+establecer	verb	to establish
+caja	noun	box; checkout
+mencionar	verb	to mention
+proponer	verb	to propose
+duro	adjective	hard, tough
+edificio	noun	building
+costar trabajo	expression	to be hard (to do)
+jamás	adverb	never (ever)
+departamento	noun	apartment; department
+imposible	adjective	impossible
+destruir	verb	to destroy
+sur	noun	south
+controlar	verb	to control
+agradecer	verb	to thank, to be grateful for
+abogado	noun	lawyer
+vino	noun	wine
+opción	noun	option
+enfrentar	verb	to face, to confront
+éxito	noun	success
+comprender	verb	to understand
+efecto	noun	effect
+distinto	adjective	different
+cantidad	noun	amount, quantity
+total	adjective	total; in short (en total)
+bienvenido	adjective	welcome
+acompañar	verb	to accompany, to go with
+recoger	verb	to pick up, to collect
+rato	noun	while, short time
+posibilidad	noun	possibility
+simple	adjective	simple
+cambio	noun	change
+alma	noun	soul
+resolver	verb	to solve
+metro	noun	meter; subway
+energía	noun	energy
+cruzar	verb	to cross
+recuperar	verb	to recover, to get back
+totalmente	adverb	totally
+justicia	noun	justice
+pegar	verb	to hit; to stick
+diferencia	noun	difference
+banda	noun	band; gang
+francés	noun	French (language); Frenchman
+tonto	adjective	silly, foolish
+votar	verb	to vote
+página	noun	page
+isla	noun	island
+celebrar	verb	to celebrate
+aumentar	verb	to increase
+diario	adjective	daily; diary, newspaper (noun)
+completamente	adverb	completely
+siglo	noun	century
+producir	verb	to produce
+finalmente	adverb	finally
+obligar	verb	to force, to oblige
+necesidad	noun	need
+condición	noun	condition
+esconder	verb	to hide
+brazo	noun	arm
+motivo	noun	reason, motive
+juez	noun	judge
+cuestión	noun	question, matter
+defender	verb	to defend
+negar	verb	to deny
+sorprender	verb	to surprise
+dulce	adjective	sweet
+escena	noun	scene
+natural	adjective	natural
+radio	noun	radio
+saltar	verb	to jump
+estilo	noun	style
+depender	verb	to depend
+profesional	adjective	professional
+respetar	verb	to respect
+golpe	noun	blow, hit, knock
+familiar	noun	relative (family member); familiar (adjective)
+despedirse	verb	to say goodbye
+animar	verb	to cheer up, to encourage
+jurar	verb	to swear, to promise
+separar	verb	to separate
+contratar	verb	to hire
+alejarse	verb	to move away, to get away
+representar	verb	to represent
+oro	noun	gold
+completo	adjective	complete, full
+proceso	noun	process
+marido	noun	husband
+prestar	verb	to lend
+paciente	noun	patient
+privado	adjective	private
+dedicarse	verb	to do (for a living), to devote oneself
+misión	noun	mission
+directo	adjective	direct
+interés	noun	interest
+americano	adjective	American
+crimen	noun	crime
+internacional	adjective	international
+actividad	noun	activity
+comunidad	noun	community
+sentimiento	noun	feeling
+hogar	noun	home
+pertenecer	verb	to belong
+ordenar	verb	to tidy; to order
+especialmente	adverb	especially
+revisar	verb	to check, to review
+modelo	noun	model
+afuera	adverb	outside
+adentro	adverb	inside
+quemar	verb	to burn
+excelente	adjective	excellent
+cien	numeral	a hundred
+enemigo	noun	enemy
+anterior	adjective	previous
+pareja	noun	couple; partner
+caballo	noun	horse
+estación	noun	station; season
+silencio	noun	silence
+riesgo	noun	risk
+peligroso	adjective	dangerous
+accidente	noun	accident
+producto	noun	product
+mentira	noun	lie
+enfermedad	noun	illness, disease
+peligro	noun	danger
+falso	adjective	false, fake
+esperanza	noun	hope
+árbol	noun	tree
+apenas	adverb	barely, hardly; just
+maravilloso	adjective	wonderful
+discutir	verb	to argue; to discuss
+matrimonio	noun	marriage; married couple
+época	noun	time, era, period
+herir	verb	to hurt, to wound
+contrario	adjective	opposite (al contrario: on the contrary)
+cárcel	noun	jail, prison
+placer	noun	pleasure
+medir	verb	to measure; to be (height)
+educación	noun	education; manners
+estrella	noun	star
+organizar	verb	to organize
+fijarse	verb	to notice, to pay attention
+ciencia	noun	science
+responsable	adjective	responsible
+inteligente	adjective	intelligent, smart
+agarrar	verb	to grab, to take
+amenazar	verb	to threaten
+abuelo	noun	grandfather; grandparents (plural)
+líder	noun	leader
+barco	noun	ship, boat
+ángel	noun	angel
+observar	verb	to observe, to watch
+famoso	adjective	famous
+premio	noun	prize, award
+colegio	noun	school
+soltar	verb	to let go, to release
+montón	noun	pile, a lot (un montón de)
+internet	noun	internet
+contacto	noun	contact
+cine	noun	movie theater, cinema
+terrible	adjective	terrible
+calmarse	verb	to calm down
+engañar	verb	to deceive, to cheat on
+base	noun	base, basis
+participar	verb	to take part, to participate
+victoria	noun	victory
+trabajador	adjective	hard-working; worker (noun)
+avisar	verb	to let know, to warn
+tarjeta	noun	card
+sala	noun	living room; room, hall
+piedra	noun	stone, rock
+huir	verb	to flee, to run away
+jugador	noun	player
+soñar	verb	to dream
+dedo	noun	finger; toe
+señal	noun	sign, signal
+asustar	verb	to scare, to frighten
+enorme	adjective	huge, enormous
+acusar	verb	to accuse
+besar	verb	to kiss
+indicar	verb	to indicate, to show
+luna	noun	moon
+superar	verb	to overcome; to exceed
+especie	noun	species; kind
+solamente	adverb	only
+alemán	noun	German (language); German man
+bolsa	noun	bag
+cenar	verb	to have dinner
+costa	noun	coast
+viaje	noun	trip, journey
+artista	noun	artist
+espalda	noun	back (body)
+recuerdo	noun	memory; souvenir
+arma	noun	weapon
+memoria	noun	memory
+convencer	verb	to convince
+planeta	noun	planet
+permiso	noun	permission (con permiso: excuse me)
+anoche	adverb	last night
+basura	noun	trash, garbage
+televisión	noun	television
+oscuro	adjective	dark
+sorpresa	noun	surprise
+fallar	verb	to fail; to miss
+testigo	noun	witness
+favorito	adjective	favorite
+delante	adverb	in front
+popular	adjective	popular
+confirmar	verb	to confirm
+enamorarse	verb	to fall in love
+pintar	verb	to paint
+piso	noun	floor; story (of a building)
+prueba	noun	test; proof
+lengua	noun	tongue; language
+periódico	noun	newspaper
+soportar	verb	to stand, to put up with
+Navidad	noun	Christmas
+original	adjective	original
+rechazar	verb	to reject, to turn down
+copa	noun	glass (stemmed); cup (trophy)
+documento	noun	document
+piel	noun	skin
+comunicación	noun	communication
+confianza	noun	trust, confidence
+pared	noun	wall
+conversación	noun	conversation
+culpar	verb	to blame
+renunciar	verb	to quit, to give up
+presión	noun	pressure
+legal	adjective	legal
+cobrar	verb	to charge, to get paid
+completar	verb	to complete
+dueño	noun	owner
+mudarse	verb	to move (house)
+fútbol	noun	soccer, football
+espíritu	noun	spirit
+duda	noun	doubt
+broma	noun	joke
+cita	noun	appointment; date
+parque	noun	park
+cerebro	noun	brain
+apostar	verb	to bet
+canal	noun	channel
+precioso	adjective	lovely, beautiful; precious
+horrible	adjective	horrible, awful
+diablo	noun	devil
+lista	noun	list
+naturaleza	noun	nature
+boda	noun	wedding
+debajo	adverb	underneath, below
+planear	verb	to plan
+comentario	noun	comment
+destino	noun	destination; fate
+tecnología	noun	technology
+tarea	noun	homework; task
+curso	noun	course; school year
+evento	noun	event
+izquierda	noun	left (side)
+pieza	noun	piece, part
+vecino	noun	neighbor
+bar	noun	bar
+distancia	noun	distance
+pensamiento	noun	thought
+sobrevivir	verb	to survive
+grabar	verb	to record
+profundo	adjective	deep
+cultura	noun	culture
+exacto	adjective	exact
+montaña	noun	mountain
+propósito	noun	purpose (a propósito: by the way; on purpose)
+bosque	noun	forest
+gracioso	adjective	funny
+sugerir	verb	to suggest
+ocultar	verb	to hide, to conceal
+actual	adjective	current, present-day
+grave	adjective	serious, grave
+objeto	noun	object
+orgulloso	adjective	proud
+aprobar	verb	to pass (an exam); to approve
+aguantar	verb	to put up with, to hold on
+cerveza	noun	beer
+solución	noun	solution
+felicidad	noun	happiness
+viernes	noun	Friday
+directamente	adverb	directly
+extranjero	adjective	foreign; foreigner (noun)
+sonido	noun	sound
+ocasión	noun	occasion, opportunity
+barrio	noun	neighborhood
+reducir	verb	to reduce
+política	noun	politics; policy
+contento	adjective	happy, pleased
+atender	verb	to attend to, to serve; to answer (the phone)
+violencia	noun	violence
+plaza	noun	square, plaza
+velocidad	noun	speed
+plata	noun	silver; money (colloquial)
+juzgar	verb	to judge
+temporada	noun	season (TV, sports)
+aprovechar	verb	to make the most of, to take advantage of
+lavarse	verb	to wash (oneself)
+esfuerzo	noun	effort
+límite	noun	limit
+secretario	noun	secretary
+expresar	verb	to express
+puente	noun	bridge
+físico	adjective	physical
+gratis	adjective	free (of charge)
+zapato	noun	shoe
+respirar	verb	to breathe
+colgar	verb	to hang (up)
+fumar	verb	to smoke
+playa	noun	beach
+primo	noun	cousin
+viento	noun	wind
+examen	noun	exam
+comunicar	verb	to communicate
+poderoso	adjective	powerful
+región	noun	region
+teatro	noun	theater
+curar	verb	to cure, to heal
+crédito	noun	credit
+pérdida	noun	loss
+sencillo	adjective	simple, easy
+deseo	noun	wish, desire
+gordo	adjective	fat
+pregunta	noun	question
+ayuda	noun	help
+fin de semana	expression	weekend
+arroz	noun	rice
+calidad	noun	quality
+silla	noun	chair
+describir	verb	to describe
+quejarse	verb	to complain
+cuidado	noun	care; careful! (¡cuidado!)
+tamaño	noun	size
+jugo	noun	juice
+agradable	adjective	pleasant, nice
+emergencia	noun	emergency
+altura	noun	height
+martes	noun	Tuesday
+ruido	noun	noise
+inventar	verb	to invent, to make up
+medicina	noun	medicine
+nariz	noun	nose
+amable	adjective	kind, nice
+a lo mejor	expression	maybe, perhaps
+inocente	adjective	innocent
+construcción	noun	construction, building site
+oler	verb	to smell
+frijol	noun	bean
+excepto	preposition	except
+infierno	noun	hell
+averiguar	verb	to find out
+odio	noun	hatred
+camión	noun	truck; bus (in Mexico)
+experto	noun	expert
+kilómetro	noun	kilometer
+pecho	noun	chest
+mexicano	adjective	Mexican
+encender	verb	to turn on; to light
+tortilla	noun	tortilla (corn or flour flatbread)
+moderno	adjective	modern
+castigar	verb	to punish
+tema	noun	topic, subject; song (colloquial)
+similar	adjective	similar
+flor	noun	flower
+jardín	noun	garden, yard
+letra	noun	letter (of the alphabet); handwriting; lyrics
+vacío	adjective	empty
+sucio	adjective	dirty
+lluvia	noun	rain
+escoger	verb	to choose
+frontera	noun	border
+miércoles	noun	Wednesday
+deuda	noun	debt
+ridículo	adjective	ridiculous
+respeto	noun	respect
+feo	adjective	ugly
+queso	noun	cheese
+seguramente	adverb	surely, probably
+disponible	adjective	available
+arruinar	verb	to ruin
+voluntad	noun	will, willpower
+moneda	noun	coin; currency
+apreciar	verb	to appreciate
+advertir	verb	to warn
+sal	noun	salt
+músico	noun	musician
+acostumbrarse	verb	to get used to
+positivo	adjective	positive
+nota	noun	note; grade (school)
+turno	noun	turn; shift
+recién	adverb	recently, just (recién llegado)
+juntar	verb	to put together, to gather
+ejercicio	noun	exercise
+frase	noun	sentence, phrase
+ojalá	interjection	I hope (so); if only
+saludo	noun	greeting
+pintura	noun	painting; paint
+vergüenza	noun	embarrassment, shame
+actor	noun	actor
+humor	noun	humor; mood
+botella	noun	bottle
+compromiso	noun	commitment; engagement
+ladrón	noun	thief
+ignorar	verb	to ignore; not to know
+izquierdo	adjective	left
+asiento	noun	seat
+dañar	verb	to damage, to harm
+obviamente	adverb	obviously
+economía	noun	economy
+útil	adjective	useful
+azúcar	noun	sugar
+mezclar	verb	to mix
+añadir	verb	to add
+insistir	verb	to insist
+actitud	noun	attitude
+león	noun	lion
+jueves	noun	Thursday
+criar	verb	to raise, to bring up
+herramienta	noun	tool
+pescar	verb	to fish; to catch
+partido	noun	match, game; political party
+recomendar	verb	to recommend
+lastimar	verb	to hurt, to injure
+talento	noun	talent
+sopa	noun	soup
+claramente	adverb	clearly
+origen	noun	origin
+débil	adjective	weak
+divertido	adjective	fun, funny
+ventaja	noun	advantage
+fantástico	adjective	fantastic
+rescatar	verb	to rescue
+hoja	noun	leaf; sheet (of paper)
+ambiente	noun	atmosphere; environment
+prohibir	verb	to forbid, to ban
+normalmente	adverb	normally, usually
+pescado	noun	fish (food)
+confundir	verb	to confuse
+sospechoso	adjective	suspicious; suspect (noun)
+guiar	verb	to guide
+detalle	noun	detail
+reloj	noun	watch, clock
+pez	noun	fish (alive)
+fresco	adjective	fresh; cool
+pelota	noun	ball
+revelar	verb	to reveal
+entrevista	noun	interview
+risa	noun	laughter, laugh
+princesa	noun	princess
+copiar	verb	to copy
+expresión	noun	expression
+causa	noun	cause (a causa de: because of)
+amistad	noun	friendship
+comparar	verb	to compare
+sábado	noun	Saturday
+opinar	verb	to think, to have an opinion
+manzana	noun	apple; block (of houses)
+hueso	noun	bone
+básico	adjective	basic
+medida	noun	measure, measurement
+planta	noun	plant; floor (of a building)
+vigilar	verb	to watch, to keep an eye on
+valiente	adjective	brave
+concierto	noun	concert
+perfectamente	adverb	perfectly
+anillo	noun	ring
+lago	noun	lake
+explicación	noun	explanation
+bandera	noun	flag
+relajarse	verb	to relax
+sonreír	verb	to smile
+contrato	noun	contract
+biblioteca	noun	library
+rápidamente	adverb	quickly
+madera	noun	wood
+sospechar	verb	to suspect
+naranja	noun	orange
+prisa	noun	hurry (tener prisa)
+cómodo	adjective	comfortable
+saludar	verb	to greet, to say hello
+pantalla	noun	screen
+moda	noun	fashion
+enterrar	verb	to bury
+dividir	verb	to divide
+alegría	noun	joy, happiness
+calentar	verb	to heat, to warm up
+revista	noun	magazine
+té	noun	tea
+carácter	noun	character, personality
+pedazo	noun	piece
+idioma	noun	language
+paquete	noun	package
+tormenta	noun	storm
+emocionado	adjective	excited
+traducción	noun	translation
+fantasma	noun	ghost
+museo	noun	museum
+trampa	noun	trap
+lección	noun	lesson
+empujar	verb	to push
+peso	noun	weight; peso (currency)
+obvio	adjective	obvious
+piloto	noun	pilot
+ciego	adjective	blind
+fábrica	noun	factory
+abrazar	verb	to hug
+tradición	noun	tradition
+sombra	noun	shadow, shade
+actualmente	adverb	currently, nowadays
+impresionante	adjective	impressive
+picante	adjective	spicy, hot
+entrenar	verb	to train
+cancelar	verb	to cancel
+escalera	noun	stairs; ladder
+consultar	verb	to consult, to look up
+asistir	verb	to attend
+borracho	adjective	drunk
+ahorrar	verb	to save (money)
+deporte	noun	sport
+invierno	noun	winter
+inútil	adjective	useless
+honesto	adjective	honest
+agregar	verb	to add
+beso	noun	kiss
+promesa	noun	promise
+pasear	verb	to go for a walk
+amarillo	adjective	yellow
+borrar	verb	to erase, to delete
+sonrisa	noun	smile
+novela	noun	novel; soap opera (telenovela)
+olor	noun	smell
+aventura	noun	adventure
+esquina	noun	corner
+rezar	verb	to pray
+costumbre	noun	custom, habit
+últimamente	adverb	lately
+aclarar	verb	to clarify
+cerdo	noun	pig; pork
+chocolate	noun	chocolate
+milagro	noun	miracle
+aburrido	adjective	bored; boring
+vaso	noun	glass (for drinking)
+por supuesto	expression	of course
+labio	noun	lip
+curioso	adjective	curious
+temperatura	noun	temperature
+lobo	noun	wolf
+confesar	verb	to confess
+típico	adjective	typical
+pájaro	noun	bird
+preocupación	noun	worry, concern
+espejo	noun	mirror
+enseguida	adverb	right away
+cuchillo	noun	knife
+tesoro	noun	treasure
+adivinar	verb	to guess
+complicado	adjective	complicated
+sincero	adjective	sincere
+soltero	adjective	single (not married)
+chocar	verb	to crash, to collide
+refresco	noun	soft drink, soda
+sin embargo	expression	however
+techo	noun	roof; ceiling
+efectivo	noun	cash (en efectivo)
+oreja	noun	ear
+desayunar	verb	to have breakfast
+enero	noun	January
+darse cuenta	expression	to realize
+texto	noun	text
+autobús	noun	bus
+mínimo	adjective	minimum, slightest
+papa	noun	potato
+brillante	adjective	bright, brilliant
+por eso	expression	that's why, so
+diente	noun	tooth
+llover	verb	to rain
+febrero	noun	February
+arrancar	verb	to start (a car); to pull out
+camisa	noun	shirt
+ganador	noun	winner
+qué tal	expression	how's it going?; how about
+habilidad	noun	skill, ability
+cuello	noun	neck
+desastre	noun	disaster
+marzo	noun	March
+bicicleta	noun	bicycle
+de repente	expression	suddenly
+plato	noun	plate, dish
+tratamiento	noun	treatment
+herido	adjective	injured, hurt
+abril	noun	April
+nieve	noun	snow
+impedir	verb	to prevent
+pantalón	noun	pants, trousers
+sensación	noun	feeling, sensation
+enojado	adjective	angry
+vehículo	noun	vehicle
+mayo	noun	May
+de hecho	expression	in fact, actually
+negativo	adjective	negative
+taxi	noun	taxi
+pierna	noun	leg
+colega	noun	colleague
+cuchara	noun	spoon
+junio	noun	June
+bloquear	verb	to block
+en serio	expression	seriously; really?
+método	noun	method
+nube	noun	cloud
+rostro	noun	face
+vestido	noun	dress
+julio	noun	July
+nervioso	adjective	nervous
+extremo	adjective	extreme
+boleto	noun	ticket
+surgir	verb	to arise, to come up
+estómago	noun	stomach
+agosto	noun	August
+sobre todo	expression	above all, especially
+primavera	noun	spring (season)
+ilegal	adjective	illegal
+septiembre	noun	September
+taza	noun	cup, mug
+exigir	verb	to demand
+acerca de	expression	about, regarding
+clima	noun	climate, weather
+octubre	noun	October
+sombrero	noun	hat
+probable	adjective	likely, probable
+noviembre	noun	November
+verdura	noun	vegetable
+otoño	noun	autumn, fall
+diciembre	noun	December
+encerrar	verb	to lock up, to shut in
+por lo menos	expression	at least
+aeropuerto	noun	airport
+doblar	verb	to fold; to turn (a corner); to dub
+práctica	noun	practice
+hombro	noun	shoulder
+celoso	adjective	jealous
+alcohol	noun	alcohol
+vacaciones	noun	vacation, holidays
+discusión	noun	argument; discussion
+gigante	adjective	giant, huge
+cero	numeral	zero
+picar	verb	to chop; to sting, to bite; to be spicy
+más o menos	expression	more or less, so-so
+ritmo	noun	rhythm, pace
+carretera	noun	highway, road
+tontería	noun	nonsense, silly thing
+helado	noun	ice cream
+polvo	noun	dust; powder
+sano	adjective	healthy
+pisar	verb	to step on
+veinte	numeral	twenty
+lamentar	verb	to regret, to be sorry about
+río	noun	river
+arena	noun	sand
+todo el mundo	expression	everybody
+reacción	noun	reaction
+mapa	noun	map
+adolescente	noun	teenager
+pastel	noun	cake
+anciano	noun	elderly person; old (adjective)
+vivo	adjective	alive; lively
+pasión	noun	passion
+restaurante	noun	restaurant
+práctico	adjective	practical
+muerto	adjective	dead
+lectura	noun	reading
+bebé	noun	baby
+estupendo	adjective	great, wonderful
+tráfico	noun	traffic
+incendio	noun	fire (blaze)
+nieto	noun	grandson; grandchildren (plural)
+aplicación	noun	app; application
+llave	noun	key
+costo	noun	cost
+chile	noun	chili pepper
+suave	adjective	soft, smooth, gentle
+alumno	noun	student, pupil
+fácilmente	adverb	easily
+lentes	noun	glasses (eyeglasses)
+colección	noun	collection
+gris	adjective	gray
+ofender	verb	to offend
+computadora	noun	computer
+lástima	noun	pity, shame (¡qué lástima!)
+correo	noun	mail; email
+orgullo	noun	pride
+licencia	noun	license
+señorita	noun	young lady; Miss
+actriz	noun	actress
+hace	expression	ago (hace dos años)
+igualmente	adverb	likewise, equally; same to you
+jabón	noun	soap
+ingeniero	noun	engineer
+maleta	noun	suitcase
+billete	noun	bill (money)
+colonia	noun	neighborhood (in Mexico)
+romántico	adjective	romantic
+sabor	noun	flavor, taste
+dificultad	noun	difficulty
+delicioso	adjective	delicious
+transporte	noun	transportation
+vaca	noun	cow
+horario	noun	schedule
+limpio	adjective	clean
+cuadro	noun	painting, picture; square
+corto	adjective	short
+oso	noun	bear
+resultado	noun	result
+ánimo	noun	spirits, mood (¡ánimo!: cheer up!)
+cuento	noun	story, tale
+desierto	noun	desert
+mascota	noun	pet
+oscuridad	noun	darkness
+emoción	noun	emotion, excitement
+pasajero	noun	passenger
+clave	noun	key, code; password
+rodilla	noun	knee
+fingir	verb	to pretend
+dibujo	noun	drawing
+chiste	noun	joke
+excusa	noun	excuse
+misterio	noun	mystery
+salario	noun	salary, wages
+cantante	noun	singer
+bañarse	verb	to take a bath, to shower
+urgente	adjective	urgent
+seco	adjective	dry
+moto	noun	motorcycle
+dibujar	verb	to draw
+lágrima	noun	tear (from crying)
+harto	adjective	fed up
+paciencia	noun	patience
+botón	noun	button
+camiseta	noun	T-shirt
+mentiroso	noun	liar
+tragar	verb	to swallow
+cruel	adjective	cruel
+apurarse	verb	to hurry
+prender	verb	to turn on; to light
+aceite	noun	oil
+morder	verb	to bite
+grito	noun	shout, scream
+traducir	verb	to translate
+generalmente	adverb	generally, usually
+apellido	noun	last name, surname
+océano	noun	ocean
+cuerda	noun	rope, string
+ola	noun	wave
+juguete	noun	toy
+vuelo	noun	flight
+hielo	noun	ice
+pesadilla	noun	nightmare
+invitación	noun	invitation
+fiebre	noun	fever
+pasaporte	noun	passport
+guitarra	noun	guitar
+galleta	noun	cookie, cracker
+despacio	adverb	slowly
+delgado	adjective	thin, slim
+garganta	noun	throat
+quieto	adjective	still, calm
+pastilla	noun	pill
+serpiente	noun	snake
+conejo	noun	rabbit
+desconocido	adjective	unknown; stranger (noun)

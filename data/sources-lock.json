@@ -1,0 +1,50 @@
+{
+  "es_50k.txt": {
+    "url": "https://raw.githubusercontent.com/hermitdave/FrequencyWords/master/content/2018/es/es_50k.txt",
+    "retrieved_at": "2026-10-02T08:44:44+00:00",
+    "bytes": 658626,
+    "sha256": "dcff3ad4316192f4dc4ff7d26e637c6ff314ef1ca0f3f720c5649018a71056c0"
+  },
+  "spa_sentences_detailed.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/spa/spa_sentences_detailed.tsv.bz2",
+    "retrieved_at": "2026-10-02T08:44:44+00:00",
+    "bytes": 9494936,
+    "sha256": "76425b39fcfba2e0acb5348fb172bb5eeead611876f1b1daf4f3f00a7ae9ac9d"
+  },
+  "eng_sentences_detailed.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_detailed.tsv.bz2",
+    "retrieved_at": "2026-10-02T08:44:45+00:00",
+    "bytes": 34909145,
+    "sha256": "353d48de7905952cf6f1500f6a3158516ecf9e10cd844ba051982cfa4a11c111"
+  },
+  "spa-eng_links.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/spa/spa-eng_links.tsv.bz2",
+    "retrieved_at": "2026-10-02T08:44:45+00:00",
+    "bytes": 1757228,
+    "sha256": "0bc4a576f58bdb7ed6eaf94e7cf6cd334bb681ae92b07898975becfdbf36078e"
+  },
+  "spa_sentences_with_audio.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/spa/spa_sentences_with_audio.tsv.bz2",
+    "retrieved_at": "2026-10-02T08:44:45+00:00",
+    "bytes": 636407,
+    "sha256": "23f6d776078666d2b3038b27a73708116e85af9adf8dcf1f54f2e2b2a187232b"
+  },
+  "spa_tags.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/spa/spa_tags.tsv.bz2",
+    "retrieved_at": "2026-10-02T08:44:46+00:00",
+    "bytes": 70634,
+    "sha256": "e87357861c636202e578c71c1d77792e38f1efc0622dbda10d4966de47847cbc"
+  },
+  "spa_user_languages.tsv.bz2": {
+    "url": "https://downloads.tatoeba.org/exports/per_language/spa/spa_user_languages.tsv.bz2",
+    "retrieved_at": "2026-10-02T08:44:46+00:00",
+    "bytes": 39588,
+    "sha256": "7e4f5dbdfcca9eaee24715c3f97dc17757dd70098b547159517ec58f697e9d2f"
+  },
+  "kaikki-spanish.jsonl": {
+    "url": "https://kaikki.org/dictionary/Spanish/kaikki.org-dictionary-Spanish.jsonl",
+    "retrieved_at": "2026-10-02T08:44:50+00:00",
+    "bytes": 1054565864,
+    "sha256": "a2cc93aee2b0ac24d869ec59e07ddef69d1379d54518f77b87c07a765139a2e6"
+  }
+}
