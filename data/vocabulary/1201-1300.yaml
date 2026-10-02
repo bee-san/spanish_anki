@@ -38,7 +38,7 @@
   translation: "Tom signed the contract."
   source: tatoeba:1463292
   translation_source: tatoeba:1092914
-  usage: "firmar un contrato = to sign a contract. A permanent job contract is often called contrato fijo or de planta in Mexico."
+  usage: "firmar un contrato = to sign a contract. In Mexico, a permanent employee is often described as de planta: Ya es de planta."
   tags: [work]
 - id: sfz-1204
   position: 1204
@@ -105,7 +105,7 @@
   translation: "There is an orange on the table."
   source: tatoeba:488868
   translation_source: tatoeba:39619
-  usage: "As a colour, naranja usually stays the same: una camisa naranja, unos zapatos naranja. Orange juice = jugo de naranja."
+  usage: "As a color, naranja usually stays the same: una camisa naranja, unos zapatos naranja. Orange juice = jugo de naranja."
   tags: [food-drink]
 - id: sfz-1209
   position: 1209
@@ -183,6 +183,7 @@
   meaning: "to bury"
   example: "Enterramos al gato."
   target: "Enterramos"
+  form_notes: {enterramos: "nosotros · past (preterite)"}
   translation: "We buried the cat."
   source: tatoeba:12115938
   translation_source: tatoeba:12114989
@@ -365,7 +366,7 @@
   translation: "It's a ghost, and only I can speak to him."
   source: tatoeba:1713724
   translation_source: tatoeba:1713750
-  usage: "Masculine though it ends in -a: el fantasma, los fantasmas. Colloquially, un pueblo fantasma = a ghost town."
+  usage: "Masculine though it ends in -a: el fantasma, los fantasmas. It also works like an adjective: un pueblo fantasma = a ghost town."
   tags: [media]
 - id: sfz-1228
   position: 1228
@@ -416,6 +417,7 @@
   meaning: "to push"
   example: "No empujes, hay espacio para todos."
   target: "empujes"
+  form_notes: {empujes: "tú · negative command"}
   translation: "Don't push, there's room for everyone."
   source: authored
   translation_source: authored
@@ -595,7 +597,7 @@
   translation: "We had to cancel the trip because of the rain."
   source: authored
   translation_source: authored
-  usage: "Regular -ar verb: cancelo, canceló (he cancelled). In some countries cancelar also means to pay off a bill."
+  usage: "Regular -ar verb: cancelo, canceló (he canceled). In some countries cancelar also means to pay off a bill."
   tags: [everyday-verb, time]
 - id: sfz-1245
   position: 1245
@@ -606,6 +608,7 @@
   meaning: "stairs, staircase; ladder"
   example: "Sube las escaleras."
   target: "escaleras"
+  form_notes: {sube: "tú · command"}
   translation: "Go up the stairs."
   source: tatoeba:1400462
   translation_source: tatoeba:22038
@@ -710,6 +713,7 @@
   meaning: "honest"
   example: "Seamos honestos."
   target: "honestos"
+  form_notes: {seamos: "nosotros · command (let's be)"}
   translation: "Let's be honest."
   source: tatoeba:1920658
   translation_source: "adapted from tatoeba:1904816"
@@ -779,7 +783,7 @@
   source: authored
   translation_source: authored
   forms: "amarillo, amarilla, amarillos, amarillas"
-  usage: "Colour adjectives follow the noun and agree with it: flores amarillas. ll sounds like English y in Mexico."
+  usage: "Color adjectives follow the noun and agree with it: flores amarillas. ll sounds like English y in Mexico."
   tags: [description]
 - id: sfz-1259
   position: 1259
@@ -870,9 +874,9 @@
   meaning: "to pray"
   example: "Es un poco tarde para rezar."
   target: "rezar"
-  translation: "It's a bit too late for praying."
+  translation: "It's a bit late to pray."
   source: tatoeba:1137153
-  translation_source: tatoeba:1137207
+  translation_source: "adapted from tatoeba:1137207"
   usage: "z becomes c before e: recé (I prayed). orar is a more formal synonym; a prayer is una oración."
   tags: [everyday-verb]
 - id: sfz-1266
@@ -912,7 +916,7 @@
   translation: "Can you clarify that?"
   source: tatoeba:4385025
   translation_source: tatoeba:3327427
-  usage: "Built on claro (clear). Also for weather and colour: el cielo aclaró = the sky cleared."
+  usage: "Built on claro (clear). Also for weather: el cielo se aclaró = the sky cleared."
   tags: [communication, everyday-verb]
 - id: sfz-1269
   position: 1269
@@ -965,6 +969,7 @@
   meaning: "bored; boring"
   example: "Vamos, juega conmigo, ¡estoy tan aburrido!"
   target: "aburrido"
+  form_notes: {juega: "tú · command"}
   translation: "Come on, play with me, I'm so bored!"
   source: tatoeba:2852
   translation_source: tatoeba:1676
@@ -1050,7 +1055,7 @@
   translation: "There are wolves out there."
   source: tatoeba:9767461
   translation_source: tatoeba:3723267
-  usage: "The Mexican grey wolf is el lobo mexicano. A werewolf is un hombre lobo."
+  usage: "The Mexican gray wolf is el lobo mexicano. A werewolf is un hombre lobo."
   tags: [animals, nature]
 - id: sfz-1279
   position: 1279
@@ -1085,11 +1090,11 @@
   gender: m
   display: "el pájaro"
   meaning: "bird"
-  example: "He soñado que era un pájaro."
+  example: "Soñé que era un pájaro."
   target: "pájaro"
-  translation: "I dreamt I was a bird."
-  source: tatoeba:452062
-  translation_source: tatoeba:278180
+  translation: "I dreamed I was a bird."
+  source: "adapted from tatoeba:452062"
+  translation_source: "adapted from tatoeba:278180"
   usage: "pájaro is everyday for small birds; ave is the general or technical word (also for poultry). Matar dos pájaros de un tiro = kill two birds with one stone."
   tags: [animals, nature]
 - id: sfz-1282

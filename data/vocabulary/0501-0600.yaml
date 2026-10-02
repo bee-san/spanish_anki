@@ -23,7 +23,7 @@
   source: "tatoeba:728882"
   translation_source: "tatoeba:282598"
   forms: "negro · negra · negros · negras"
-  usage: "blanco con negro is a common Mexican way to say black and white for animals and clothes; Spanish puts white first."
+  usage: "blanco con negro = white with black markings, common for animals. The fixed phrase is blanco y negro: una foto en blanco y negro."
   more: "café negro = black coffee; in Mexico café americano is also common."
   tags: [description]
 - id: "sfz-0503"
@@ -31,10 +31,10 @@
   headword: "rojo"
   pos: "adjective"
   meaning: "red"
-  example: "Una es roja, y la otra es blanca."
+  example: "Una es roja y la otra es blanca."
   target: "roja"
   translation: "One is red and the other is white."
-  source: "tatoeba:1683861"
+  source: "adapted from tatoeba:1683861"
   translation_source: "tatoeba:27206"
   forms: "rojo · roja · rojos · rojas"
   usage: "The colour agrees with the noun it describes, even when the noun is left out: una (flor) roja."
@@ -152,9 +152,9 @@
   meaning: "interesting"
   example: "Encontré interesante la película."
   target: "interesante"
-  translation: "I found the film interesting."
+  translation: "I found the movie interesting."
   source: "tatoeba:1695531"
-  translation_source: "tatoeba:49513"
+  translation_source: "adapted from tatoeba:49513"
   forms: "interesante (m/f) · interesantes (plural)"
   usage: "Same form for masculine and feminine. “Interested” is a different word: Estoy interesado."
   tags: [description]
@@ -170,7 +170,7 @@
   translation_source: "tatoeba:503835"
   forms: "queda (is left) · quedan (are left) · quedó (was left)"
   usage: "Works like gustar: nos queda comida = we have food left. Also: Te queda bien = It suits/fits you. quedarse means to stay."
-  more: "quedar can also mean to arrange to meet (Quedamos a las cinco), and quedar en = to agree on."
+  more: "quedar en = to agree on: Quedamos en vernos a las cinco. In Spain, quedar alone also means to arrange to meet: ¿Quedamos mañana?"
   tags: [everyday-verb]
 - id: "sfz-0514"
   position: 514
@@ -372,7 +372,7 @@
   source: "authored"
   translation_source: "authored"
   forms: "corto (I cut) · cortas · corta · cortamos · cortan · past: corté, cortó"
-  usage: "cortarse = to cut yourself (Me corté) or to get your hair cut (Me corté el pelo). On the phone, cortar = to hang up."
+  usage: "cortarse = to cut yourself (Me corté) or to get your hair cut (Me corté el pelo). In Mexico, cortar a alguien also means to break up with someone."
   tags: [everyday-verb, home]
 - id: "sfz-0529"
   position: 529
@@ -453,9 +453,9 @@
   meaning: "earth; land, ground"
   example: "Todos vivimos en la Tierra."
   target: "Tierra"
-  translation: "We all live on the earth."
+  translation: "We all live on Earth."
   source: "tatoeba:1503527"
-  translation_source: "tatoeba:248347"
+  translation_source: "adapted from tatoeba:248347"
   usage: "With a capital T it is the planet. Lowercase tierra is land, soil or dirt, and mi tierra = my homeland."
   tags: [nature]
 - id: "sfz-0535"
@@ -510,7 +510,7 @@
   source: "tatoeba:539394"
   translation_source: "tatoeba:42093"
   forms: "resulta (it turns out) · resultan · past: resultó"
-  usage: "resultar + adjective or ser + adjective = turn out: Resultó fácil. Resulta que… = It turns out that…, a common story opener."
+  usage: "resultar + adjective or resultar ser + adjective = to turn out (to be): Resultó fácil. Resulta que… = It turns out that…, a common story opener."
   tags: [everyday-verb]
 - id: "sfz-0539"
   position: 539
@@ -563,6 +563,7 @@
   translation: "I even work on Sundays."
   source: "tatoeba:2250886"
   translation_source: "adapted from tatoeba:6019"
+  resolve: {Trabajo: trabajar}
   usage: "incluso = even, and adds something surprising. Before a list it can mean including. hasta is a common informal synonym: Trabajo hasta los domingos."
   tags: [function-word]
 - id: "sfz-0543"
@@ -717,9 +718,9 @@
   meaning: "to love (something)"
   example: "A María le encanta bailar y cantar."
   target: "encanta"
-  translation: "Mary loves to dance and sing."
+  translation: "María loves to dance and sing."
   source: "tatoeba:1691653"
-  translation_source: "tatoeba:1527966"
+  translation_source: "adapted from tatoeba:1527966"
   forms: "me encanta (I love it) · te encanta · le encanta · nos encanta · me encantan (I love them)"
   usage: "Works like gustar, but stronger: Me encanta el café. Use it for things and activities; for people, use querer or amar. ¡Encantado! = Nice to meet you."
   tags: [feelings, everyday-verb]
@@ -826,9 +827,9 @@
   meaning: "to wish; to want (polite)"
   example: "¿Con quién desea hablar?"
   target: "desea"
-  translation: "Who do you want to speak to?"
+  translation: "Who would you like to speak to?"
   source: "tatoeba:1698546"
-  translation_source: "tatoeba:37744"
+  translation_source: "adapted from tatoeba:37744"
   forms: "deseo (I wish) · deseas · desea · deseamos · desean"
   usage: "desear sounds polite or formal; in everyday speech people say querer. Te deseo suerte = I wish you luck."
   tags: [everyday-verb, feelings]
@@ -883,9 +884,9 @@
   meaning: "opportunity, chance"
   example: "Deberías ver la película si tienes la oportunidad."
   target: "oportunidad"
-  translation: "You should see this film if you get the opportunity."
+  translation: "You should see the movie if you get the chance."
   source: "tatoeba:1687958"
-  translation_source: "tatoeba:20494"
+  translation_source: "adapted from tatoeba:20494"
   usage: "Spelled with one p. tener la oportunidad de = to get the chance to. -dad nouns are feminine."
   tags: [work]
 - id: "sfz-0567"
@@ -963,6 +964,7 @@
   translation: "We did it!"
   source: "tatoeba:575554"
   translation_source: "adapted from tatoeba:488204"
+  form_notes: {logramos: "nosotros · past (preterite)"}
   forms: "logro (I achieve) · logras · logra · logramos · logran · past: logré, logró"
   usage: "lograr + infinitive = to manage to: Logré dormir. ¡Lo logramos! is the natural way to say “We made it!”"
   tags: [everyday-verb]
@@ -1195,8 +1197,9 @@
   translation: "Sign here, please."
   source: "tatoeba:562140"
   translation_source: "tatoeba:462434"
+  form_notes: {Firma: "tú · command"}
   forms: "firmo (I sign) · firmas · firma · firmamos · firman · past: firmé, firmó"
-  usage: "la firma = the signature. Firma aquí can be a command (Sign here) or a statement (He signs here); the context tells you which."
+  usage: "Here Firma is a tú command (Sign); to someone you call usted, say Firme aquí. As a noun, la firma = the signature."
   tags: [everyday-verb, work]
 - id: "sfz-0590"
   position: 590
@@ -1236,6 +1239,7 @@
   translation: "Think about your future!"
   source: "tatoeba:1386945"
   translation_source: "adapted from tatoeba:1386944"
+  form_notes: {Piensa: "tú · command"}
   usage: "pensar en = to think about (not pensar de). en el futuro = in the future. Also an adjective: mi futura esposa."
   tags: [time]
 - id: "sfz-0593"
@@ -1291,7 +1295,7 @@
   translation: "I want to go to college."
   source: "tatoeba:1291512"
   translation_source: "tatoeba:259326"
-  usage: "In Spanish, a colegio is a school, not a college. For “college” use la universidad; in Mexico people often say la uni."
+  usage: "For “college” use la universidad: ir a la universidad = to go to college. In Mexico, high school is la prepa (preparatoria)."
   false_friend: "colegio = school, not college."
   tags: [school, places]
 - id: "sfz-0597"

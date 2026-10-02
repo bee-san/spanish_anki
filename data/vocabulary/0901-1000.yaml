@@ -160,7 +160,7 @@
   translation: "How many animal species are there in the world?"
   source: tatoeba:1822853
   translation_source: tatoeba:1821325
-  usage: "Ends in -ie in both singular and plural forms: una especie, dos especies. Una especie de… = a kind of…"
+  usage: "Singular una especie, plural dos especies (English “species” is both). Una especie de… = a kind of… Don't confuse it with especia (spice)."
   tags: [nature, animals]
 - id: sfz-0913
   position: 913
@@ -187,7 +187,7 @@
   source: tatoeba:181221
   translation_source: tatoeba:1784
   forms: "alemán · alemana · alemanes · alemanas"
-  usage: "Languages and nationalities are not capitalised in Spanish. The accent disappears in other forms: alemana, alemanes."
+  usage: "Languages and nationalities are not capitalized in Spanish. The accent disappears in other forms: alemana, alemanes."
   tags: [communication, people]
 - id: sfz-0915
   position: 915
@@ -238,10 +238,10 @@
   gender: m
   display: "el viaje"
   meaning: "trip, journey"
-  example: "¿Cómo estás? ¿Has tenido un buen viaje?"
+  example: "¿Cómo estás? ¿Tuviste un buen viaje?"
   target: "viaje"
   translation: "How are you? Did you have a good trip?"
-  source: tatoeba:2882
+  source: adapted from tatoeba:2882
   translation_source: tatoeba:1716
   usage: "Masculine. hacer un viaje = take a trip; ¡Buen viaje! = Have a good trip! Also a form of viajar: que viaje = that he travels."
   tags: [transport, places]
@@ -272,7 +272,6 @@
   source: tatoeba:929944
   translation_source: tatoeba:881871
   usage: "Me duele works like me gusta: the body part is the subject. de espaldas = with one's back turned."
-  false_friend: "espalda = back, not shoulder (hombro)."
   tags: [body]
 - id: sfz-0921
   position: 921
@@ -283,9 +282,9 @@
   meaning: "memory (something remembered)"
   example: "Él se ha ido, pero sus recuerdos estarán con nosotros por siempre."
   target: "recuerdos"
-  translation: "He passed away, but his memories will be with us forever."
+  translation: "He's gone, but the memories of him will be with us forever."
   source: tatoeba:1695252
-  translation_source: tatoeba:1694885
+  translation_source: adapted from tatoeba:1694885
   usage: "A recuerdo is a particular memory; memoria is the ability to remember. Also a souvenir. Recuerdo is also “I remember” (recordar)."
   more: "Mándale recuerdos = Give him my regards."
   tags: [feelings]
@@ -356,7 +355,7 @@
   translation: "Excuse me, could I get past?"
   source: tatoeba:2313247
   translation_source: tatoeba:39997
-  usage: "Say (con) permiso when passing someone or leaving a room; perdón is for apologising. Also a permit: permiso de trabajo."
+  usage: "Say (con) permiso when passing someone or leaving a room; perdón is for apologizing. Also a permit: permiso de trabajo."
   tags: [expression, communication]
 - id: sfz-0927
   position: 927
@@ -368,7 +367,7 @@
   translation: "What did you do last night?"
   source: tatoeba:634811
   translation_source: tatoeba:401847
-  usage: "One word, from a + noche. Compare esta noche (tonight) and anteayer (the day before yesterday)."
+  usage: "One word, from a + noche. Compare esta noche (tonight) and antenoche (the night before last)."
   tags: [time]
 - id: sfz-0928
   position: 928
@@ -382,6 +381,7 @@
   translation: "Take the garbage out."
   source: tatoeba:7654401
   translation_source: tatoeba:1841187
+  form_notes: {saca: "tú · command"}
   usage: "Uncountable, like English “trash”: la basura. Also means worthless stuff: ¡Es basura!"
   more: "In Mexico the trash can is el bote de basura; elsewhere el basurero or el tacho."
   tags: [home]
@@ -410,7 +410,7 @@
   source: tatoeba:1699460
   translation_source: tatoeba:321712
   forms: "oscuro · oscura · oscuros · oscuras"
-  usage: "With colours it means dark: azul oscuro. The opposite is claro (light). Está oscuro = it's dark (no light)."
+  usage: "With colors it means dark: azul oscuro. The opposite is claro (light). Está oscuro = it's dark (no light)."
   tags: [description]
 - id: sfz-0931
   position: 931
@@ -476,6 +476,7 @@
   translation: "Walk ahead of me."
   source: tatoeba:674832
   translation_source: tatoeba:321526
+  form_notes: {camina: "tú · command"}
   usage: "delante de = in front of: delante de la casa. The opposite is detrás (de)."
   region: "In Mexico adelante is more common on its own: Siéntate adelante. ¡Adelante! also means “Come in!”"
   tags: [places, function-word]
@@ -490,7 +491,7 @@
   source: tatoeba:460871
   translation_source: tatoeba:460361
   forms: "popular (m and f) · populares"
-  usage: "Also “of the people”: música popular = folk or popular music; un barrio popular = a working-class neighbourhood."
+  usage: "Also “of the people”: música popular = folk or popular music; un barrio popular = a working-class neighborhood."
   tags: [description]
 - id: sfz-0937
   position: 937
@@ -543,7 +544,7 @@
   translation: "The house has three floors."
   source: tatoeba:1390293
   translation_source: tatoeba:1390300
-  usage: "In Latin America piso is also the floor you stand on: Está en el piso. primer piso = first floor."
+  usage: "Also the floor you stand on: Está en el piso. In Mexico planta baja is the ground floor, so primer piso is one floor up."
   region: "In Spain piso also means an apartment; in Latin America say departamento. Spain often says suelo for the ground."
   tags: [home, places]
 - id: sfz-0941
@@ -708,10 +709,10 @@
   gender: f
   display: "la confianza"
   meaning: "trust; confidence"
-  example: "Perdí mi confianza en él."
+  example: "Perdí la confianza en él."
   target: "confianza"
   translation: "I lost my trust in him."
-  source: tatoeba:483457
+  source: adapted from tatoeba:483457
   translation_source: tatoeba:458218
   usage: "confianza en = trust in. confianza en sí mismo = self-confidence. De confianza = trustworthy: una persona de confianza."
   more: "In Mexico, tener confianza con alguien also means being close enough to speak freely."
@@ -755,7 +756,7 @@
   source: tatoeba:512412
   translation_source: tatoeba:18017
   forms: "culpo · culpas · culpa · culpamos · culpan"
-  usage: "The blame is de: Me culpan de todo. The noun is la culpa: Es mi culpa = It's my fault."
+  usage: "What someone is blamed for takes de: Me culpan de todo. The noun is la culpa: Es mi culpa = It's my fault."
   tags: [everyday-verb, feelings]
 - id: sfz-0956
   position: 956
@@ -837,7 +838,7 @@
   source: tatoeba:536439
   translation_source: tatoeba:70093
   forms: "dueño · dueña · dueños · dueñas"
-  usage: "dueño de = owner of. Spanish has no verb “to own” in everyday speech: Es dueño de la tienda = He owns the shop."
+  usage: "dueño de = owner of. Everyday Spanish rarely uses a verb for “to own”; say ser dueño de or tener: Es dueño de la tienda = He owns the shop."
   tags: [people, home]
 - id: sfz-0962
   position: 962
@@ -908,7 +909,7 @@
   source: tatoeba:11773303
   translation_source: tatoeba:3760611
   usage: "A broma is a joke or prank you play; a funny story is un chiste. en broma = jokingly."
-  region: "Mexico often says ¡Es broma! or ¡Es chiste!; ¿Estás de broma? sounds more like Spain."
+  region: "¿Estás de broma? sounds like Spain; in Mexico you'll more often hear ¿Es en serio? or ¿Estás bromeando?"
   tags: [expression, communication]
 - id: sfz-0967
   position: 967
@@ -936,6 +937,7 @@
   translation: "I went to the park yesterday."
   source: tatoeba:795925
   translation_source: tatoeba:257771
+  resolve: {fui: ir}
   usage: "a + el contracts to al: al parque. The qu sounds like k: PAR-ke."
   tags: [places]
 - id: sfz-0969
@@ -977,6 +979,7 @@
   translation: "Don't change the channel."
   source: tatoeba:4786368
   translation_source: tatoeba:2270336
+  form_notes: {cambies: "tú · negative command"}
   usage: "TV and YouTube channels, and also a canal: el Canal de Panamá. cambiar de canal: no article after de."
   tags: [media]
 - id: sfz-0972
@@ -1093,10 +1096,10 @@
   gender: m
   display: "el comentario"
   meaning: "comment, remark"
-  example: "Encontré interesante tu comentario."
+  example: "Me pareció interesante tu comentario."
   target: "comentario"
   translation: "I thought your remark was interesting."
-  source: tatoeba:1688005
+  source: adapted from tatoeba:1688005
   translation_source: tatoeba:714977
   usage: "hacer un comentario = to make a comment. Sin comentarios = No comment."
   tags: [communication]
@@ -1107,12 +1110,12 @@
   gender: m
   display: "el destino"
   meaning: "destination; fate"
-  example: "Éste es el tren con destino a Nueva York."
+  example: "Este es el tren con destino a Nueva York."
   target: "destino"
   translation: "This is the train for New York."
-  source: tatoeba:329824
+  source: adapted from tatoeba:329824
   translation_source: tatoeba:56303
-  usage: "con destino a = bound for, on signs and announcements. Es mi destino = It's my fate. Éste is an older spelling of este."
+  usage: "con destino a = bound for, on signs and announcements. Es mi destino = It's my fate."
   tags: [transport, places]
 - id: sfz-0982
   position: 982
@@ -1137,9 +1140,9 @@
   meaning: "homework; task"
   example: "¿Entregaste tu tarea?"
   target: "tarea"
-  translation: "Have you handed in your homework?"
+  translation: "Did you turn in your homework?"
   source: tatoeba:1702662
-  translation_source: tatoeba:31327
+  translation_source: adapted from tatoeba:31327
   usage: "In Latin America la tarea is the everyday word for homework: hacer la tarea. Also any task: las tareas de la casa = chores."
   region: "Spain usually says los deberes for homework."
   tags: [school, work]
@@ -1284,7 +1287,7 @@
   translation_source: tatoeba:13740647
   forms: "grabo · grabas · graba · grabamos · graban"
   usage: "For audio and video: grabar una canción. To record in writing is anotar or registrar. Also to engrave."
-  region: "Latin America says video, stressed on vi-; Spain writes vídeo."
+  region: "Latin America says video, stressed on -de- (vi-DE-o); Spain writes and says vídeo (VÍ-de-o)."
   tags: [media, everyday-verb]
 - id: sfz-0994
   position: 994

@@ -97,7 +97,7 @@
   source: tatoeba:1469372
   translation_source: tatoeba:1804760
   usage: "tú is the informal you for friends, family, children and people your age. With an accent it means you; tu without an accent means your."
-  region: "In Argentina and parts of Central America vos is used instead of tú."
+  region: "In Argentina, Uruguay, Paraguay and much of Central America, vos is used instead of or alongside tú."
   tags: [pronoun, people]
 - id: sfz-0009
   position: 9
@@ -135,7 +135,7 @@
   translation_source: tatoeba:65115
   forms: "estoy (I am) · estás (you are) · está (he/she/it is; you are, formal) · estamos (we are) · están (they are; you all are)"
   usage: "estar is for states and location: Estoy bien, Estoy en casa. ser is for identity and description: Soy Ana."
-  more: "A useful test: if it answers “how?” or “where?”, use estar. Exceptions exist: events take ser (La fiesta es aquí)."
+  more: "A useful test: for how someone is right now or where something is, use estar; for what someone or something is like, use ser (¿Cómo es? = What is it like?). Exceptions exist: events take ser (La fiesta es aquí)."
   tags: [core-verb]
 - id: sfz-0012
   position: 12
@@ -199,7 +199,7 @@
   translation: "Coffee? Yes, please."
   source: authored
   translation_source: authored
-  usage: "The stress falls on the last syllable, shown by the accent: ca-FÉ. In Mexico café is also the colour brown."
+  usage: "The stress falls on the last syllable, shown by the accent: ca-FÉ. In Mexico café is also the color brown."
   tags: [food-drink]
 - id: sfz-0017
   position: 17
@@ -234,9 +234,9 @@
   meaning: good; tasty (food)
   example: "Esto está muy bueno."
   target: "bueno"
-  translation: "This is very good."
+  translation: "This tastes really good."
   source: tatoeba:483383
-  translation_source: tatoeba:55871
+  translation_source: adapted from tatoeba:55871
   forms: "bueno, buena, buenos, buenas · buen before a masculine noun: un buen día"
   usage: "With estar it often means tasty. Bueno alone can mean “OK, well…”."
   region: "In Mexico people answer the phone with ¿Bueno?"
@@ -631,9 +631,9 @@
   meaning: man
   example: "Él ya es un hombre."
   target: "hombre"
-  translation: "He's already a man."
+  translation: "He's a man now."
   source: tatoeba:503620
-  translation_source: tatoeba:1808
+  translation_source: adapted from tatoeba:1808
   usage: "The h is silent: OM-bre. ¡Hombre! can also be an exclamation, like “Come on!”"
   tags: [people]
 - id: sfz-0051
@@ -676,7 +676,7 @@
   source: tatoeba:452959
   translation_source: tatoeba:291622
   forms: "como (I eat) · comes · come · comemos · comen"
-  usage: "In Mexico comer also means to have the main midday meal: ¿A qué hora comes?"
+  usage: "In Mexico comer also means to have the main meal of the day, in the afternoon: ¿A qué hora comes?"
   tags: [food-drink, everyday-verb]
 - id: sfz-0054
   position: 54
@@ -730,7 +730,7 @@
   translation: "Do you speak Spanish?"
   source: tatoeba:1550980
   translation_source: tatoeba:719306
-  usage: "Names of languages are masculine and not capitalised: el español, el inglés. As an adjective: española (Spanish, feminine)."
+  usage: "Names of languages are masculine and not capitalized: el español, el inglés. As an adjective: española (Spanish, feminine)."
   more: "Spanish is also called castellano, especially in Spain and parts of South America."
   tags: [communication]
 - id: sfz-0058
@@ -795,7 +795,7 @@
   translation: "Do you love me?"
   source: tatoeba:460405
   translation_source: tatoeba:321497
-  usage: "me goes before a conjugated verb (Me quieres) and is attached to commands and infinitives (Dame = Give me)."
+  usage: "me goes before a conjugated verb (Me quieres) and is attached to affirmative commands and infinitives (Dame = Give me)."
   tags: [pronoun]
 - id: sfz-0063
   position: 63
@@ -859,7 +859,7 @@
   source: tatoeba:6706951
   translation_source: authored
   forms: "doy (I give) · das · da · damos · dan · dame (give me) · past: di, dio"
-  usage: "Object pronouns attach to commands: da + me = dame (give me)."
+  usage: "Object pronouns attach to affirmative commands: da + me = dame (give me)."
   tags: [core-verb]
 - id: sfz-0068
   position: 68
@@ -898,7 +898,7 @@
   source: tatoeba:1701698
   translation_source: tatoeba:1700485
   forms: "lo (it, him) · la (it, her) · los, las (them)"
-  usage: "lo goes before a conjugated verb: Lo sé = I know (it). It attaches to commands and infinitives: hazlo, verlo."
+  usage: "lo goes before a conjugated verb: Lo sé = I know (it). It attaches to affirmative commands and infinitives: hazlo, verlo."
   tags: [pronoun]
 - id: sfz-0071
   position: 71
@@ -986,7 +986,7 @@
   source: tatoeba:534280
   translation_source: tatoeba:260118
   forms: "quién (one person) · quiénes (more than one)"
-  usage: "The qu sounds like k: kee-EN. ¿De quién es? = Whose is it?"
+  usage: "The qu sounds like k, and quién is one syllable: “kyen”. ¿De quién es? = Whose is it?"
   tags: [question, people]
 - id: sfz-0078
   position: 78
@@ -1074,7 +1074,7 @@
   translation: "Sorry, I can't go."
   source: tatoeba:1169617
   translation_source: adapted from tatoeba:28662
-  usage: "Use perdón to apologise or to get past someone. ¿Perdón? also asks someone to repeat."
+  usage: "Use perdón to apologize or to get past someone. ¿Perdón? also asks someone to repeat."
   region: "In Mexico ¿Mande? is the polite way to say “Pardon?”"
   tags: [greetings]
 - id: sfz-0085
@@ -1111,7 +1111,7 @@
   pos: noun
   gender: f
   display: la mamá
-  meaning: mom, mum
+  meaning: mom
   example: "¿Dónde está mamá?"
   target: "mamá"
   translation: "Where's Mom?"
@@ -1273,7 +1273,7 @@
   source: tatoeba:6144
   translation_source: tatoeba:370708
   forms: "vivo (I live) · vives · vive · vivimos · viven"
-  usage: "v and b sound the same in Spanish: vivir sounds like bibir, with soft b's."
+  usage: "v and b sound the same in Spanish: vivir sounds like “bibir”. Between vowels the sound is softer, with the lips barely touching."
   tags: [everyday-verb, home]
 - id: sfz-0100
   position: 100

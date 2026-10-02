@@ -139,8 +139,10 @@ def main() -> None:
             missing.append({'entry': job['entry']['id'], 'role': 'word', 'reason': f"licence {info.get('licence')!r} not allowed; synthetic used"})
             job.update(kind='synthetic')
             continue
+        artist = re.search(r'Speaker:\s*([^\n]+)', info['artist'] or '')
         job.update(source_url=info['descriptionurl'], licence=info['licence'], licence_url=info['licence_url'],
-                   artist=info['artist'] or job['speaker'], recorded_on=info['date'])
+                   artist=(artist.group(1).strip() if artist else info['artist']) or job['speaker'],
+                   recorded_on=info['date'])
         suffix = Path(info['url']).suffix
         destination = media.ORIGINALS / 'lingualibre' / (media.hashlib.sha1(job['title'].encode()).hexdigest() + suffix)
         try:

@@ -73,7 +73,7 @@
   meaning: "to him, to her, to you (formal)"
   example: "¿Le gusta el café?"
   target: "Le"
-  translation: "Do you like the coffee?"
+  translation: "Do you like coffee?"
   source: authored
   translation_source: authored
   forms: "le (to him, her, you formal) · les (to them, to you all)"
@@ -193,7 +193,7 @@
   translation: "I can't live like this."
   source: tatoeba:2521
   translation_source: adapted from tatoeba:1315
-  usage: "Así es = That's right. Así, así = so-so. Stress the end: a-SÍ."
+  usage: "Así es = That's right. Así así = so-so. Stress the end: a-SÍ."
   tags: [function-word]
 - id: sfz-0116
   position: 116
@@ -233,6 +233,7 @@
   source: tatoeba:505660
   translation_source: tatoeba:239913
   forms: "dejo (I leave, let) · dejas · deja · dejamos · dejan"
+  form_notes: {deja: "tú · command"}
   usage: "dejar = to let, or to leave something or someone behind. ¡Déjame! = Let me (be)! dejar de + infinitive = to stop doing."
   tags: [everyday-verb]
 - id: sfz-0119
@@ -334,7 +335,7 @@
   source: tatoeba:457869
   translation_source: tatoeba:457633
   forms: "vengo (I come) · vienes · viene · venimos · vienen · ¡ven! (come!) · past: vine, vino"
-  usage: "venir is movement towards the speaker; ir is away. Answer ¿Vienes? with Sí, voy (Yes, I'm coming)."
+  usage: "venir is movement toward the speaker; ir is away. Answer ¿Vienes? with Sí, voy (Yes, I'm coming)."
   tags: [core-verb, movement]
 - id: sfz-0127
   position: 127
@@ -399,6 +400,7 @@
   source: tatoeba:1713631
   translation_source: tatoeba:1418699
   forms: "espero (I wait; I hope) · esperas · espera · esperamos · esperan · esperemos (let's wait)"
+  form_notes: {esperemos: "nosotros · command (let's)"}
   usage: "One verb for wait, hope and expect: Espero que sí = I hope so. Wait for someone needs no por: Espérame."
   tags: [everyday-verb]
 - id: sfz-0132
@@ -503,6 +505,7 @@
   source: tatoeba:1694360
   translation_source: tatoeba:3764900
   forms: "llego (I arrive) · llegas · llega · llegamos · llegan · past: llegué, llegó"
+  form_notes: {esperamos: "nosotros · past (preterite)"}
   usage: "Arrive at a place takes a, not en: Llegamos a casa. llegar tarde = to be late."
   tags: [movement, everyday-verb]
 - id: sfz-0140
@@ -552,9 +555,9 @@
   meaning: "to drink; to take"
   example: "¿Quieres tomar algo?"
   target: "tomar"
-  translation: "Do you want to drink something?"
+  translation: "Would you like something to drink?"
   source: tatoeba:434721
-  translation_source: tatoeba:5036637
+  translation_source: adapted from tatoeba:5036637
   forms: "tomo (I take, drink) · tomas · toma · tomamos · toman"
   usage: "In Latin America tomar is the everyday verb for drinking: tomar café, tomar agua. Also take a bus, a photo or a pill. ¡Toma! = Here you go!"
   tags: [food-drink, everyday-verb]
@@ -644,6 +647,7 @@
   source: authored
   translation_source: authored
   forms: "miro (I look) · miras · mira · miramos · miran · ¡mira! (look!) · ¡mírame! (look at me!)"
+  form_notes: {mira: "tú · command"}
   usage: "mirar is to look at on purpose; ver is simply to see. ¡Mira! also introduces a point, like English “look,…”."
   tags: [everyday-verb]
 - id: sfz-0151
@@ -839,7 +843,7 @@
   translation: "You can't go in with this."
   source: tatoeba:1705672
   translation_source: tatoeba:3752922
-  forms: "entro (I go in) · entras · entra · entramos · entran · ¡entra! / ¡pase! (come in!)"
+  forms: "entro (I go in) · entras · entra · entramos · entran · ¡entra! (come in!)"
   usage: "Enter a place takes a (en in Spain): entrar a la casa. Don't confuse entre (between) with the form entre (come in, usted)."
   tags: [movement, everyday-verb]
 - id: sfz-0166
@@ -1085,7 +1089,7 @@
   source: tatoeba:1699281
   translation_source: tatoeba:1699187
   forms: "pido (I ask for) · pides · pide · pedimos · piden · past: pedí, pidió"
-  usage: "pedir = ask for or order something; preguntar = ask a question. Stem change e → i: pido. pedir perdón = to apologise."
+  usage: "pedir = ask for or order something; preguntar = ask a question. Stem change e → i: pido. pedir perdón = to apologize."
   tags: [communication, food-drink, everyday-verb]
 - id: sfz-0185
   position: 185
@@ -1163,9 +1167,9 @@
   meaning: "to have just (done) (acabar de)"
   example: "Acabo de llegar."
   target: "Acabo de"
-  translation: "I arrived just now."
+  translation: "I just got here."
   source: tatoeba:449692
-  translation_source: tatoeba:818054
+  translation_source: adapted from tatoeba:257520
   forms: "acabo (I finish) · acabas · acaba · acabamos · acaban"
   usage: "acabar de + infinitive = to have just done something. On its own, acabar = to finish, to end: Se acabó = It's over."
   tags: [everyday-verb, time]

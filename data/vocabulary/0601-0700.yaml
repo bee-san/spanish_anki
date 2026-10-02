@@ -135,7 +135,7 @@
   translation: "I work at this company."
   source: "tatoeba:360412"
   translation_source: "tatoeba:253566"
-  usage: "la empresa is the usual word for a company you work for. Not to be confused with compañía, which can also mean someone's company."
+  usage: "la empresa is the usual word for a company you work for. compañía can also mean a business, but it also means someone's company."
   resolve: {trabajo: trabajar}
   tags: [work]
 - id: "sfz-0611"
@@ -326,9 +326,9 @@
   meaning: "pair, couple"
   example: "Estaré aquí por un par de meses."
   target: "par"
-  translation: "I'm going to stay here for a couple of months."
+  translation: "I'll be here for a couple of months."
   source: "tatoeba:451637"
-  translation_source: "tatoeba:252508"
+  translation_source: "adapted from tatoeba:252508"
   usage: "un par de = a couple of, often loosely “a few”: un par de días. Also a pair: un par de zapatos."
   tags: [numbers]
 - id: "sfz-0625"
@@ -389,13 +389,13 @@
   pos: "noun"
   gender: "f"
   display: "la obra"
-  meaning: "play (theatre); work (of art)"
+  meaning: "play (theater); work (of art)"
   example: "¿A qué hora empieza la obra?"
   target: "obra"
   translation: "What time does the play begin?"
   source: "tatoeba:3562116"
   translation_source: "tatoeba:22058"
-  usage: "una obra de teatro = a play; una obra de arte = a work of art. Signs saying obras or en obra mean construction work."
+  usage: "una obra de teatro = a play; una obra de arte = a work of art. la obra is also construction work or a building site."
   tags: [media]
 - id: "sfz-0630"
   position: 630
@@ -500,10 +500,10 @@
   meaning: "back, behind"
   example: "Ella miró hacia atrás."
   target: "atrás"
-  translation: "She looked behind."
+  translation: "She looked back."
   source: "tatoeba:497625"
-  translation_source: "tatoeba:313545"
-  usage: "hacia atrás = backwards. For time: dos años atrás = two years ago. Behind something is detrás de: detrás de la casa."
+  translation_source: "adapted from tatoeba:313545"
+  usage: "hacia atrás = backwards. For time: dos años atrás = two years ago. Behind something is detrás de (in Latin America also atrás de): detrás de la casa."
   tags: [places, function-word]
 - id: "sfz-0638"
   position: 638
@@ -930,7 +930,7 @@
   pos: "noun"
   gender: "f"
   display: "la carrera"
-  meaning: "degree, university course; career"
+  meaning: "degree program, major; career"
   example: "¿Qué carrera estudias?"
   target: "carrera"
   translation: "What are you studying at university?"
@@ -1117,7 +1117,7 @@
   translation: "They go to church every Sunday."
   source: "tatoeba:445681"
   translation_source: "tatoeba:307564"
-  usage: "ir a la iglesia = to go to church: Spanish keeps the article where English drops it. A large church is la catedral."
+  usage: "ir a la iglesia = to go to church: Spanish keeps the article where English drops it. la misa = Mass."
   tags: [places]
 - id: "sfz-0683"
   position: 683

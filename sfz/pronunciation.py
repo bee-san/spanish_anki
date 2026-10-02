@@ -156,6 +156,8 @@ def pronunciation_tip(headword: str) -> str:
         for tip in letter_tips(w):
             if tip not in tips:
                 tips.append(tip)
+    if not tips and all(len(syllables(w)) <= 1 for w in words):
+        return ''  # a plain one-syllable word: nothing worth adding to the audio
     text = stress
     if tips:
         text += ' — ' + '; '.join(tips[:2])

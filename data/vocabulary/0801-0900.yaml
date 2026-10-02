@@ -93,7 +93,7 @@
   translation: "Your words really cheered me up."
   source: authored
   translation_source: authored
-  forms: "animo (I cheer up) · animas · anima · animamos · animan"
+  forms: "animo (I encourage) · animas · anima · animamos · animan"
   usage: "animar a alguien a + infinitive = to encourage someone to do something. ¡Anímate! = Cheer up! / Go for it!"
   tags: [feelings, everyday-verb]
 - id: sfz-0808
@@ -121,6 +121,7 @@
   translation_source: authored
   forms: "separo (I separate) · separas · separa · separamos · separan"
   usage: "separar A de B. With se, of a couple: Se separaron = They split up. por separado = separately."
+  form_notes: {separa: "tú · command"}
   tags: [home, everyday-verb]
 - id: sfz-0810
   position: 810
@@ -147,6 +148,7 @@
   translation_source: authored
   forms: "me alejo (I move away) · te alejas · se aleja · nos alejamos · se alejan · ¡aléjate! (get away!)"
   usage: "Built on lejos (far). alejarse de = to get away from: Aléjate de mí. Its opposite is acercarse."
+  form_notes: {alejes: "tú · negative command"}
   tags: [reflexive, movement]
 - id: sfz-0812
   position: 812
@@ -173,7 +175,7 @@
   translation: "Time is money."
   source: tatoeba:1581928
   translation_source: tatoeba:566026
-  usage: "de oro = made of gold or excellent: un corazón de oro. The color “golden” is dorado."
+  usage: "Literally “time is gold”, the Spanish version of “time is money”. de oro = made of gold or excellent: un corazón de oro."
   tags: [money, nature]
 - id: sfz-0814
   position: 814
@@ -214,7 +216,7 @@
   translation: "He's my husband."
   source: tatoeba:1901525
   translation_source: tatoeba:2237882
-  usage: "Only for a man. mi esposo is just as common and a little more neutral in Mexico; wife = esposa or mujer."
+  usage: "In Mexico esposo is the more common, neutral word; marido sounds more colloquial. Wife = esposa (informally, mi mujer)."
   tags: [family, people]
 - id: sfz-0817
   position: 817
@@ -378,6 +380,7 @@
   source: authored
   translation_source: authored
   usage: "-dad nouns are feminine. In Mexico a comunidad can also be a small rural settlement."
+  resolve: {vino: venir}
   tags: [people, places]
 - id: sfz-0829
   position: 829
@@ -632,10 +635,11 @@
   meaning: "risk"
   example: "No corras riesgos."
   target: "riesgos"
-  translation: "Don't take chances."
+  translation: "Don't take risks."
   source: tatoeba:702980
-  translation_source: tatoeba:20716
+  translation_source: adapted from tatoeba:20716
   usage: "Spanish runs a risk instead of taking it: correr un riesgo. en riesgo = at risk."
+  form_notes: {corras: "tú · negative command"}
   tags: [health]
 - id: sfz-0848
   position: 848
@@ -1061,7 +1065,8 @@
   translation: "I want a boat that will take me far away from here."
   source: tatoeba:2723
   translation_source: tatoeba:1526
-  usage: "barco covers most boats and ships; a small rowing or fishing boat is often una lancha. en barco = by boat."
+  usage: "barco covers most boats and ships; a small motorboat is una lancha. en barco = by boat."
+  form_notes: {lleve: "él/ella/usted · present subjunctive"}
   tags: [transport]
 - id: sfz-0879
   position: 879
@@ -1282,6 +1287,7 @@
   source: tatoeba:1694707
   translation_source: adapted from tatoeba:1694708
   usage: "In sports talk, a win is often un triunfo. No cantes victoria = Don't celebrate too soon."
+  form_notes: {dedico: "yo · present of dedicar (to dedicate), dedicarse without se"}
   tags: [media]
 - id: sfz-0895
   position: 895

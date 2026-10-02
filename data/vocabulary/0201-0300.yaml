@@ -64,6 +64,7 @@
   translation: "I've heard it before."
   source: tatoeba:1137098
   translation_source: tatoeba:1137365
+  form_notes: {"he oído": "yo · present perfect (have heard)"}
   forms: "oigo (I hear) · oyes · oye · oímos · oyen · past: oí, oyó"
   usage: "oír is to hear (sound reaches you); escuchar is to listen on purpose. ¡Oye! = Hey! (to get a friend's attention)."
   tags: [everyday-verb, communication]
@@ -103,6 +104,7 @@
   translation: "How do you spell your name?"
   source: authored
   translation_source: authored
+  form_notes: {"se escribe": "impersonal se + él/ella form: is spelled"}
   forms: "escribo (I write) · escribes · escribe · escribimos · escriben · past: escribí, escribió · escrito (written)"
   usage: "¿Cómo se escribe…? is the everyday way to ask how something is spelled. Participle is irregular: escrito."
   tags: [everyday-verb, communication, school]
@@ -321,6 +323,7 @@
   target: "mundo"
   translation: "I wouldn't do it for anything in the world."
   resolve: {nada: nada}
+  form_notes: {haría: "yo · conditional"}
   source: tatoeba:499666
   translation_source: adapted from tatoeba:36795
   usage: "todo el mundo = everybody (not “the whole world” in most contexts), and it takes a singular verb: Todo el mundo lo sabe."
@@ -416,7 +419,7 @@
   source: tatoeba:452925
   translation_source: tatoeba:13200398
   forms: "mejor (one) · mejores (more than one) · el/la mejor (the best)"
-  usage: "mejor replaces “más bueno” and “más bien”: Hoy estoy mejor = I'm better today. Mejor vamos mañana = Let's go tomorrow instead."
+  usage: "mejor is the comparative of both bueno and bien: Hoy estoy mejor = I'm better today. Mejor vamos mañana = Let's go tomorrow instead."
   tags: [description]
 - id: sfz-0233
   position: 233
@@ -428,6 +431,7 @@
   translation: "Let's consider the worst that could happen."
   source: tatoeba:2559
   translation_source: tatoeba:1353
+  form_notes: {pensemos: "nosotros · command (let’s think)", podría: "él/ella/usted · conditional"}
   forms: "peor · peores · lo peor (the worst thing)"
   usage: "peor replaces “más malo”. lo + adjective = the … thing: lo peor = the worst (part)."
   tags: [description]
@@ -627,6 +631,7 @@
   translation: "Please close the window."
   source: tatoeba:495332
   translation_source: tatoeba:274242
+  form_notes: {cierra: "tú · command"}
   usage: "A car or ticket window is la ventanilla. por la ventana = through or out of the window."
   tags: [home]
 - id: sfz-0248
@@ -754,6 +759,7 @@
   translation: "I was hungry and thirsty."
   source: tatoeba:473471
   translation_source: tatoeba:475748
+  form_notes: {tenía: "yo · past (imperfect)"}
   usage: "Like hambre, it goes with tener: tengo sed = I'm thirsty; tengo mucha sed = I'm very thirsty."
   tags: [food-drink, body]
 - id: sfz-0257
@@ -1151,7 +1157,7 @@
   source: authored
   translation_source: authored
   forms: "barato, barata, baratos, baratas"
-  usage: "barato is neutral, not insulting: something good and cheap. The opposite is caro."
+  usage: "barato mainly means inexpensive. For cheap in the sense of tacky or low quality, Mexicans often say corriente. The opposite is caro."
   tags: [money, description]
 - id: sfz-0286
   position: 286
@@ -1164,7 +1170,7 @@
   source: authored
   translation_source: authored
   forms: "rápido, rápida, rápidos, rápidas"
-  usage: "In Latin America rápido is also used as an adverb: Habla muy rápido = He talks very fast. ¡Rápido! = Quick!"
+  usage: "rápido is also common as an adverb: Habla muy rápido = He talks very fast. ¡Rápido! = Quick!"
   tags: [description]
 - id: sfz-0287
   position: 287
@@ -1203,6 +1209,7 @@
   resolve: {para: para}
   source: tatoeba:1127400
   translation_source: tatoeba:1110317
+  form_notes: {irme: "infinitive + me (irse = to leave)"}
   forms: "listo, lista, listos, listas"
   usage: "estar listo = to be ready; ser listo = to be clever. Alone, ¡Listo! = Done! / All set!"
   tags: [description]

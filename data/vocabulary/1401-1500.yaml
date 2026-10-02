@@ -25,6 +25,7 @@
   example: "El ruido va a despertar al bebé."
   target: "bebé"
   translation: "The noise will wake the baby up."
+  form_notes: {despertar: "infinitive without se: to wake (someone) up"}
   source: tatoeba:445764
   translation_source: tatoeba:44161
   usage: "Keep the accent: bebé (baby) vs bebe (he/she drinks). In Latin America la bebé is normal for a baby girl."
@@ -97,7 +98,7 @@
   translation: "Is there an app for that?"
   source: tatoeba:1307252
   translation_source: tatoeba:1306945
-  usage: "In speech often shortened to la app or la aplicación. A job application is usually una solicitud."
+  usage: "In speech often shortened to la app. A job application is usually una solicitud."
   tags: [media, communication]
 - id: "sfz-1408"
   position: 1408
@@ -138,9 +139,9 @@
   meaning: "chili pepper"
   example: "El chile me quemó la lengua."
   target: "chile"
-  translation: "The chili burnt my tongue."
+  translation: "The chili burned my tongue."
   source: tatoeba:4762577
-  translation_source: tatoeba:38861
+  translation_source: "adapted from tatoeba:38861"
   usage: "Lowercase chile is the pepper; capital Chile is the country. ¿Pica? asks whether something is spicy."
   region: "Mexico and Central America: chile. Many South American countries say ají."
   tags: [food-drink]
@@ -208,9 +209,9 @@
   meaning: "collection"
   example: "Esta colección está abierta al público."
   target: "colección"
-  translation: "The collection is open to the public."
+  translation: "This collection is open to the public."
   source: tatoeba:886517
-  translation_source: tatoeba:46717
+  translation_source: "adapted from tatoeba:46717"
   usage: "Nouns ending in -ción are feminine and lose the accent in the plural: las colecciones."
   tags: [media]
 - id: "sfz-1416"
@@ -274,10 +275,10 @@
   gender: m
   display: "el correo"
   meaning: "mail"
-  example: "Hoy llegó un libro para ti en el correo."
+  example: "Hoy llegó un libro para ti por correo."
   target: "correo"
   translation: "A book came for you in the mail today."
-  source: tatoeba:1690861
+  source: "adapted from tatoeba:1690861"
   translation_source: tatoeba:681413
   usage: "Email is el correo electrónico, or simply el correo or el mail. Mándame un correo = send me an email."
   tags: [communication]
@@ -305,6 +306,7 @@
   example: "¿Tienes una licencia de manejo?"
   target: "licencia"
   translation: "Do you have a driver's license?"
+  form_notes: {manejo: "noun: driving (licencia de manejo = driver's license)"}
   source: tatoeba:642215
   translation_source: tatoeba:26572
   usage: "Also leave from work: estar de licencia (por enfermedad) = to be on (sick) leave."
@@ -350,7 +352,7 @@
   source: authored
   translation_source: authored
   usage: "hace comes before the time, unlike English ago: hace una semana = a week ago. ¿Hace cuánto? = how long ago?"
-  more: "This is a fixed use of hacer. With the present it means “for”: Vivo aquí hace dos años = I've lived here for two years (also: Hace dos años que vivo aquí)."
+  more: "This is a fixed use of hacer. With the present it means “for”: Hace dos años que vivo aquí or Vivo aquí desde hace dos años = I've lived here for two years."
   tags: [time, expression]
 - id: "sfz-1426"
   position: 1426
@@ -459,6 +461,7 @@
   example: "Esta leche tiene un sabor extraño."
   target: "sabor"
   translation: "This milk has a strange taste."
+  resolve: {extraño: extraño}
   source: tatoeba:10044431
   translation_source: tatoeba:9435105
   usage: "Ice-cream flavors use de: helado de chocolate. ¿De qué sabor? = which flavor? The verb is saber: sabe bien = it tastes good."
@@ -516,7 +519,7 @@
   translation: "He has ten cows."
   source: tatoeba:493010
   translation_source: tatoeba:295256
-  usage: "Beef is carne de res in Mexico, not carne de vaca. In Mexico hacer una vaca = to chip in money together."
+  usage: "Beef is carne de res in Mexico, not carne de vaca. Informally, hacer una vaca (in Mexico, una vaquita) = to pool money together."
   tags: [animals]
 - id: "sfz-1438"
   position: 1438
@@ -627,7 +630,7 @@
   translation: "Tell me a story."
   source: tatoeba:2247091
   translation_source: tatoeba:3199823
-  usage: "From contar (to tell; to count). cuento is a short story or tale; a news story or history is historia."
+  usage: "From contar (to tell; to count). cuento is a short story or tale; a longer story or history is historia, a news story una noticia."
   tags: [media]
 - id: "sfz-1446"
   position: 1446
@@ -910,13 +913,13 @@
   headword: "harto"
   pos: adjective
   meaning: "fed up"
-  example: "Estamos hartos de tus quejas."
-  target: "hartos"
-  translation: "We're fed up with your complaining."
-  source: tatoeba:453655
-  translation_source: tatoeba:247943
+  example: "Estoy harto de esperar."
+  target: "harto"
+  translation: "I'm fed up with waiting."
+  source: authored
+  translation_source: authored
   forms: "harto · harta · hartos · hartas"
-  usage: "Used with estar and de: Estoy harto de esperar = I'm sick of waiting. ¡Ya me harté! = I've had enough!"
+  usage: "Used with estar and de: Estoy harta de ti = I'm sick of you. ¡Ya me harté! = I've had enough!"
   region: "In parts of Latin America harto also means a lot: harta comida."
   tags: [feelings]
 - id: "sfz-1467"
@@ -972,6 +975,7 @@
   example: "No le creas, es un mentiroso."
   target: "mentiroso"
   translation: "Don't believe him, he's a liar."
+  form_notes: {creas: "tú · negative command"}
   source: authored
   translation_source: authored
   usage: "From mentir (to lie) and mentira (a lie). Also an adjective: Es muy mentiroso = he lies a lot."
@@ -1022,9 +1026,9 @@
   meaning: "to turn on (a light or device)"
   example: "¿Puedes prender la luz?"
   target: "prender"
-  translation: "Will you turn on the light?"
+  translation: "Can you turn on the light?"
   source: tatoeba:591182
-  translation_source: tatoeba:322980
+  translation_source: "adapted from tatoeba:322980"
   forms: "prendo (I turn on) · prendes · prende · prendemos · prenden · prendí (I turned on)"
   usage: "Also to light a fire or a candle. The opposite is apagar (to turn off; to put out)."
   region: "Latin America: prender la luz. Spain: encender la luz."
@@ -1036,11 +1040,11 @@
   gender: m
   display: "el aceite"
   meaning: "oil"
-  example: "Eso fue cocinado en aceite."
+  example: "Necesito aceite para cocinar."
   target: "aceite"
-  translation: "That was cooked in oil."
-  source: tatoeba:1713362
-  translation_source: tatoeba:42051
+  translation: "I need oil for cooking."
+  source: authored
+  translation_source: authored
   usage: "Cooking oil, olive oil (aceite de oliva) or motor oil. Masculine despite the -e: el aceite."
   tags: [food-drink, home]
 - id: "sfz-1476"
@@ -1091,6 +1095,7 @@
   example: "Generalmente no como carne roja."
   target: "Generalmente"
   translation: "I don't usually eat red meat."
+  resolve: {como: comer}
   source: tatoeba:1173648
   translation_source: tatoeba:953442
   usage: "Often at the start of the sentence. Same idea as por lo general and normalmente."
@@ -1242,12 +1247,12 @@
   gender: m
   display: "el pasaporte"
   meaning: "passport"
-  example: "Me han robado el pasaporte."
+  example: "Me robaron el pasaporte."
   target: "pasaporte"
-  translation: "My passport has been stolen."
-  source: tatoeba:534046
-  translation_source: "adapted from tatoeba:5948066"
-  usage: "Spanish uses el, not mi, when the owner is clear from me: Me robaron el pasaporte is the more Mexican past."
+  translation: "Someone stole my passport."
+  source: "adapted from tatoeba:534046"
+  translation_source: tatoeba:35269
+  usage: "Spanish uses el, not mi, when me already shows whose it is. Me robaron (they stole from me) is the usual Mexican way to say it."
   tags: [transport, places]
 - id: "sfz-1491"
   position: 1491
@@ -1323,9 +1328,9 @@
   meaning: "still, not moving"
   example: "¡Quédate quieto!"
   target: "quieto"
-  translation: "Stop moving!"
+  translation: "Hold still!"
   source: tatoeba:4557153
-  translation_source: tatoeba:1357604
+  translation_source: "adapted from tatoeba:1357604"
   forms: "quieto · quieta · quietos · quietas"
   usage: "quieto means not moving; quiet in the sense of silent is callado. Don't confuse with quiero (I want)."
   false_friend: "quieto = still, not moving; “quiet” is callado or tranquilo"

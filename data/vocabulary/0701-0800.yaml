@@ -199,7 +199,7 @@
   source: "tatoeba:1034720"
   translation_source: "tatoeba:1037184"
   forms: "increíble (m/f) · increíbles"
-  usage: "Literally unbelievable (in- + creer). Used for both good surprises and annoyance: ¡Es increíble que no llamó!"
+  usage: "Literally unbelievable (in- + creer). Used for both good surprises and annoyance: ¡Increíble! can mean “Amazing!” or “I can't believe it!”."
   tags: [description]
 - id: "sfz-0716"
   position: 716
@@ -336,7 +336,7 @@
   source: authored
   translation_source: authored
   forms: "el cual, la cual, los cuales, las cuales · lo cual (refers to a whole idea)"
-  usage: "Without an accent, cual links clauses, mostly in writing. With an accent, ¿cuál? asks which one."
+  usage: "Without an accent, cual links clauses: lo cual is common in speech; el cual, la cual are more written. With an accent, ¿cuál? asks which one."
   tags: [function-word]
 - id: "sfz-0726"
   position: 726
@@ -378,7 +378,7 @@
   translation: "Look behind you!"
   source: "tatoeba:474262"
   translation_source: "tatoeba:473820"
-  usage: "Before a noun or pronoun add de: detrás de la casa, detrás de mí. atrás is used more for direction: ¡Vamos atrás!"
+  usage: "Before a noun or pronoun add de: detrás de la casa, detrás de mí. In Mexico atrás de is also very common: atrás de la casa."
   tags: [places, function-word]
 - id: "sfz-0729"
   position: 729
@@ -471,7 +471,7 @@
   translation: "What's that building?"
   source: "tatoeba:345599"
   translation_source: "tatoeba:68433"
-  usage: "Five syllables: e-di-FI-cio. It is a building as a structure; the verb “to build” is construir."
+  usage: "Four syllables: e-di-FI-cio. It is a building as a structure; the verb “to build” is construir."
   tags: [places]
 - id: "sfz-0736"
   position: 736
@@ -574,9 +574,9 @@
   meaning: "to thank; to be grateful for"
   example: "Te lo agradezco."
   target: "agradezco"
-  translation: "Thank you."
+  translation: "I appreciate it."
   source: "tatoeba:534195"
-  translation_source: "tatoeba:1876041"
+  translation_source: "authored"
   forms: "agradezco (I thank) · agradeces · agradece · agradecemos · agradecen"
   usage: "The thing you are grateful for is the object: Te agradezco la ayuda. No “for” is needed. The yo form adds z."
   tags: [communication, greetings]
@@ -589,6 +589,7 @@
   meaning: "lawyer"
   example: "Quisiera hablar con mi abogado."
   target: "abogado"
+  form_notes: {Quisiera: "yo · past subjunctive (polite “I would like”)"}
   translation: "I'd like to speak with my lawyer."
   source: "tatoeba:1711139"
   translation_source: "tatoeba:1534426"
@@ -689,7 +690,7 @@
   translation_source: "tatoeba:2953641"
   forms: "distinto, distinta, distintos, distintas"
   usage: "A close synonym of diferente, but it changes for gender: opiniones distintas. distinto de or distinto a = different from."
-  false_friend: "distinto means different, not distinct in the sense of clear. Clear is claro."
+  false_friend: "distinto usually just means different. For distinct in the sense of clearly noticeable (a distinct smell), use claro."
   tags: [description]
 - id: "sfz-0752"
   position: 752
@@ -766,6 +767,7 @@
   meaning: "a while, a short time"
   example: "Descansemos un rato."
   target: "rato"
+  form_notes: {Descansemos: "nosotros · “let's” command"}
   translation: "Let's rest for a while."
   source: "tatoeba:970762"
   translation_source: "adapted from tatoeba:40027"
@@ -793,6 +795,7 @@
   meaning: "simple"
   example: "No puedo decírselo ahora. Ya no es tan simple."
   target: "simple"
+  form_notes: {decírselo: "infinitive + se (to her) + lo (it)"}
   translation: "I can't tell her now. It's not that simple anymore."
   source: "tatoeba:2576"
   translation_source: "tatoeba:1370"
@@ -876,6 +879,7 @@
   meaning: "to cross"
   example: "Crucemos la calle."
   target: "Crucemos"
+  form_notes: {Crucemos: "nosotros · “let's” command"}
   translation: "Let's cross the street."
   source: "tatoeba:501936"
   translation_source: "tatoeba:280435"
@@ -1040,6 +1044,7 @@
   meaning: "to celebrate"
   example: "Celebramos su cumpleaños."
   target: "Celebramos"
+  form_notes: {Celebramos: "nosotros · past (preterite), same form as the present"}
   translation: "We celebrated his birthday."
   source: "tatoeba:584427"
   translation_source: "tatoeba:263218"
@@ -1064,9 +1069,9 @@
   headword: "diario"
   pos: adjective
   meaning: "daily"
-  example: "La vida diaria en esta ciudad es muy cara."
+  example: "Camino una hora diaria."
   target: "diaria"
-  translation: "Daily life in this city is very expensive."
+  translation: "I walk for an hour a day."
   source: authored
   translation_source: authored
   forms: "diario, diaria, diarios, diarias"
@@ -1145,6 +1150,7 @@
   meaning: "need, necessity"
   example: "No hay necesidad de preocuparse."
   target: "necesidad"
+  resolve: {hay: hay}
   translation: "There's no need to worry."
   source: "tatoeba:4274562"
   translation_source: "tatoeba:785444"
@@ -1296,6 +1302,7 @@
   meaning: "scene"
   example: "No hagas una escena."
   target: "escena"
+  form_notes: {hagas: "tú · negative command"}
   translation: "Don't make a scene."
   source: "tatoeba:7301067"
   translation_source: "tatoeba:1860439"
@@ -1327,7 +1334,7 @@
   translation: "Turn off the radio, please."
   source: "tatoeba:4474932"
   translation_source: "tatoeba:29754"
-  usage: "For the medium (broadcasting), use la radio everywhere: Lo escuché en la radio."
+  usage: "For broadcasting as a medium, la radio is standard: Lo escuché en la radio. In Mexico you will also hear en el radio."
   region: "In Mexico and much of Latin America the device is el radio; Spain uses la radio for both."
   tags: [media, home]
 - id: "sfz-0799"

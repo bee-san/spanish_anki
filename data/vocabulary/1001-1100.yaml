@@ -297,6 +297,7 @@
   translation: "There's no need for violence."
   source: "tatoeba:1642055"
   translation_source: "tatoeba:1641972"
+  resolve: {falta: falta}
   usage: "Abstract nouns usually take the article in Spanish where English has none: Odio la violencia = I hate violence."
   tags: [media]
 - id: "sfz-1023"
@@ -350,9 +351,9 @@
   meaning: "to judge"
   example: "Te juzgué mal."
   target: "juzgué"
-  translation: "I was wrong about you."
+  translation: "I've misjudged you."
   source: "tatoeba:1600524"
-  translation_source: "tatoeba:2547353"
+  translation_source: "tatoeba:1834008"
   forms: "juzgo (I judge) · juzgas · juzga · juzgamos · juzgan · past: juzgué, juzgó"
   usage: "g becomes gu before e to keep the hard g sound: juzgué. No me juzgues = don't judge me."
   tags: [everyday-verb]
@@ -434,9 +435,9 @@
   meaning: "secretary"
   example: "Mi madre es secretaria."
   target: "secretaria"
-  translation: "My mom is a secretary."
+  translation: "My mother is a secretary."
   source: "tatoeba:3376524"
-  translation_source: "tatoeba:9741468"
+  translation_source: "adapted from tatoeba:9741468"
   resolve: {madre: madre}
   usage: "No article before a job after ser: Es secretaria, not Es una secretaria."
   region: "In Mexico a government ministry is a Secretaría, and its minister is the secretario: Secretaría de Salud."
@@ -529,9 +530,9 @@
   meaning: "to hang up (the phone); to hang"
   example: "Ella colgó sin decir adiós."
   target: "colgó"
-  translation: "She hung up without saying good-bye."
+  translation: "She hung up without saying goodbye."
   source: "tatoeba:453644"
-  translation_source: "tatoeba:310882"
+  translation_source: "adapted from tatoeba:310882"
   forms: "cuelgo (I hang) · cuelgas · cuelga · colgamos · cuelgan · past: colgué, colgó"
   usage: "Stem change o → ue: cuelgo. Me colgó = he hung up on me. Also to hang clothes: colgar la ropa."
   tags: [communication, everyday-verb]
@@ -658,7 +659,7 @@
   translation: "Shall we go to the theater?"
   source: "tatoeba:11471071"
   translation_source: "tatoeba:11471058"
-  usage: "a + el = al: ir al teatro. A movie theater is el cine. Hacer teatro can also mean to make a scene."
+  usage: "a + el = al: ir al teatro. A movie theater is el cine. Hacer teatro can also mean to put on an act."
   tags: [places, media]
 - id: "sfz-1049"
   position: 1049
@@ -685,7 +686,7 @@
   translation: "Do you accept credit cards?"
   source: "tatoeba:360366"
   translation_source: "tatoeba:399051"
-  usage: "Tarjeta de crédito = credit card; tarjeta de débito = debit card. A crédito = on credit, in instalments."
+  usage: "Tarjeta de crédito = credit card; tarjeta de débito = debit card. A crédito = on credit, in installments."
   tags: [money]
 - id: "sfz-1051"
   position: 1051
@@ -713,6 +714,7 @@
   translation_source: "adapted from tatoeba:619770"
   forms: "sencillo, sencilla, sencillos, sencillas"
   usage: "Close to simple, but sencillo also describes modest, unpretentious people: una persona sencilla. Un sencillo is also a single (song)."
+  region: "In Mexico el sencillo is also small change (coins, small bills): ¿Tienes sencillo?"
   tags: [description]
 - id: "sfz-1053"
   position: 1053
@@ -726,6 +728,7 @@
   translation: "Make a wish."
   source: "tatoeba:1306034"
   translation_source: "tatoeba:954159"
+  form_notes: {Pide: "tú · command"}
   usage: "To make a wish is pedir un deseo, literally to ask for a wish. Deseo is also “I wish” from desear: Te deseo suerte."
   tags: [feelings]
 - id: "sfz-1054"
@@ -856,7 +859,7 @@
   pos: "noun"
   gender: "m"
   display: "el cuidado"
-  meaning: "care; careful!"
+  meaning: "care (tener cuidado = to be careful)"
   example: "¡Ten cuidado!"
   target: "cuidado"
   translation: "Be careful!"
@@ -919,7 +922,7 @@
   translation: "It's an emergency."
   source: "tatoeba:475610"
   translation_source: "tatoeba:1173321"
-  usage: "Hospital emergency rooms are labelled Urgencias. Salida de emergencia = emergency exit."
+  usage: "Hospital emergency rooms are labeled Urgencias. Salida de emergencia = emergency exit."
   region: "In Mexico the emergency number is 911."
   tags: [health]
 - id: "sfz-1068"
@@ -934,7 +937,7 @@
   translation: "I'm afraid of heights."
   source: "tatoeba:1110796"
   translation_source: "tatoeba:1110791"
-  usage: "From alto (tall, high). A estas alturas = at this point, by now. Mexico City lies at 2,240 metres: a 2,240 metros de altura."
+  usage: "From alto (tall, high). A estas alturas = at this point, by now. Mexico City lies at 2,240 meters: a 2,240 metros de altura."
   tags: [description, nature]
 - id: "sfz-1069"
   position: 1069
@@ -1016,7 +1019,7 @@
   source: "tatoeba:1116690"
   translation_source: "tatoeba:9865126"
   forms: "amable (m and f) · amables"
-  usage: "¡Muy amable! is a polite thank-you. amable is about kind behaviour; agradable is about being pleasant."
+  usage: "¡Muy amable! is a polite thank-you. amable is about kind behavior; agradable is about being pleasant."
   tags: [description, people]
 - id: "sfz-1075"
   position: 1075
@@ -1056,7 +1059,7 @@
   translation: "The bridge is under construction."
   source: "tatoeba:867863"
   translation_source: "tatoeba:48662"
-  usage: "En construcción = under construction. It can also mean a building or building site: Trabaja en la construcción."
+  usage: "En construcción = under construction. It can also mean a building, or the construction industry: Trabaja en la construcción."
   tags: [work, places]
 - id: "sfz-1078"
   position: 1078
@@ -1222,6 +1225,7 @@
   translation: "Turn on the light, please."
   source: "tatoeba:503616"
   translation_source: "tatoeba:38817"
+  form_notes: {Enciende: "tú · command"}
   forms: "enciendo (I turn on) · enciendes · enciende · encendemos · encienden"
   usage: "Stem change e → ie. Also to light a fire or a candle. Turn off = apagar."
   region: "In everyday Mexican speech prender is more common: Prende la luz."
@@ -1342,10 +1346,10 @@
   headword: "vacío"
   pos: "adjective"
   meaning: "empty"
-  example: "Abrí la caja, estaba vacía."
+  example: "Abrí la caja: estaba vacía."
   target: "vacía"
   translation: "I opened the box — it was empty."
-  source: "tatoeba:459189"
+  source: "adapted from tatoeba:459189"
   translation_source: "tatoeba:453806"
   forms: "vacío, vacía, vacíos, vacías"
   usage: "Usually with estar: La casa está vacía. The accent on í keeps the stress: va-CÍ-o. Opposite: lleno (full)."

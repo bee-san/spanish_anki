@@ -133,7 +133,7 @@
   source: tatoeba:503609
   translation_source: tatoeba:261318
   usage: "forma de + infinitive = way of doing something, like manera. estar en forma = to be in shape."
-  false_friend: "A paper form to fill in is usually un formulario, not una forma."
+  region: "In Mexico una forma is also a paper form to fill in (llenar una forma); elsewhere that is usually un formulario."
   tags: [description]
 - id: sfz-0411
   position: 411
@@ -160,7 +160,7 @@
   source: tatoeba:863427
   translation_source: tatoeba:325845
   usage: "Two very common phrases: el fin de semana (the weekend) and por fin (finally, at last)."
-  more: "In Mexico the weekend is often shortened to el finde in casual speech."
+  more: "In casual Mexican speech el fin alone often means the weekend: ¿Qué hiciste el fin?"
   tags: [time]
 - id: sfz-0413
   position: 413
@@ -253,6 +253,7 @@
   translation: "Open your mouth!"
   source: tatoeba:2839
   translation_source: tatoeba:1664
+  form_notes: {abra: "usted · command"}
   usage: "Abra is the usted command, as a doctor or dentist would say it. As with other body parts, Spanish says la boca, not su boca."
   tags: [body, health]
 - id: sfz-0420
@@ -266,7 +267,7 @@
   source: tatoeba:475887
   translation_source: tatoeba:256056
   forms: "único · única · únicos · únicas"
-  usage: "Before a noun, or with el, it means only: la única vez, el único. After a noun it can mean unique: una persona única."
+  usage: "Usually means only: la única vez, el único. hijo único = only child. After some nouns it means unique: una persona única."
   tags: [description]
 - id: sfz-0421
   position: 421
@@ -531,6 +532,7 @@
   translation: "Take your things off the table."
   source: authored
   translation_source: authored
+  form_notes: {quita: "tú · command"}
   forms: "quito (I remove) · quitas · quita · quitamos · quitan"
   usage: "With clothes it is reflexive: quitarse la chamarra = to take off your jacket. ¡Quítate! = Get out of the way!"
   tags: [everyday-verb, home]
@@ -739,6 +741,7 @@
   source: tatoeba:1948043
   translation_source: tatoeba:1841602
   resolve: {baja: bajar}
+  form_notes: {baja: "tú · command"}
   usage: "Plural voces (z → c). en voz alta = out loud; en voz baja = quietly."
   tags: [body, communication]
 - id: sfz-0456
@@ -805,6 +808,7 @@
   translation: "Enjoy the party!"
   source: authored
   translation_source: authored
+  form_notes: {disfruten: "ustedes · command"}
   forms: "disfruto (I enjoy) · disfrutas · disfruta · disfrutamos · disfrutan · commands: ¡disfruta! ¡disfruten!"
   usage: "Used with a direct object in Latin America (disfrutar la comida) or with de (disfrutar de la comida). Both are correct."
   tags: [everyday-verb, feelings]
@@ -940,6 +944,7 @@
   translation: "Don't worry."
   source: tatoeba:2513
   translation_source: tatoeba:506446
+  form_notes: {preocupes: "tú · negative command"}
   forms: "me preocupo (I worry) · te preocupas · se preocupa · nos preocupamos · se preocupan · no te preocupes (don't worry)"
   usage: "preocuparse por = to worry about: Me preocupo por él. Negative commands use the subjunctive: No te preocupes."
   tags: [reflexive, feelings, expression]
@@ -968,7 +973,7 @@
   source: authored
   translation_source: authored
   forms: "me caso (I get married) · te casas · se casa · nos casamos · se casan · past: se casó, se casaron"
-  usage: "Married to someone is casarse con: Se casó con Ana. Being married is estar casado. Don't confuse it with casa (house)."
+  usage: "To marry someone is casarse con: Se casó con Ana. Being married is estar casado. Don't confuse it with casa (house)."
   tags: [reflexive, family, people]
 - id: sfz-0473
   position: 473
@@ -1021,6 +1026,7 @@
   translation: "Don't be afraid of making mistakes."
   source: tatoeba:475350
   translation_source: tatoeba:20858
+  form_notes: {tengas: "tú · negative command"}
   forms: "me equivoco (I'm wrong) · te equivocas · se equivoca · nos equivocamos · se equivocan · past: me equivoqué"
   usage: "Te equivocas = You're wrong. For wrong number on the phone: Se equivocó de número. c → qu before e: me equivoqué."
   tags: [reflexive, everyday-verb]
@@ -1148,7 +1154,7 @@
   translation: "This is the hospital I was born in."
   source: "adapted from tatoeba:481989"
   translation_source: tatoeba:5353733
-  usage: "Silent h, stress on the last syllable: os-pi-TAL. estar en el hospital = to be in hospital."
+  usage: "Silent h, stress on the last syllable: os-pi-TAL. estar en el hospital = to be in the hospital."
   tags: [health, places]
 - id: sfz-0486
   position: 486
@@ -1332,6 +1338,7 @@
   translation: "Call the police!"
   source: tatoeba:2884
   translation_source: tatoeba:1718
+  form_notes: {llama: "tú · command"}
   usage: "la policía is the police force and takes singular verbs: La policía viene. An officer is el policía or la policía."
   tags: [people, places]
 - id: sfz-0499

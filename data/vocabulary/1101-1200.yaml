@@ -7,9 +7,9 @@
   meaning: "to choose, to pick"
   example: "Deberías tener cuidado a la hora de escoger a tus amigos."
   target: "escoger"
-  translation: "You should be careful in choosing friends."
+  translation: "You should be careful when it comes to choosing your friends."
   source: tatoeba:488856
-  translation_source: tatoeba:324380
+  translation_source: adapted from tatoeba:324380
   forms: "escojo (I choose) · escoges · escoge · escogemos · escogen · escogí (I chose)"
   usage: "g becomes j before o and a: escojo, escoja. A common synonym is elegir. a la hora de + infinitive = when it comes to."
   resolve: {cuidado: cuidado}
@@ -68,6 +68,7 @@
   translation_source: tatoeba:579098
   forms: "ridículo · ridícula · ridículos · ridículas"
   usage: "As a noun, hacer el ridículo = to make a fool of yourself. Stress the second syllable: ri-DÍ-cu-lo."
+  form_notes: {seas: "tú · negative command"}
   tags: [description]
 - id: sfz-1106
   position: 1106
@@ -117,9 +118,9 @@
   meaning: "probably; surely"
   example: "Tom seguramente vendrá."
   target: "seguramente"
-  translation: "Tom will surely come."
+  translation: "Tom will probably come."
   source: tatoeba:13688966
-  translation_source: tatoeba:12735080
+  translation_source: adapted from tatoeba:12735080
   usage: "Despite looking like “securely”, it usually signals a confident guess (probably), not certainty. For certainty say seguro que or sin duda."
   false_friend: "seguramente = probably / most likely, not “securely”"
   tags: [function-word]
@@ -223,15 +224,15 @@
   position: 1117
   headword: músico
   pos: noun
-  gender: common
-  display: "el / la músico"
+  gender: m/f
+  display: "el músico · la música"
   meaning: "musician"
   example: "Mi hermano es músico."
   target: "músico"
   translation: "My brother is a musician."
   source: authored
   translation_source: authored
-  usage: "No article after ser for professions: Es músico. Don't confuse it with la música (music). For a woman: la músico, or commonly la música."
+  usage: "No article after ser for professions: Es músico. A female musician is la música, the same word as music; la músico is also heard."
   tags: [people, work]
 - id: sfz-1118
   position: 1118
@@ -283,9 +284,9 @@
   meaning: "turn"
   example: "Bueno, ahora es mi turno."
   target: "turno"
-  translation: "So now it's my turn."
+  translation: "Well, now it's my turn."
   source: tatoeba:1128142
-  translation_source: tatoeba:666038
+  translation_source: adapted from tatoeba:666038
   usage: "Also a work shift: el turno de noche = the night shift. Te toca = It's your turn is a very common alternative."
   tags: [time, work]
 - id: sfz-1122
@@ -354,6 +355,7 @@
   translation_source: tatoeba:1393
   usage: "Followed by the subjunctive. Ojalá + present subjunctive = I hope (Ojalá que venga); + past subjunctive = I wish (Ojalá pudiera). Alone: ¡Ojalá! = I hope so!"
   more: "From Arabic, originally “if God wills”. The que is optional: Ojalá (que) llueva."
+  form_notes: {pudiera: "yo · past subjunctive (could)"}
   tags: [expression, feelings]
 - id: sfz-1127
   position: 1127
@@ -590,6 +592,7 @@
   translation_source: tatoeba:1386981
   forms: "mezclo · mezclas · mezcla · mezclamos · mezclan · no mezcles (don't mix)"
   usage: "mezclar A con B = to mix A with B. Una mezcla = a mix, a blend. In Mexico z sounds like s: mes-KLAR."
+  form_notes: {mezcles: "tú · negative command"}
   tags: [food-drink, everyday-verb]
 - id: sfz-1144
   position: 1144
@@ -616,6 +619,7 @@
   translation_source: authored
   forms: "insisto · insistes · insiste · insistimos · insisten · insistí (I insisted)"
   usage: "Uses en, not on: insistir en algo. insistir en que + subjunctive when insisting someone else does something (que coma)."
+  form_notes: {coma: "yo · present subjunctive"}
   tags: [communication, everyday-verb]
 - id: sfz-1146
   position: 1146
@@ -629,7 +633,7 @@
   translation: "With that attitude you won't get far."
   source: authored
   translation_source: authored
-  usage: "Feminine, like most nouns in -tud. Spelled with c and no h: actitud. Don't confuse it with altitud (altitude)."
+  usage: "Feminine, like most nouns in -tud. Spelled with ct, not tt: actitud. Don't confuse it with altitud (altitude) or aptitud (aptitude)."
   tags: [feelings, description]
 - id: sfz-1147
   position: 1147
@@ -723,9 +727,9 @@
   meaning: "to recommend"
   example: "¿Qué me recomiendas?"
   target: "recomiendas"
-  translation: "What do you recommend to me?"
+  translation: "What do you recommend?"
   source: tatoeba:1465263
-  translation_source: tatoeba:464550
+  translation_source: adapted from tatoeba:464550
   forms: "recomiendo (I recommend) · recomiendas · recomienda · recomendamos · recomiendan"
   usage: "Stem change e → ie: recomiendo. Useful in restaurants: ¿Qué me recomienda? (to a waiter, usted)."
   tags: [communication, everyday-verb]
@@ -752,9 +756,9 @@
   meaning: "talent"
   example: "Ella tiene talento para escribir."
   target: "talento"
-  translation: "She has talent in writing."
+  translation: "She has a talent for writing."
   source: tatoeba:1704852
-  translation_source: tatoeba:3752943
+  translation_source: adapted from tatoeba:3752943
   usage: "tener talento para + noun or infinitive = to have a talent for. Tiene mucho talento = He's very talented."
   tags: [description, people]
 - id: sfz-1156
@@ -769,7 +773,7 @@
   translation: "The soup is very hot."
   source: tatoeba:449907
   translation_source: tatoeba:10064007
-  usage: "Soup is usually “taken”: tomar sopa. In Mexico sopa de fideo is a classic, and sopa can even mean a pasta or rice side dish."
+  usage: "You can say tomar sopa or comer sopa. In Mexico sopa de fideo is a classic, and sopa can even mean a pasta or rice side dish."
   resolve: {caliente: caliente}
   tags: [food-drink]
 - id: sfz-1157
@@ -794,9 +798,9 @@
   meaning: "origin"
   example: "Esta palabra también es de origen francés."
   target: "origen"
-  translation: "This word too is of French origin."
+  translation: "This word is also of French origin."
   source: tatoeba:1817290
-  translation_source: tatoeba:5991818
+  translation_source: adapted from tatoeba:5991818
   usage: "Masculine: el origen. The plural gains an accent: orígenes. de origen mexicano = of Mexican descent."
   tags: [places, people]
 - id: sfz-1159
@@ -902,7 +906,7 @@
   meaning: "to forbid, to ban"
   example: "El doctor me prohibió comer azúcar."
   target: "prohibió"
-  translation: "The doctor told me not to eat sugar."
+  translation: "The doctor forbade me from eating sugar."
   source: authored
   translation_source: authored
   forms: "prohíbo (I forbid) · prohíbes · prohíbe · prohibimos · prohíben · prohibí (I forbade)"
@@ -986,7 +990,7 @@
   translation: "I didn't go into details."
   source: tatoeba:452952
   translation_source: tatoeba:268244
-  usage: "Masculine despite the -e. In Mexico un detalle is also a small gift or kind gesture: ¡Qué buen detalle!"
+  usage: "Masculine: el detalle. In Mexico un detalle is also a small gift or kind gesture: ¡Qué buen detalle!"
   tags: [communication]
 - id: sfz-1173
   position: 1173
@@ -1021,7 +1025,7 @@
   headword: fresco
   pos: adjective
   meaning: "fresh"
-  example: "Siempre compro el pan fresco en la mañana."
+  example: "Siempre compro pan fresco en la mañana."
   target: "fresco"
   translation: "I always buy fresh bread in the morning."
   source: authored
@@ -1055,6 +1059,7 @@
   translation_source: tatoeba:2254411
   forms: "revelo · revelas · revela · revelamos · revelan · revelé (I revealed) · no reveles (don't reveal)"
   usage: "Negative commands use the subjunctive: no reveles. Also to develop photos: revelar las fotos."
+  form_notes: {reveles: "tú · negative command"}
   tags: [communication]
 - id: sfz-1178
   position: 1178
@@ -1165,6 +1170,7 @@
   translation_source: authored
   forms: "comparo · comparas · compara · comparamos · comparan · no te compares (don't compare yourself)"
   usage: "comparar A con B = to compare A with / to B. compararse = to compare oneself. los demás = other people."
+  form_notes: {compares: "tú · negative command"}
   tags: [everyday-verb]
 - id: sfz-1186
   position: 1186

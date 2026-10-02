@@ -55,7 +55,7 @@
   source: tatoeba:1403688
   translation_source: tatoeba:17496
   forms: "brillante (m/f) · brillantes"
-  usage: "Same form for masculine and feminine. Used for light and colour (shiny, bright) and for people or ideas (brilliant)."
+  usage: "Same form for masculine and feminine. Used for light and color (shiny, bright) and for people or ideas (brilliant)."
   tags: [description]
 - id: sfz-1305
   position: 1305
@@ -297,9 +297,9 @@
   meaning: "April"
   example: "El frío duró hasta abril."
   target: "abril"
-  translation: "The cold weather extended into April."
+  translation: "The cold lasted until April."
   source: tatoeba:852389
-  translation_source: tatoeba:72594
+  translation_source: adapted from tatoeba:72594
   usage: "Months are lower case. hasta abril = until April; desde abril = since April."
   tags: [time]
 - id: sfz-1323
@@ -339,9 +339,9 @@
   meaning: "pants, trousers"
   example: "Me pongo los pantalones."
   target: "pantalones"
-  translation: "I put on my trousers."
+  translation: "I put on my pants."
   source: tatoeba:445866
-  translation_source: tatoeba:254041
+  translation_source: adapted from tatoeba:254041
   forms: "el pantalón · los pantalones (no accent in the plural)"
   usage: "One pair can be el pantalón or los pantalones. Ponerse = put on (clothes)."
   tags: [clothes]
@@ -411,7 +411,7 @@
   translation: "She looks young, but she's actually older than you are."
   source: tatoeba:501942
   translation_source: tatoeba:508255
-  usage: "Adds or corrects with a fact. For English “actually” meaning “really”, Spanish uses de hecho or en realidad, not actualmente (= currently)."
+  usage: "Adds or corrects with a fact. For English “actually” (= in fact), Spanish uses de hecho or en realidad, not actualmente (= currently)."
   tags: [expression, function-word]
 - id: sfz-1331
   position: 1331
@@ -454,6 +454,7 @@
   source: tatoeba:10095086
   translation_source: tatoeba:6049395
   usage: "pierna is a human leg. Animals and furniture have patas: las patas de la mesa."
+  form_notes: {levanta: "tú · command"}
   tags: [body]
 - id: sfz-1334
   position: 1334
@@ -522,6 +523,7 @@
   source: tatoeba:1702933
   translation_source: tatoeba:32821
   usage: "tomar en serio = take seriously; hablar en serio = be serious. Alone, ¿En serio? = Really?"
+  form_notes: {tomes: "tú · negative command"}
   tags: [expression]
 - id: sfz-1339
   position: 1339
@@ -639,10 +641,10 @@
   headword: "surgir"
   pos: verb
   meaning: "to come up, to arise"
-  example: "Algo importante surgió."
-  target: "surgió"
+  example: "Surgió algo importante."
+  target: "Surgió"
   translation: "Something important has come up."
-  source: tatoeba:3237627
+  source: adapted from tatoeba:3237627
   translation_source: tatoeba:2064188
   forms: "surge (it arises) · surgen · past: surgió (came up) · surja (subjunctive)"
   usage: "Typical with problems, ideas and plans: Surgió un problema. Spelling: g becomes j before a/o (surjo, surja)."
@@ -928,6 +930,7 @@
   translation_source: authored
   forms: "doblo · doblas · dobla · doblamos · doblan · past: doblé, dobló"
   usage: "Three common senses: turn (doblar a la izquierda), fold (doblar la ropa) and dub a film (una película doblada)."
+  form_notes: {dobla: "tú · command"}
   tags: [movement, everyday-verb]
 - id: sfz-1369
   position: 1369
@@ -1012,6 +1015,7 @@
   translation_source: tatoeba:2255661
   usage: "From discutir, which often means to argue. Context decides between a calm discussion and a quarrel."
   false_friend: "discusión often means an argument or quarrel, not only a calm discussion."
+  form_notes: {acabemos: "nosotros · command (let's)"}
   tags: [communication]
 - id: sfz-1375
   position: 1375
@@ -1090,6 +1094,7 @@
   source: tatoeba:856942
   translation_source: tatoeba:262790
   usage: "A road between towns. A city street is la calle. por la carretera = along the road."
+  form_notes: {caminamos: "nosotros · past (preterite); same form as the present"}
   tags: [transport, places]
 - id: sfz-1381
   position: 1381
@@ -1104,6 +1109,7 @@
   source: tatoeba:740072
   translation_source: tatoeba:35489
   usage: "Usually plural for nonsense talk. ¡Qué tontería! = How silly! From tonto (silly)."
+  form_notes: {digas: "tú · negative command"}
   tags: [communication]
 - id: sfz-1382
   position: 1382
@@ -1132,7 +1138,7 @@
   translation: "It was all covered with dust."
   source: tatoeba:641069
   translation_source: tatoeba:42743
-  usage: "Also powder: leche en polvo = powdered milk. estar hecho polvo = to be exhausted (informal)."
+  usage: "Also powder: leche en polvo = powdered milk. estar hecho polvo = to be exhausted (informal, mainly Spain)."
   tags: [home, nature]
 - id: sfz-1384
   position: 1384
@@ -1211,7 +1217,7 @@
   translation: "I got some sand in my eye."
   source: tatoeba:865338
   translation_source: tatoeba:323745
-  usage: "Uncountable, like agua: arena, not “una arena”. A sports arena is usually un estadio."
+  usage: "Uncountable, like agua: Tengo arena, not “una arena”. It can also mean an arena (la Arena México, for lucha libre)."
   tags: [nature]
 - id: sfz-1390
   position: 1390
@@ -1276,9 +1282,9 @@
   meaning: "cake"
   example: "¿Probaste este pastel?"
   target: "pastel"
-  translation: "Did you taste this cake?"
+  translation: "Did you try this cake?"
   source: tatoeba:5250696
-  translation_source: tatoeba:5250690
+  translation_source: adapted from tatoeba:5250690
   usage: "pastel de cumpleaños = birthday cake. probar = to try or taste food."
   region: "Mexico says pastel; Spain tarta; Argentina torta. In Mexico una torta is a sandwich."
   tags: [food-drink]

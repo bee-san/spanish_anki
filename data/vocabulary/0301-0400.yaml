@@ -38,6 +38,7 @@
   translation_source: tatoeba:39019
   forms: "abierto · abierta · abiertos · abiertas"
   usage: "abierto is the irregular past participle of abrir: He abierto = I have opened. With estar it describes a state: La tienda está abierta."
+  form_notes: {dejamos: "nosotros · past (preterite); same form as the present"}
   tags: [description, home]
 - id: sfz-0304
   position: 304
@@ -171,7 +172,7 @@
   translation: "I'll be back soon."
   source: tatoeba:2489
   translation_source: tatoeba:52115
-  usage: "¡Hasta pronto! = See you soon. tan pronto como = as soon as. For “early”, Mexicans say temprano."
+  usage: "¡Hasta pronto! = See you soon. tan pronto como = as soon as. In Spain pronto can also mean early; in Mexico, early is temprano."
   tags: [time]
 - id: sfz-0315
   position: 315
@@ -202,11 +203,11 @@
   headword: "además"
   pos: adverb
   meaning: "also, besides, what's more"
-  example: "Además es más barato."
+  example: "Además, es más barato."
   target: "Además"
-  translation: "It's also cheaper."
-  source: tatoeba:8612569
-  translation_source: tatoeba:9189587
+  translation: "Besides, it's cheaper."
+  source: adapted from tatoeba:8612569
+  translation_source: adapted from tatoeba:9189587
   usage: "además adds one more argument. además de = as well as, apart from: además de bonito, es barato."
   tags: [function-word]
 - id: sfz-0318
@@ -647,6 +648,7 @@
   translation_source: tatoeba:1713684
   forms: "olvido (I forget) · olvidas · olvida · olvidamos · olvidan"
   usage: "No olvides = don't forget (a negative tú command uses the subjunctive). olvidarse de works too: No te olvides de mí."
+  form_notes: {olvides: "tú · negative command"}
   tags: [everyday-verb]
 - id: sfz-0352
   position: 352
@@ -764,6 +766,7 @@
   translation_source: tatoeba:1521
   forms: "lloro (I cry) · lloras · llora · lloramos · lloran"
   usage: "Negative tú commands use the subjunctive: no llores, not no lloras. ll sounds like English y in Mexico."
+  form_notes: {llores: "tú · negative command"}
   tags: [feelings]
 - id: sfz-0361
   position: 361
@@ -803,6 +806,7 @@
   translation_source: tatoeba:23925
   forms: "bailo (I dance) · bailas · baila · bailamos · bailan"
   usage: "The -emos/-amos subjunctive forms mean “let's”: cantemos, bailemos. In speech, vamos a bailar is just as common."
+  form_notes: {bailemos: "nosotros · “let's” command", cantemos: "nosotros · “let's” command"}
   tags: [media, everyday-verb]
 - id: sfz-0364
   position: 364
@@ -829,6 +833,7 @@
   translation_source: tatoeba:1683799
   forms: "toco (I touch) · tocas · toca · tocamos · tocan · past: toqué"
   usage: "tocar also means to play an instrument (tocar la guitarra) and to knock (tocar la puerta). Playing a game is jugar."
+  form_notes: {toques: "tú · negative command"}
   tags: [everyday-verb, body]
 - id: sfz-0366
   position: 366
@@ -855,6 +860,7 @@
   translation_source: authored
   forms: "meto (I put in) · metes · mete · metemos · meten"
   usage: "meter = to put into something; poner is to put in general. meterse = to get into or meddle: ¡No te metas! = Stay out of it!"
+  form_notes: {metas: "tú · negative command"}
   tags: [everyday-verb]
 - id: sfz-0368
   position: 368
@@ -868,6 +874,7 @@
   translation_source: authored
   forms: "tiro (I throw) · tiras · tira · tiramos · tiran"
   usage: "tirar la basura = to throw out the trash. In Spain tirar also means to pull."
+  form_notes: {tires: "tú · negative command"}
   region: "On Mexican doors, pull is Jale (jalar) and push is Empuje. Spain writes Tire for pull."
   tags: [everyday-verb]
 - id: sfz-0369
@@ -1039,6 +1046,7 @@
   translation_source: adapted from tatoeba:319960
   forms: "acepto (I accept) · aceptas · acepta · aceptamos · aceptan"
   usage: "aceptar works for offers, ideas and people. aceptar + infinitive = to agree to: Aceptó ayudarme."
+  form_notes: {acepta: "tú · command"}
   tags: [everyday-verb]
 - id: sfz-0382
   position: 382
@@ -1078,6 +1086,7 @@
   translation_source: tatoeba:238526
   forms: "miento (I lie) · mientes · miente · mentimos · mienten"
   usage: "e becomes ie when stressed: miento. una mentira = a lie; mentiroso = liar. Lying down is acostarse, a different verb."
+  form_notes: {mientas: "tú · negative command"}
   tags: [communication]
 - id: sfz-0385
   position: 385
@@ -1196,7 +1205,7 @@
   translation: "She's not my type."
   source: tatoeba:2868
   translation_source: tatoeba:1911927
-  usage: "¿Qué tipo de…? = What kind of…? Informally, un tipo = a guy, the Latin American equivalent of Spain's tío."
+  usage: "¿Qué tipo de…? = What kind of…? Informally, un tipo = a guy: ¿Quién es ese tipo? Spain also says tío for this."
   tags: [description]
 - id: sfz-0394
   position: 394
@@ -1237,6 +1246,7 @@
   source: tatoeba:4009439
   translation_source: tatoeba:1894373
   usage: "Body parts usually take the article, not my or your: Me duele la cabeza = My head hurts."
+  form_notes: {usa: "tú · command"}
   tags: [body]
 - id: sfz-0397
   position: 397
@@ -1245,9 +1255,9 @@
   meaning: "well; so, then"
   example: "Pues, ¿es todo por hoy?"
   target: "Pues"
-  translation: "Well, shall we call it a day?"
+  translation: "Well, is that all for today?"
   source: tatoeba:1123233
-  translation_source: tatoeba:328667
+  translation_source: adapted from tatoeba:328667
   usage: "A very common filler in Mexico: well, so, then. Pues sí = Well, yes. ¡Pues claro! = Of course!"
   tags: [function-word, communication]
 - id: sfz-0398
