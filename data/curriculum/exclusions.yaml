@@ -1,0 +1,120 @@
+# Why high-frequency candidates are not separate entries. Used to generate docs/SELECTION.md.
+# Everything in the top 2,000 candidates that is neither selected nor listed here is reported
+# as "lower priority at the 1,500-entry cut-off".
+excluded:
+  "artefact of ambiguous word forms (not a real frequent lemma)": >-
+    perar unir parir elle coser asir podar hacendar personarse ere unx chique chicx amigx amigue xadre hije
+    seriar mesar logar solar escolar tenia noticiar temar puntar romo normar cuadrar bordar piar rever seer
+    soldar salar colar idear papar miar morar listar humar ademar ciar arar historiar aforar lindar dentar
+    especiar vecine compañere hermane reglar desgraciar timar vacacionar ultimar poblar californio áfrico
+    mamar largar armar librar mediar penar portar destinar centrar
+  "part of a multiword expression entry instead": >-
+    embargo través repente acerca menudo respecto supuesto siquiera acuerdo hecho pesar favor
+  "vulgar or offensive (not suitable for a calm beginner deck)": >-
+    mierda joder puta puto carajo culo coño cagar pendejo cabrón pedo imbécil maldito estúpido idiota maldecir
+  "Spain-only usage (the deck uses Mexican / Latin American forms)": >-
+    vosotros os vuestro coger ordenador móvil vale vos coche conducir apartamento enfadar
+  "proper name, letter name or interjection noise": >-
+    luis maría miguel jorge tony bob luca jean vega cuba china japón brasil san maya eh oh ah uh hey ay to re x r f
+    do ve e u am so mm ja wow man post super súper as rock show tv tele web ma pa mami papi nene nena
+  "sexual or violent content not needed at beginner level": >-
+    sexo sexual gay violar violación drogar droga suicidar suicidio nazi asesinar asesinato asesino homicidio
+    secuestrar torturar pistola bala disparo cadáver terrorista bomba
+  "military, legal or political title (low everyday value)": >-
+    coronel teniente sargento comandante senador diputado ministro ministerio congreso comisión comité fiscal
+    federal tribunal gobernador embajador duque conde majestad emperador imperio reino alcalde
+grouped:
+  # variant form: headword it belongs to
+  señora: "señor (el señor · la señora)"
+  izquierdo: "izquierda (adjective form)"
+  herido: "herir (past participle)"
+  actriz: "actor (el actor · la actriz)"
+  lavarse: "lavar (reflexive use)"
+  claro que sí: "claro (transparent once claro = of course)"
+  sobrina: sobrino
+  del: "de + el (contraction)"
+  al: "a + el (contraction)"
+  la: "el (article) / lo (pronoun)"
+  las: "el / lo"
+  los: "el / lo"
+  les: le
+  una: un
+  unos: un
+  sus: su
+  buen: bueno
+  buena: bueno
+  gran: grande
+  primer: primero
+  primera: primero
+  tercer: tercero
+  algún: alguno
+  ningún: ninguno
+  cualquier: cualquiera
+  éste: este
+  ése: ese
+  aquél: aquel
+  ellas: ellos
+  niña: niño
+  hija: hijo
+  hermana: hermano
+  esposa: esposo
+  abuela: abuelo
+  chica: chico
+  nueva: nuevo
+  vieja: viejo
+  mala: malo
+  mía: mío
+  tía: tío
+  novia: novio
+  diosa: dios
+  veces: vez
+  datos: dato
+  era: ser
+  son: ser
+  sé: saber
+  había: haber
+  he: haber
+  hace: "hacer (and the separate entry hace = ago)"
+  pasa: pasar
+  sabes: saber
+  puede: poder
+  va: ir
+  vamos: ir
+  di: "decir / dar"
+  mira: mirar
+  casar: casarse
+  sentar: sentarse
+  preocupar: preocuparse
+  acordar: acordarse
+  enterar: enterarse
+  equivocar: equivocarse
+  divertir: divertirse
+  alegrar: alegrarse
+  callar: callarse
+  despertar: despertarse
+  levantar: levantarse
+  acercar: acercarse
+  alejar: alejarse
+  encargar: encargarse
+  dedicar: dedicarse
+  calmar: calmarse
+  fijar: fijarse
+  quejar: quejarse
+  acostar: acostarse
+  enamorar: enamorarse
+  despedir: despedirse
+  convertir: convertirse
+  vestir: vestirse
+  mudar: mudarse
+  relajar: relajarse
+  acostumbrar: acostumbrarse
+  aburrir: aburrido
+  cansar: cansado
+  enojar: enojado
+  ocupar: ocupado
+  bañar: bañarse
+  huevos: huevo
+  pantalones: pantalón
+  piernas: pierna
+  flores: flor
+  mira: mirar

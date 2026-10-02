@@ -1,0 +1,35 @@
+Licence notices for third-party content in Spanish From Zero · 1.5K
+===================================================================
+
+Full licence texts are available at the URLs below. Attribution for each individual item
+(sentence number, contributor, recording, licence) is given on the card itself, in
+data/wordlist.csv and in data/media-manifest.json.
+
+Tatoeba sentences and translations — Creative Commons Attribution 2.0 France (CC BY 2.0 FR)
+  https://creativecommons.org/licenses/by/2.0/fr/deed.en
+  Source: https://tatoeba.org (exports of 26 September 2026). Changes: some sentences
+  adapted (marked "adapted from tatoeba:ID"); English translations adapted where noted.
+
+Tatoeba audio by marcelostockle — Creative Commons Attribution-NonCommercial 4.0 (CC BY-NC 4.0)
+  https://creativecommons.org/licenses/by-nc/4.0/
+  Changes: leading/trailing silence trimmed, linear gain applied, short padding added,
+  re-encoded as mono MP3. Used only in this personal, non-commercial deck.
+
+Lingua Libre recordings on Wikimedia Commons — Creative Commons Attribution 4.0 (CC BY 4.0)
+or CC0 1.0 Public Domain Dedication, as stated on each file page
+  https://creativecommons.org/licenses/by/4.0/
+  https://creativecommons.org/publicdomain/zero/1.0/
+  Changes: as above.
+
+FrequencyWords content, wordfreq data and English Wiktionary (kaikki.org) — Creative Commons
+Attribution-ShareAlike 4.0 (CC BY-SA 4.0)
+  https://creativecommons.org/licenses/by-sa/4.0/
+  The derived frequency ranking data/frequency/lemma-candidates.tsv is shared under the
+  same licence.
+
+Fonts — SIL Open Font License 1.1: see literata-OFL.txt and atkinsonhyperlegiblenext-OFL.txt.
+  The bundled files are subsets (Latin characters) converted to WOFF2; they are not
+  sold. Neither licence declares a Reserved Font Name.
+
+Synthetic speech — generated with Microsoft Edge's online neural text-to-speech
+(voice es-MX-DaliaNeural) through the edge-tts tool, for personal, non-commercial study.

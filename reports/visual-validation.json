@@ -1,0 +1,140 @@
+{
+  "contrast_wcag": {
+    "light": {
+      "ink on paper": 14.11,
+      "muted on paper": 6.44,
+      "ink on surface": 15.05,
+      "muted on surface": 6.87,
+      "terracotta on paper": 5.66,
+      "teal on paper": 6.12,
+      "teal on surface": 6.53,
+      "ink on hl-bg": 11.63,
+      "ink on panel": 13.06,
+      "muted on panel": 5.96,
+      "terracotta on surface": 6.04,
+      "surface on teal": 6.53
+    },
+    "dark": {
+      "ink on paper": 14.52,
+      "muted on paper": 8.78,
+      "ink on surface": 13.26,
+      "muted on surface": 8.02,
+      "terracotta on paper": 7.67,
+      "teal on paper": 9.74,
+      "teal on surface": 8.9,
+      "ink on hl-bg": 9.88,
+      "ink on panel": 12.76,
+      "muted on panel": 7.71,
+      "terracotta on surface": 7.0,
+      "surface on teal": 8.9
+    }
+  },
+  "actual_mobile_clients_tested": false,
+  "layouts": [
+    {
+      "width": 320,
+      "mode": "light",
+      "cards": 1500,
+      "horizontal_overflow": 0,
+      "fonts_loaded": true
+    },
+    {
+      "width": 320,
+      "mode": "dark",
+      "cards": 1500,
+      "horizontal_overflow": 0,
+      "fonts_loaded": true
+    },
+    {
+      "width": 390,
+      "mode": "light",
+      "cards": 1500,
+      "horizontal_overflow": 0,
+      "fonts_loaded": true
+    },
+    {
+      "width": 390,
+      "mode": "dark",
+      "cards": 1500,
+      "horizontal_overflow": 0,
+      "fonts_loaded": true
+    },
+    {
+      "width": 1280,
+      "mode": "light",
+      "cards": 1500,
+      "horizontal_overflow": 0,
+      "fonts_loaded": true
+    },
+    {
+      "width": 1280,
+      "mode": "dark",
+      "cards": 1500,
+      "horizontal_overflow": 0,
+      "fonts_loaded": true
+    }
+  ],
+  "preview_controls": {
+    "search": true,
+    "answer_toggle": true,
+    "night_toggle": true
+  },
+  "expanded_details_overflow_320": 0,
+  "longest_headword_checked": "costar trabajo",
+  "screenshots": [
+    "answer-details-phone.png",
+    "answer-phone-dark.png",
+    "answer-phone.png",
+    "desktop-front-and-answer.png",
+    "front-phone.png",
+    "language-review-phone.png",
+    "narrow-320-long-word.png",
+    "native-anki-render.png",
+    "start-here-phone.png"
+  ],
+  "browser_audio_playback": [
+    {
+      "card": "sfz-0003",
+      "role": "word",
+      "kind": "human",
+      "duration": 0.996712,
+      "played": 0.360406,
+      "error": null
+    },
+    {
+      "card": "sfz-0007",
+      "role": "sentence",
+      "kind": "human",
+      "duration": 1.083379,
+      "played": 0.360185,
+      "error": null
+    },
+    {
+      "card": "sfz-0001",
+      "role": "word",
+      "kind": "synthetic",
+      "duration": 0.830544,
+      "played": 0.360285,
+      "error": null
+    },
+    {
+      "card": "sfz-0001",
+      "role": "sentence",
+      "kind": "synthetic",
+      "duration": 0.839297,
+      "played": 0.36021,
+      "error": null
+    }
+  ],
+  "review_checklist": {
+    "entries": 1500,
+    "search": true,
+    "persistence": true,
+    "json_export": true
+  },
+  "guide": {
+    "phone_and_desktop_no_overflow": true
+  },
+  "native_anki_render_cards": 12,
+  "browser_script_errors": []
+}

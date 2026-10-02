@@ -2,7 +2,37 @@
 
 ## Project status
 
-**Full implementation plan.** This repository currently contains the specification for a personal Spanish Anki deck. The curriculum, recordings, card templates, downloadable packages, and Spanish deck import are planned deliverables.
+**Version 1.0.0 is built and released.** Download it from the [v1.0.0 release](https://github.com/bee-san/spanish_anki/releases/tag/v1.0.0):
+
+| Asset | Contents |
+| --- | --- |
+| `Spanish_From_Zero_1.5K.apkg` | All 1,500 notes / 1,500 recognition cards, templates, bundled fonts and 3,000 offline audio references |
+| `Spanish_From_Zero_Pilot.apkg` | The first 30 cards, sharing identities with the full deck (upgrade keeps your reviews) |
+| `Spanish_From_Zero_Study_Pack.zip` | Both packages, Start Here guide, searchable card preview, pilot preview, language-review checklist, word list, docs, media manifest, licences, checksums |
+| `Spanish_From_Zero_Media_Originals.zip` | Unprocessed source audio, for provenance |
+| `SHA256SUMS` | Checksums of every asset |
+
+What is in v1.0.0:
+
+- **1,500 curated, frequency-informed entries** in teaching order ([word list](docs/WORDLIST.md), [selection record](docs/SELECTION.md)). After the 100-card introduction, **1,400 of 1,400 examples (100%) introduce only the target word**; the first 100 use very short sentences.
+- **Examples:** 1,171 from Tatoeba (1,155 verbatim, 16 minimally adapted) and 329 written for the deck; every sentence and translation is attributed.
+- **Audio:** word clips — 260 human (Mexican and other Latin American Lingua Libre speakers), 1,240 labelled synthetic; sentence clips — 542 human (a native Chilean Tatoeba speaker), 958 labelled synthetic (Mexican voice *Dalia*). The deck is not advertised as wholly native-recorded.
+- **Card design:** calm warm-cream design with a checked dark mode, bundled fonts, no card JavaScript, phone-first layout ([design](docs/DESIGN.md)).
+- **Preset:** *Spanish From Zero · 3 a day* — 3 new cards/day, reviews first, ascending position. At that pace the deck takes about 500 study days to introduce.
+
+Start with the [Start Here guide](docs/START_HERE.md). Validation evidence is in [docs/VALIDATION.md](docs/VALIDATION.md); sources and licences in [SOURCES.md](SOURCES.md); research in [docs/RESEARCH.md](docs/RESEARCH.md); the data format in [docs/DATA.md](docs/DATA.md); build steps and decisions in [PROGRESS.md](PROGRESS.md).
+
+**Still pending, stated plainly:**
+
+- **Native-speaker proofreading and listening review.** Entries were drafted with AI assistance and checked by automated tools, an independent AI review pass (276 logged corrections) and a duplicate/progression audit with a 50-note spot check (21 further corrections); no native speaker has reviewed them yet. The study pack's `Language_Review.html` collects and exports corrections.
+- **AnkiDroid / AnkiMobile device testing** has not been performed.
+- **Import into the personal Anki collection** could not be done from the build machine (no Anki or personal collection there). `scripts/live_import.py` performs the backup, AnkiConnect import and verification; it was tested against a disposable headless Anki profile. Run it on your computer with Anki open and AnkiConnect installed:
+
+  ```sh
+  python scripts/live_import.py Spanish_From_Zero_1.5K.apkg --backup-dir ~/AnkiBackups
+  ```
+
+The specification below is the plan this release implements.
 
 The deck is inspired by [Kaishi 1.5k](https://github.com/donkuri/kaishi), with an independently selected Spanish curriculum and visual design. It is not an official Kaishi adaptation or an affiliated release.
 
@@ -279,4 +309,4 @@ Native review and actual phone-app testing must have explicit statuses. If they 
 
 The deck implementation is complete when the full 1,500-entry package and pilot are built, required checks pass, documentation and the complete word list are published, and the finished Spanish deck is imported and verified in Anki after a valid backup. Any pending linguistic or device review is stated plainly.
 
-The current repository publication completes the **planning document** milestone. The implementation sequence above remains the next body of work.
+Release v1.0.0 completes every item above except the import into the personal collection, which requires the user's own Anki installation (`scripts/live_import.py`), and the native-speaker and device reviews listed under [Project status](#project-status).

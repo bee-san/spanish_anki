@@ -1,0 +1,30 @@
+<div class="sfz sfz-back">
+  <div class="sfz-kicker"><span>Spanish From Zero</span><span class="sfz-pos">#{{Position}}</span></div>
+  <div class="sfz-target" lang="es">{{Target}}</div>
+  <hr id="answer">
+  <div class="sfz-answer">
+    <div class="sfz-meaning">{{Meaning}}</div>
+    {{#Grammar}}<div class="sfz-grammar"><span class="sfz-display" lang="es">{{Display}}</span> <span class="sfz-gram-label">{{Grammar}}</span></div>{{/Grammar}}
+    <div class="sfz-audio" role="group" aria-label="Recordings">
+      <div class="sfz-audio-item"><span class="sfz-audio-name">Word</span>{{WordAudio}}<span class="sfz-audio-label">{{WordAudioLabel}}</span></div>
+      <div class="sfz-audio-item"><span class="sfz-audio-name">Sentence</span>{{SentenceAudio}}<span class="sfz-audio-label">{{SentenceAudioLabel}}</span></div>
+    </div>
+    <div class="sfz-sentence">
+      <div class="sfz-sentence-es" lang="es">{{Example}}</div>
+      <div class="sfz-sentence-en">{{Translation}}</div>
+    </div>
+    {{#TargetForm}}<div class="sfz-form" lang="es">{{TargetForm}}</div>{{/TargetForm}}
+    {{#Usage}}<div class="sfz-usage">{{Usage}}</div>{{/Usage}}
+    {{#FalseFriend}}<div class="sfz-note sfz-false-friend"><span class="sfz-note-label">False friend</span> {{FalseFriend}}</div>{{/FalseFriend}}
+    {{#AlsoNew}}<div class="sfz-also">{{AlsoNew}}</div>{{/AlsoNew}}
+    <details class="sfz-details">
+      <summary>More about this word</summary>
+      {{#Forms}}<p><span class="sfz-note-label">Forms</span> <span lang="es">{{Forms}}</span></p>{{/Forms}}
+      {{#More}}<p>{{More}}</p>{{/More}}
+      {{#Region}}<p><span class="sfz-note-label">Regional</span> {{Region}}</p>{{/Region}}
+      {{#Pronunciation}}<p><span class="sfz-note-label">Pronunciation</span> {{Pronunciation}}</p>{{/Pronunciation}}
+      <p class="sfz-grading">Grade: <b>Again</b> if you missed the meaning; <b>Good</b> if you understood it (any wording is fine).</p>
+      <p class="sfz-credits">{{Credits}}</p>
+    </details>
+  </div>
+</div>

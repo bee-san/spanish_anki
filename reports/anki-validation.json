@@ -1,0 +1,80 @@
+{
+  "anki_version": "24.11",
+  "personal_collection_opened": false,
+  "pilot": {
+    "bytes": 1127286,
+    "sha256": "a5577d842131ecbfc0d002d3410b1ce6e3c0fdfe4ce534745b8891c54cd32b85",
+    "media_files": 62,
+    "zip_integrity": "ok",
+    "notes": 30,
+    "cards": 30,
+    "rendered_cards": 30,
+    "audio_on_answer_only": true,
+    "all_media_present": true,
+    "preset": "Spanish From Zero \u00b7 3 a day",
+    "new_per_day": 3,
+    "reviews_per_day": 9999,
+    "new_review_order": "reviews first (newMix=1)",
+    "gather": "ascending position",
+    "sort": "order gathered",
+    "learning_steps": [
+      1,
+      10
+    ],
+    "first_new_cards": [
+      "sfz-0001",
+      "sfz-0002",
+      "sfz-0003"
+    ]
+  },
+  "pilot_review": {
+    "card": "sfz-0001",
+    "rating": "Good",
+    "revlog_rows": 1
+  },
+  "upgrade": {
+    "cards_after": 1500,
+    "new_cards_added": 1470,
+    "review_history_preserved": true,
+    "scheduling_preserved": true,
+    "teaching_order_preserved": true
+  },
+  "repeat_import": {
+    "duplicates_created": 0,
+    "new_notes": 0,
+    "scheduling_preserved": true
+  },
+  "content_correction": {
+    "note_updated_in_place": true,
+    "updated": 1500,
+    "history_preserved": true,
+    "duplicates_created": 0
+  },
+  "full": {
+    "bytes": 50144085,
+    "sha256": "fc710c10befe4baaa351251b81a05e3b095c3634fdafa3e74b273446ce997e6d",
+    "media_files": 3002,
+    "zip_integrity": "ok",
+    "notes": 1500,
+    "cards": 1500,
+    "rendered_cards": 1500,
+    "audio_on_answer_only": true,
+    "all_media_present": true,
+    "preset": "Spanish From Zero \u00b7 3 a day",
+    "new_per_day": 3,
+    "reviews_per_day": 9999,
+    "new_review_order": "reviews first (newMix=1)",
+    "gather": "ascending position",
+    "sort": "order gathered",
+    "learning_steps": [
+      1,
+      10
+    ],
+    "first_new_cards": [
+      "sfz-0001",
+      "sfz-0002",
+      "sfz-0003"
+    ]
+  },
+  "native_render_sample": 12
+}

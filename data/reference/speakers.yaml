@@ -1,0 +1,54 @@
+# Human recordings are used only from speakers whose native status and regional
+# variety can be established from public information. Preference order: Mexico, then
+# other Latin American varieties. Evidence was checked on 2 October 2026.
+lingualibre:
+  # Word recordings on Wikimedia Commons ("LL-Q1321 (spa)-<speaker>-<word>.wav").
+  Precision27:
+    preference: 1
+    region: Mexico
+    variety: Mexican Spanish
+    native: "Self-described Mexican woman; es.wikipedia user page: “Este usuario es de México… soy mexicana”, studied at UNAM."
+    evidence:
+      - https://commons.wikimedia.org/wiki/User:Precision27
+      - https://es.wikipedia.org/wiki/Usuario:Precision27
+  Sinaloa:
+    preference: 1
+    region: Mexico (Sinaloa)
+    variety: Mexican Spanish
+    native: "Commons user page: born in Ahome, Sinaloa, Mexico; Babel boxes “es” (native) and “es-mx”."
+    evidence:
+      - https://commons.wikimedia.org/wiki/User:Sinaloa
+  Rubýñ:
+    preference: 2
+    region: Costa Rica
+    variety: Costa Rican Spanish (Latin American)
+    native: "Commons user page: Babel “es-N” (native) and “User Costa Rica”."
+    evidence:
+      - https://commons.wikimedia.org/wiki/User:Rub%C3%BD%C3%B1
+  MiguelAlanCS:
+    preference: 2
+    region: Peru
+    variety: Peruvian Spanish (Latin American)
+    native: "Commons user page: Babel “ES” (native) and “Peru”."
+    evidence:
+      - https://commons.wikimedia.org/wiki/User:MiguelAlanCS
+tatoeba:
+  # Sentence recordings (https://tatoeba.org/audio/download/<audio id>).
+  marcelostockle:
+    preference: 2
+    region: Chile
+    variety: Chilean Spanish (Latin American)
+    native: "Tatoeba profile: “Soy nativo de Chile… I'm a native Chilean… Spanish speaker”; Spanish level 5/5."
+    licence: CC BY-NC 4.0
+    evidence:
+      - https://tatoeba.org/en/user/profile/marcelostockle
+excluded:
+  arh: "Tatoeba: 108,240 Spanish recordings, but the speaker's stated variety is Spain (“España”) and the licence is CC BY-NC-ND 3.0 (no derivatives). Not used: the deck's variety is Mexican/Latin American."
+  ignacio: "Tatoeba: stated variety Spain; no licence chosen (Tatoeba-only use)."
+  alijo: "Tatoeba: no licence chosen (Tatoeba-only use)."
+  Seael: "Tatoeba: no licence chosen (Tatoeba-only use)."
+  User83002: "Tatoeba: no licence chosen (Tatoeba-only use)."
+  hayastan: "Tatoeba: CC BY 4.0, but native status and variety are not stated."
+  Marreromarco: "Lingua Libre: speaker variety not documented."
+  AdrianAbdulBaha: "Lingua Libre: speaker variety not documented."
+  GlyphEnjoyer: "Lingua Libre: speaker variety not documented."

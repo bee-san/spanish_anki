@@ -1,0 +1,42 @@
+{
+  "notes": 1500,
+  "cards": 1500,
+  "pilot_notes": 30,
+  "deck": "Spanish From Zero · 1.5K",
+  "note_type": "Spanish From Zero · Recognition",
+  "preset": "Spanish From Zero · 3 a day",
+  "ids": {
+    "deck": 2051493107,
+    "model": 2051493108,
+    "preset": 2051493109
+  },
+  "one_new_item_after_100": {
+    "count": 1400,
+    "total": 1400,
+    "rate": 1.0
+  },
+  "audio": {
+    "word_human": 260,
+    "word_synthetic": 1240,
+    "sentence_human": 542,
+    "sentence_synthetic": 958,
+    "distinct_audio_files": 3000
+  },
+  "examples": {
+    "tatoeba_exact": 1155,
+    "tatoeba_adapted": 16,
+    "authored": 329
+  },
+  "packages": {
+    "Spanish_From_Zero_1.5K.apkg": {
+      "bytes": 50144085,
+      "sha256": "fc710c10befe4baaa351251b81a05e3b095c3634fdafa3e74b273446ce997e6d",
+      "media_files": 3002
+    },
+    "Spanish_From_Zero_Pilot.apkg": {
+      "bytes": 1127286,
+      "sha256": "a5577d842131ecbfc0d002d3410b1ce6e3c0fdfe4ce534745b8891c54cd32b85",
+      "media_files": 62
+    }
+  }
+}
