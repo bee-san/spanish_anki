@@ -26,7 +26,7 @@ Method: each form's count was split across its candidate lemmas in proportion to
 
 The Tatoeba exports (26 Sep 2026) contain **442,260 Spanish sentences**, 261,410 with an English translation. Sentences are CC BY 2.0 FR. A progressive search (`tools/suggest.py`) lists, for each position, sentences that use only earlier headwords plus the target, excluding tags such as *voseo*, *Spain Spanish*, *@needs native check*, *@change* and *vulgar*, and Spain-only vocabulary.
 
-Result: **1,170 of 1,500 examples come from Tatoeba** — 1,154 verbatim and 16 with documented minor adaptations (modernised accents, punctuation, a Mexican word choice). The other 330 were written for the deck where no Tatoeba sentence used the intended sense within the progression. English translations: 1,030 verbatim from Tatoeba, 129 adapted, 341 written. Each sentence and translation is attributed on the card (sentence number and contributor) and in the word list.
+Result: **1,171 of 1,500 examples come from Tatoeba** — 1,155 verbatim and 16 with documented minor adaptations (modernised accents, punctuation, a Mexican word choice). The other 329 were written for the deck where no Tatoeba sentence used the intended sense within the progression. English translations: 1,031 verbatim from Tatoeba, 129 adapted, 340 written. Each sentence and translation is attributed on the card (sentence number and contributor) and in the word list.
 
 ## Human audio availability
 

@@ -49,13 +49,15 @@ def main() -> None:
             z.write(ROOT / doc, f'docs/{Path(doc).name}' if doc.startswith('docs/') else doc)
         for image in sorted((ROOT / 'docs' / 'images').glob('*.png')):
             z.write(image, f'docs/images/{image.name}')
-        for data in ('data/wordlist.csv', 'data/media-manifest.json', 'data/review/checklist.json'):
+        for data in ('data/wordlist.csv', 'data/media-manifest.json', 'data/review/checklist.json',
+                     'data/review/spot-check-50.yaml', 'data/curriculum/retired-ids.yaml'):
             z.write(ROOT / data, data)
         for licence in sorted((ROOT / 'licenses').iterdir()):
             z.write(licence, f'licenses/{licence.name}')
-        for report in ('build-summary.json', 'anki-validation.json', 'visual-validation.json', 'asr-report.json'):
-            if (BUILD / report).exists():
-                z.write(BUILD / report, f'reports/{report}')
+        for report in sorted((ROOT / 'reports').glob('*')):
+            z.write(report, f'reports/{report.name}')
+        if (BUILD / 'asr-report.json').exists():
+            z.write(BUILD / 'asr-report.json', 'reports/asr-report-full.json')
         z.writestr('SHA256SUMS', package_sums)
     with zipfile.ZipFile(PACK) as z:
         assert z.testzip() is None

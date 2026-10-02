@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # Start a throwaway, headless Anki desktop profile with AnkiConnect for testing
 # scripts/live_import.py. Never touches a personal profile: everything lives in $BASE.
-# Usage: tools/disposable_anki.sh /tmp/some-empty-dir [path/to/anki-venv-python]
+# Usage: ADDON_ZIP=ankiconnect.zip tools/disposable_anki.sh /tmp/some-empty-dir [path/to/anki-venv-python]
+# ADDON_ZIP is the AnkiConnect add-on (2055492159) downloaded from AnkiWeb; the Python must have aqt installed.
 set -euo pipefail
 BASE=${1:?base folder}
 PY=${2:-python}

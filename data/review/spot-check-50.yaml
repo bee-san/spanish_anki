@@ -1,0 +1,318 @@
+# 50-note spot check. Regenerate the sample with the method below.
+seed: 2026
+method: random.Random(2026).sample(range(1, 1501), 50)
+checked_by: the build agent (meaning, gender, accents, sentence quality, notes) and an independent AI auditor that did not write the deck; audio
+  by speech recognition (faster-whisper small, large-v3-turbo for flagged clips) plus source metadata
+criteria:
+- meaning in the example sense
+- noun gender and article
+- accents and spelling
+- natural Mexican/Latin American sentence
+- accurate translation
+- correct automatic grammar notes
+- audio says the text
+notes:
+- position: 6
+  id: sfz-0006
+  headword: ser
+  verdict: corrected
+  audio_matches_text: yes (ASR)
+  note: 'fixed after independent check: More: ''Soy Ana, not Yo soy Ana'' implies ''Yo soy Ana'' is wrong; it is grammatical, just emphatic/contrastive.
+    Better: ''Soy Ana is more usual than Yo soy Ana.'''
+- position: 24
+  id: sfz-0024
+  headword: tu
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 157
+  id: sfz-0157
+  headword: ni
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 166
+  id: sfz-0166
+  headword: preguntar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 184
+  id: sfz-0184
+  headword: pedir
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 201
+  id: sfz-0201
+  headword: terminar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 211
+  id: sfz-0211
+  headword: beber
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 227
+  id: sfz-0227
+  headword: alguien
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 244
+  id: sfz-0244
+  headword: cama
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 289
+  id: sfz-0289
+  headword: listo
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 431
+  id: sfz-0431
+  headword: miedo
+  verdict: corrected
+  audio_matches_text: yes (ASR)
+  note: 'fixed after independent check: Usage English is garbled: ''Spanish has fear rather than being afraid'' should read e.g. ''Spanish says
+    “have fear” (tener miedo) rather than “be afraid”.''; Example acceptable, but in Mexico ''Le tiene miedo a su padre'' is the more idiomatic
+    pattern; consider mentioning tenerle miedo a alguien.'
+- position: 458
+  id: sfz-0458
+  headword: arreglar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 492
+  id: sfz-0492
+  headword: animal
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 516
+  id: sfz-0516
+  headword: historia
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 589
+  id: sfz-0589
+  headword: firmar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 590
+  id: sfz-0590
+  headword: utilizar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 599
+  id: sfz-0599
+  headword: simplemente
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 644
+  id: sfz-0644
+  headword: compañía
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 655
+  id: sfz-0655
+  headword: proyecto
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 698
+  id: sfz-0698
+  headword: escapar
+  verdict: corrected
+  audio_matches_text: yes (ASR)
+  note: 'fixed: forms mixed escapar with the reflexive escaparse used in the example'
+- position: 713
+  id: sfz-0713
+  headword: desarrollar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 731
+  id: sfz-0731
+  headword: caja
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 771
+  id: sfz-0771
+  headword: banda
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 814
+  id: sfz-0814
+  headword: completo
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 862
+  id: sfz-0862
+  headword: herir
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 904
+  id: sfz-0904
+  headword: señal
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 921
+  id: sfz-0921
+  headword: recuerdo
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 937
+  id: sfz-0937
+  headword: confirmar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1005
+  id: sfz-1005
+  headword: objeto
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1006
+  id: sfz-1006
+  headword: orgulloso
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1030
+  id: sfz-1030
+  headword: esfuerzo
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1049
+  id: sfz-1049
+  headword: curar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1052
+  id: sfz-1052
+  headword: sencillo
+  verdict: corrected
+  audio_matches_text: yes (ASR)
+  note: 'fixed: region note (sencillo = small change is mainly South American; Mexico: cambio, feria)'
+- position: 1102
+  id: sfz-1102
+  headword: frontera
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1122
+  id: sfz-1122
+  headword: recién
+  verdict: corrected
+  audio_matches_text: yes (ASR)
+  note: 'fixed after independent check: Region note overgeneralizes: recién + conjugated verb (''Recién llegué'') is typical of the Southern Cone/Andes;
+    in Mexico ''Acabo de llegar'' or ''Apenas llegué'' is far more usual, so the authored example is less natural for the deck''s Mexican target.'
+- position: 1140
+  id: sfz-1140
+  headword: economía
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1142
+  id: sfz-1142
+  headword: azúcar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1173
+  id: sfz-1173
+  headword: reloj
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1202
+  id: sfz-1202
+  headword: sonreír
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1231
+  id: sfz-1231
+  headword: empujar
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1258
+  id: sfz-1258
+  headword: amarillo
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1273
+  id: sfz-1273
+  headword: vaso
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1307
+  id: sfz-1307
+  headword: llover
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1321
+  id: sfz-1505
+  headword: tenedor
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: 're-checked after the duplicate audit: herido (a participle of herir) was replaced by tenedor'
+- position: 1326
+  id: sfz-1326
+  headword: sensación
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1392
+  id: sfz-1392
+  headword: mapa
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1404
+  id: sfz-1404
+  headword: tráfico
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1442
+  id: sfz-1442
+  headword: oso
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1481
+  id: sfz-1481
+  headword: océano
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''
+- position: 1497
+  id: sfz-1497
+  headword: pastilla
+  verdict: correct
+  audio_matches_text: yes (ASR)
+  note: ''

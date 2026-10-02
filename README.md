@@ -15,7 +15,7 @@
 What is in v1.0.0:
 
 - **1,500 curated, frequency-informed entries** in teaching order ([word list](docs/WORDLIST.md), [selection record](docs/SELECTION.md)). After the 100-card introduction, **1,400 of 1,400 examples (100%) introduce only the target word**; the first 100 use very short sentences.
-- **Examples:** 1,170 from Tatoeba (1,154 verbatim, 16 minimally adapted) and 330 written for the deck; every sentence and translation is attributed.
+- **Examples:** 1,171 from Tatoeba (1,155 verbatim, 16 minimally adapted) and 329 written for the deck; every sentence and translation is attributed.
 - **Audio:** word clips — 260 human (Mexican and other Latin American Lingua Libre speakers), 1,240 labelled synthetic; sentence clips — 542 human (a native Chilean Tatoeba speaker), 958 labelled synthetic (Mexican voice *Dalia*). The deck is not advertised as wholly native-recorded.
 - **Card design:** calm warm-cream design with a checked dark mode, bundled fonts, no card JavaScript, phone-first layout ([design](docs/DESIGN.md)).
 - **Preset:** *Spanish From Zero · 3 a day* — 3 new cards/day, reviews first, ascending position. At that pace the deck takes about 500 study days to introduce.
@@ -24,7 +24,7 @@ Start with the [Start Here guide](docs/START_HERE.md). Validation evidence is in
 
 **Still pending, stated plainly:**
 
-- **Native-speaker proofreading and listening review.** Entries were drafted with AI assistance and checked by automated tools, an independent AI review pass (276 logged corrections) and a duplicate/progression audit with a 50-note spot check (18 further corrections); no native speaker has reviewed them yet. The study pack's `Language_Review.html` collects and exports corrections.
+- **Native-speaker proofreading and listening review.** Entries were drafted with AI assistance and checked by automated tools, an independent AI review pass (276 logged corrections) and a duplicate/progression audit with a 50-note spot check (21 further corrections); no native speaker has reviewed them yet. The study pack's `Language_Review.html` collects and exports corrections.
 - **AnkiDroid / AnkiMobile device testing** has not been performed.
 - **Import into the personal Anki collection** could not be done from the build machine (no Anki or personal collection there). `scripts/live_import.py` performs the backup, AnkiConnect import and verification; it was tested against a disposable headless Anki profile. Run it on your computer with Anki open and AnkiConnect installed:
 

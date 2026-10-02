@@ -1,0 +1,30 @@
+{
+ "part of speech not attested in Wiktionary": [
+  "3 sí: ours adverb, Wiktionary ['intj', 'noun', 'particle', 'pron']",
+  "31 mucho: ours adjective, Wiktionary ['adv', 'det', 'pron']",
+  "58 poco: ours adjective, Wiktionary ['adv', 'det', 'noun']",
+  "70 lo: ours pronoun, Wiktionary ['article']",
+  "548 conmigo: ours pronoun, Wiktionary ['adv']",
+  "549 contigo: ours pronoun, Wiktionary ['adv']"
+ ],
+ "Spain-only words in example": [
+  "374 valer: ['vale'] — Este carro vale mucho dinero.",
+  "844 caballo: ['tío'] — Mi tío tiene tres caballos."
+ ],
+ "gender differs from Wiktionary": [
+  "479 mar: ours m, Wiktionary ['mfequiv']",
+  "697 arte: ours m, Wiktionary ['mfequiv']",
+  "886 internet: ours m, Wiktionary ['mfequiv']",
+  "1142 azúcar: ours m, Wiktionary ['mfequiv']",
+  "1303 papa: ours f, Wiktionary ['feminine', 'm', 'masculine']",
+  "1463 moto: ours f, Wiktionary ['m']"
+ ],
+ "display/article inconsistent with gender": [
+  "517 dios: m 'Dios · el dios'"
+ ],
+ "noun gender not in Wiktionary (check manually)": [
+  "945 Navidad: f",
+  "1373 vacaciones: f",
+  "1414 lentes: m"
+ ]
+}

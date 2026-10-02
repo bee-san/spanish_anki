@@ -1,0 +1,75 @@
+{
+  "ankiconnect_version": 6,
+  "package": "/local/home/skerraut/herd-hachidori/i421/clones/anki-spanish/build/Spanish_From_Zero_1.5K.apkg",
+  "package_sha256": "fc710c10befe4baaa351251b81a05e3b095c3634fdafa3e74b273446ce997e6d",
+  "decks_before": {
+    "Default": {
+      "notes": 0,
+      "cards": 0
+    },
+    "Existing Japanese": {
+      "notes": 3,
+      "cards": 3
+    }
+  },
+  "backup": {
+    "folder": "/tmp/es-anki-backups/anki-backup-20261002-132230",
+    "archives": [
+      {
+        "deck": "Default",
+        "file": "/tmp/es-anki-backups/anki-backup-20261002-132230/Default.apkg",
+        "bytes": 17708,
+        "members": 3,
+        "sha256": "4ce4a40d09fd089ee31e4510bfaba005d89440e1eef607d376382b08b517c0d4",
+        "media_index_bytes": 2
+      },
+      {
+        "deck": "Existing Japanese",
+        "file": "/tmp/es-anki-backups/anki-backup-20261002-132230/Existing Japanese.apkg",
+        "bytes": 19409,
+        "members": 3,
+        "sha256": "d57940fe6eae2910359c4888fcea27ae68753c885622d882b2b53e96a25ff668",
+        "media_index_bytes": 2
+      }
+    ]
+  },
+  "unrelated_scheduling_preserved": {
+    "cards_checked": 3,
+    "review_history_unchanged": true
+  },
+  "imported": {
+    "deck": "Spanish From Zero · 1.5K",
+    "notes": 1500,
+    "cards": 1500,
+    "new_cards": 1500,
+    "audio_files_present": 3000,
+    "fonts_present": true,
+    "teaching_order": true
+  },
+  "preset": {
+    "name": "Spanish From Zero · 3 a day",
+    "new_per_day": 3,
+    "reviews_per_day": 9999,
+    "new_mix": 1,
+    "gather": 1,
+    "sort": 1
+  },
+  "unrelated_decks_preserved": 2,
+  "anki_version": "24.11 desktop (headless)",
+  "repeat_import": {
+    "notes": 1500,
+    "cards": 1500,
+    "duplicates_created": 0,
+    "note": "Deck already present: this is an update import; scheduling is kept.",
+    "unrelated_scheduling_preserved": {
+      "cards_checked": 3,
+      "review_history_unchanged": true
+    }
+  },
+  "anki_media_server": {
+    "files_checked": 7,
+    "byte_identical_to_package": true,
+    "note": "Anki desktop media server (used by the reviewer for [sound:] playback and fonts) served audio and both fonts.",
+    "audible_playback_in_anki": "not tested: no mpv/mplayer or audio device on the build host"
+  }
+}

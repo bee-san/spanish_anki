@@ -11,9 +11,9 @@ This file tracks the implementation of the plan in `README.md`. If work restarts
 | 2. Pilot: note type, templates, first entries, pilot media, pilot validation | done (entries 1–100 authored first; pilot = first 30) |
 | 3. Full curriculum: 1,500 ordered entries | done — drafted in parallel by 14 AI author agents, then reviewed by 15 independent AI reviewer agents (276 logged corrections) |
 | 4. Full media: word + sentence audio, manifest | done (`scripts/fetch_media.py`, `data/media-manifest.json`) |
-| 5. Full validation, 50-note spot check, fixes | in progress |
-| 6. Documentation, guide, previews, word list, review checklist, study pack | in progress |
-| 7. Release v1.0.0 (PR merge, tag, assets) | pending |
+| 5. Full validation, 50-note spot check, fixes | done — checker, cross-check, 52 tests, native Anki, browser, ASR of all 3,000 clips, live-import flow in a disposable Anki; duplicate/progression audit and 50-note spot check (21 corrections) |
+| 6. Documentation, guide, previews, word list, review checklist, study pack | done |
+| 7. Release v1.0.0 (PR merge, tag, assets) | done |
 
 ## How to rebuild
 
@@ -28,7 +28,9 @@ export FFMPEG=/path/to/ffmpeg FFPROBE=/path/to/ffprobe CHROMIUM_PATH=/path/to/ch
 .venv/bin/python scripts/make_docs.py             # word list, previews, guide, checklist
 .venv/bin/python scripts/validate_anki.py         # native Anki backend checks
 .venv/bin/python scripts/validate_visuals.py      # browser checks + screenshots
-.venv/bin/python scripts/validate_audio_asr.py    # speech-recognition check of all audio
+.venv/bin/python scripts/validate_audio_asr.py    # speech-recognition check of all audio (cached by clip hash)
+ADDON_ZIP=ankiconnect.zip tools/disposable_anki.sh /tmp/anki-test /path/to/python-with-aqt   # optional
+.venv/bin/python scripts/live_import.py build/Spanish_From_Zero_1.5K.apkg --backup-dir /tmp/anki-backups  # against it
 .venv/bin/python -m pytest -q                     # test suite
 .venv/bin/python scripts/make_report.py           # docs/VALIDATION.md
 .venv/bin/python scripts/make_study_pack.py       # release assets + SHA256SUMS
@@ -56,4 +58,10 @@ export FFMPEG=/path/to/ffmpeg FFPROBE=/path/to/ffprobe CHROMIUM_PATH=/path/to/ch
 
 ## Next
 
-See the phase table. Remaining: full build + validations, spot check of 50 notes, docs/report, README status, PR merge, tag and release.
+v1.0.0 is released. Open items (cannot be done from the build host):
+
+1. Run `scripts/live_import.py` on the machine with the personal Anki collection (backup folder outside the repo).
+2. Native-speaker proofreading and listening (`Language_Review.html`; start with the ASR-flagged clips in `docs/VALIDATION.md`).
+3. AnkiDroid / AnkiMobile device testing.
+
+Corrections: edit `data/vocabulary/*.yaml` (keep `id`s), rerun the pipeline above; GUIDs are stable, so re-importing updates notes in place without losing reviews.

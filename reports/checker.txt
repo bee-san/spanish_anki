@@ -1,0 +1,3 @@
+
+checked 1500 entries: 0 with errors
+one-new-item rate after position 100: 1400/1400 = 100.0%

@@ -1137,7 +1137,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 1119 | positivo | positive | Trata de ser positivo. | Try to be positive. | 1431 | S/S |
 | 1120 | la nota | grade, mark (school) | Sacó una buena nota en el examen. | She got a good grade on the exam. | 1433 | S/S |
 | 1121 | el turno | turn | Bueno, ahora es mi turno. | Well, now it's my turn. | 1434 | S/H |
-| 1122 | recién | just, recently | Recién llegué a la ciudad y no conozco a nadie. | I just got to the city and don't know anyone. | 1435 | S/S |
+| 1122 | recién | just, recently | Ese pan está recién hecho. | That bread is freshly made. | 1435 | S/S |
 | 1123 | juntar | to gather; to save up (money) | Estoy juntando dinero para un viaje. | I'm saving up money for a trip. | 1438 | S/S |
 | 1124 | el ejercicio | exercise | Trato de hacer ejercicio todos los días. | I try to exercise every day. | 1442 | S/S |
 | 1125 | la frase | sentence; phrase | Esta frase no está en inglés. | This sentence is not in English. | 1445 | S/H |
