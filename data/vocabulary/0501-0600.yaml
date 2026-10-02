@@ -10,7 +10,7 @@
   source: "authored"
   translation_source: "authored"
   forms: "blanco · blanca · blancos · blancas"
-  usage: "Colours usually go after the noun: un gato blanco, la casa blanca. They agree in gender and number."
+  usage: "Colors usually go after the noun: un gato blanco, la casa blanca. They agree in gender and number."
   tags: [description]
 - id: "sfz-0502"
   position: 502
@@ -37,7 +37,7 @@
   source: "adapted from tatoeba:1683861"
   translation_source: "tatoeba:27206"
   forms: "rojo · roja · rojos · rojas"
-  usage: "The colour agrees with the noun it describes, even when the noun is left out: una (flor) roja."
+  usage: "The color agrees with the noun it describes, even when the noun is left out: una (flor) roja."
   tags: [description]
 - id: "sfz-0504"
   position: 504
@@ -223,7 +223,7 @@
   translation: "Thank God, everyone is OK."
   source: "authored"
   translation_source: "authored"
-  usage: "Capitalised and without an article, Dios means God. Everyday phrases: gracias a Dios, ¡Dios mío! (oh my God!), si Dios quiere."
+  usage: "Capitalized and without an article, Dios means God. Everyday phrases: gracias a Dios, ¡Dios mío! (oh my God!), si Dios quiere."
   more: "With a lowercase letter it is a god in general: los dioses. Feminine: la diosa."
   tags: [expression]
 - id: "sfz-0518"
@@ -400,7 +400,7 @@
   translation: "After his father's death, he went back to his hometown."
   source: "authored"
   translation_source: "authored"
-  usage: "muerte is the noun; the verb is morir and “dead” is muerto. In Mexico, el Día de Muertos (1–2 November) honours the dead."
+  usage: "muerte is the noun; the verb is morir and “dead” is muerto. In Mexico, el Día de Muertos (1–2 November) honors the dead."
   tags: [people]
 - id: "sfz-0531"
   position: 531
@@ -748,7 +748,7 @@
   translation: "The government wants to change the law."
   source: "authored"
   translation_source: "authored"
-  usage: "el gobierno takes a singular verb: El gobierno quiere…. Not capitalised in ordinary writing."
+  usage: "el gobierno takes a singular verb: El gobierno quiere…. Not capitalized in ordinary writing."
   tags: [media]
 - id: "sfz-0557"
   position: 557

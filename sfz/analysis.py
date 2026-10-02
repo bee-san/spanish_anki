@@ -226,6 +226,7 @@ class Analyzer:
             if tok.lemmas and tok.lemmas[0] in cands and word != tok.lemmas[0]:
                 tok.form_description = describe(cands[tok.lemmas[0]], tok.lemmas[0], word,
                                                 lowered[i - 1] if i else '')
+        self._commands(result, sentence)
         new_words = []
         for tok in result:
             if tok.status == 'new':
@@ -251,6 +252,44 @@ class Analyzer:
         if with_pronoun:
             return cands
         return {c: t for c, t in cands.items() if c not in reflexives} or cands
+
+    @staticmethod
+    def _clause_initial(sentence: str, tokens: list, i: int) -> bool:
+        if i == 0:
+            return True
+        gap = sentence[tokens[i - 1].end:tokens[i].start]
+        return any(ch in gap for ch in '¡¿,;:.!?…"“—')
+
+    def _commands(self, result: list, sentence: str) -> None:
+        """Relabel subjunctive forms that are clearly commands (No te preocupes, Espere aquí)."""
+        clitics = {'me', 'te', 'se', 'lo', 'la', 'los', 'las', 'le', 'les', 'nos'}
+        for i, tok in enumerate(result):
+            desc = tok.form_description
+            if 'present subjunctive' not in desc:
+                continue
+            persons = desc.split(' · ')[0]
+            j = i - 1
+            while j >= 0 and lower(result[j].text) in clitics:
+                j -= 1
+            negative = j >= 0 and lower(result[j].text) == 'no' and self._clause_initial(sentence, result, j)
+            initial = self._clause_initial(sentence, result, j + 1) and (j + 1 == i or all(
+                lower(result[k].text) in clitics for k in range(j + 1, i)))
+            if negative:
+                if 'tú' in persons:
+                    tok.form_description = 'tú · negative command'
+                elif 'nosotros' in persons:
+                    tok.form_description = "nosotros · command (let's not)"
+                elif 'ellos/ustedes' in persons:
+                    tok.form_description = 'ustedes · negative command'
+                elif 'él/ella/usted' in persons:
+                    tok.form_description = 'usted · negative command'
+            elif initial and j + 1 == i:
+                if 'nosotros' in persons:
+                    tok.form_description = "nosotros · command (let's)"
+                elif 'ellos/ustedes' in persons:
+                    tok.form_description = 'ustedes · command'
+                elif 'él/ella/usted' in persons:
+                    tok.form_description = 'usted · command'
 
     def _known_clitic(self, clitic: str, known: set[str]) -> bool:
         owners = {'me': ['me'], 'te': ['te'], 'se': ['se'], 'nos': ['nos'], 'lo': ['lo'], 'la': ['lo'],

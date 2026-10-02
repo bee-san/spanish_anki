@@ -132,7 +132,7 @@
   source: authored
   translation_source: authored
   forms: "traigo (I bring) · traes · trae · traemos · traen · past: traje (I brought), trajo"
-  usage: "traer = bring here, towards the speaker; llevar = take there, away from the speaker."
+  usage: "traer = bring here, toward the speaker; llevar = take there, away from the speaker."
   tags: [everyday-verb, movement]
 - id: sfz-0211
   position: 211
@@ -602,7 +602,7 @@
   source: authored
   translation_source: authored
   usage: "The polite way to ask for a toilet anywhere, including restaurants. ñ sounds like the ny in canyon: BA-nyo."
-  region: "In Mexico public restrooms may also be labelled sanitarios; Spain also says el servicio or el aseo."
+  region: "In Mexico public restrooms may also be labeled sanitarios; Spain also says el servicio or el aseo."
   tags: [home, places]
 - id: sfz-0246
   position: 246
@@ -617,7 +617,7 @@
   source: authored
   translation_source: authored
   usage: "Also a quarter: las ocho y cuarto = a quarter past eight. In Mexico mi cuarto usually means my bedroom."
-  region: "Mexico favours cuarto (or recámara for bedroom); Spain prefers habitación or dormitorio."
+  region: "Mexico favors cuarto (or recámara for bedroom); Spain prefers habitación or dormitorio."
   tags: [home]
 - id: sfz-0247
   position: 247
@@ -877,7 +877,7 @@
   pos: noun
   gender: m
   display: "el celular"
-  meaning: "cell phone, mobile phone"
+  meaning: "cell phone"
   example: "No encuentro mi celular."
   target: "celular"
   translation: "I can't find my phone."
@@ -1343,7 +1343,7 @@
   source: authored
   translation_source: authored
   forms: "fuerte (masculine and feminine) · fuertes (plural)"
-  usage: "For people, drinks, flavours and wind. Also loud: Habla más fuerte = Speak louder."
+  usage: "For people, drinks, flavors and wind. Also loud: Habla más fuerte = Speak louder."
   tags: [description, food-drink]
 - id: sfz-0300
   position: 300

@@ -852,7 +852,7 @@
   translation: "You said it was urgent."
   source: tatoeba:4725493
   translation_source: tatoeba:2645577
-  usage: "One form for masculine and feminine; plural urgentes. Hospital emergency rooms are labelled Urgencias."
+  usage: "One form for masculine and feminine; plural urgentes. Hospital emergency rooms are labeled Urgencias."
   tags: [time, description]
 - id: "sfz-1462"
   position: 1462
