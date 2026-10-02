@@ -798,11 +798,11 @@
   gender: "m"
   display: "el plan"
   meaning: "plan"
-  example: "¿Tienes planes para el fin de semana?"
+  example: "¿Tienes planes para esta noche?"
   target: "planes"
-  translation: "Do you have plans for the weekend?"
-  source: "authored"
-  translation_source: "authored"
+  translation: "Do you have plans for tonight?"
+  source: tatoeba:569371
+  translation_source: tatoeba:569280
   forms: "el plan · los planes"
   usage: "Same as English, but the plural adds -es: planes. cambiar de planes = to change plans."
   tags: [time]

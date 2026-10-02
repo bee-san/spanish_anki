@@ -1081,30 +1081,29 @@
   position: 85
   headword: señor
   pos: noun
-  gender: m
-  display: el señor
-  meaning: sir; Mr.; gentleman
+  gender: m/f
+  display: "el señor · la señora"
+  meaning: "sir; Mr.; gentleman (señora: ma'am; Mrs.; lady)"
   example: "Gracias, señor."
   target: "señor"
   translation: "Thank you, sir."
   source: tatoeba:1115783
   translation_source: tatoeba:710692
-  usage: "Before a surname, it means Mr. and takes el when talking about someone: el señor López. Written abbreviation: Sr."
+  forms: "señor (sir, Mr.) · señora (ma'am, Mrs., lady) · señores (gentlemen; Mr. and Mrs.)"
+  usage: "A polite way to address a man; señora is the same for a woman. Before a surname it means Mr.: el señor López. Abbreviations: Sr., Sra."
   tags: [people]
-- id: sfz-0086
+- id: sfz-1501
   position: 86
-  headword: señora
-  pos: noun
-  gender: f
-  display: la señora
-  meaning: ma'am; Mrs.; lady
-  example: "Buenos días, señora."
-  target: "señora"
-  translation: "Good morning, ma'am."
-  source: authored
-  translation_source: authored
-  usage: "A polite way to address a woman, especially an older or married one. Written abbreviation: Sra."
-  tags: [people]
+  headword: "nos vemos"
+  pos: expression
+  meaning: "see you; bye"
+  example: "¡Nos vemos!"
+  target: "Nos vemos"
+  translation: "See you!"
+  source: tatoeba:1036411
+  translation_source: tatoeba:1357251
+  usage: "A friendly goodbye, literally “we'll see each other”: Nos vemos mañana = See you tomorrow. Very common in Mexico."
+  tags: [greetings, expression]
 - id: sfz-0087
   position: 87
   headword: mamá
@@ -1241,13 +1240,13 @@
   headword: trabajar
   pos: verb
   meaning: to work
-  example: "Tienes que trabajar más."
-  target: "trabajar"
-  translation: "You have to work more."
-  source: tatoeba:473499
-  translation_source: adapted from tatoeba:2448
+  example: "Él trabaja toda la noche."
+  target: "trabaja"
+  translation: "He works all night."
+  source: tatoeba:493722
+  translation_source: tatoeba:491918
   forms: "trabajo (I work) · trabajas · trabaja · trabajamos · trabajan"
-  usage: "tener que + infinitive = to have to: Tengo que trabajar."
+  usage: "trabajar = to work; el trabajo = work, a job. ¿Dónde trabajas? = Where do you work?"
   tags: [work, everyday-verb]
 - id: sfz-0098
   position: 98

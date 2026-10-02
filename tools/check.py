@@ -97,6 +97,11 @@ class Checker:
         if not re.search(r'[.!?…"]$', str(entry['translation']).strip()):
             warnings.append('translation should end with punctuation')
         self._check_source(entry, errors)
+        for form, lemma in (entry.get('resolve') or {}).items():
+            if lemma not in self.headwords:
+                errors.append(f'resolve pins {form!r} to {lemma!r}, which is not a headword')
+            elif self.headwords.index(lemma) >= position - 1 and lemma != entry['headword']:
+                errors.append(f'resolve pins {form!r} to {lemma!r}, which is introduced later (#{self.headwords.index(lemma) + 1})')
         known = set(self.headwords[: position - 1])
         analysis = self.analyzer.analyse(example, entry['headword'], target, known, entry.get('resolve'))
         if not analysis.target_found:

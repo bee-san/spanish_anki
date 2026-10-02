@@ -275,19 +275,20 @@
   translation_source: tatoeba:1665855
   usage: "From tratar (to treat). Nouns ending in -miento are masculine: el tratamiento, el pensamiento."
   tags: [health]
-- id: sfz-1321
+- id: sfz-1505
   position: 1321
-  headword: "herido"
-  pos: adjective
-  meaning: "hurt, injured, wounded"
-  example: "¿Estás herido?"
-  target: "herido"
-  translation: "Are you hurt?"
-  source: tatoeba:1110811
-  translation_source: tatoeba:1110547
-  forms: "herido · herida · heridos · heridas"
-  usage: "Use estar: Estoy herido. The noun la herida = wound; un herido = an injured person."
-  tags: [health, description]
+  headword: "tenedor"
+  pos: noun
+  gender: m
+  display: "el tenedor"
+  meaning: "fork"
+  example: "Este tenedor está sucio."
+  target: "tenedor"
+  translation: "This fork is dirty."
+  source: tatoeba:4762539
+  translation_source: tatoeba:2516418
+  usage: "The cutlery set: el tenedor (fork), el cuchillo (knife), la cuchara (spoon). Stress the last syllable: te-ne-DOR."
+  tags: [food-drink, home]
 - id: sfz-1322
   position: 1322
   headword: "abril"

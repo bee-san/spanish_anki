@@ -84,12 +84,12 @@
   headword: nos
   pos: pronoun
   meaning: "us, to us, ourselves"
-  example: "Nos vemos mañana."
+  example: "Nos gusta."
   target: "Nos"
-  translation: "See you tomorrow."
-  source: tatoeba:2216149
-  translation_source: authored
-  usage: "Literally “we see each other”. nos goes before a conjugated verb and means us, to us or each other: ¿Nos das agua?"
+  translation: "We like it."
+  source: tatoeba:4471831
+  translation_source: tatoeba:2241145
+  usage: "nos = us, to us, or each other. It goes before a conjugated verb: Nos gusta = We like it (it pleases us). ¿Nos das agua?"
   tags: [pronoun]
 - id: sfz-0108
   position: 108

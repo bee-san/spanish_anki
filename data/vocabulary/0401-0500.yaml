@@ -154,11 +154,11 @@
   gender: m
   display: "el fin"
   meaning: "end"
-  example: "¡Buen fin de semana!"
+  example: "Este es el fin."
   target: "fin"
-  translation: "Have a nice weekend!"
-  source: tatoeba:863427
-  translation_source: tatoeba:325845
+  translation: "This is the end."
+  source: tatoeba:1606744
+  translation_source: tatoeba:56074
   usage: "Two very common phrases: el fin de semana (the weekend) and por fin (finally, at last)."
   more: "In casual Mexican speech el fin alone often means the weekend: ¿Qué hiciste el fin?"
   tags: [time]

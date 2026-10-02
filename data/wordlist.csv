@@ -83,8 +83,8 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 82,sfz-0082,tres,numeral,,,three,Tengo tres niños.,I have three children.,tres,173,,tatoeba:2489916,human,synthetic,yes,numbers
 83,sfz-0083,adiós,interjection,,,goodbye,"Bueno, adiós.","Well, bye.",adiós,795,,authored,synthetic,synthetic,yes,greetings
 84,sfz-0084,perdón,interjection,,,sorry; excuse me,"Perdón, no puedo ir.","Sorry, I can't go.",Perdón,748,,tatoeba:1169617,synthetic,synthetic,yes,greetings
-85,sfz-0085,señor,noun,m,el señor,sir; Mr.; gentleman,"Gracias, señor.","Thank you, sir.",señor,155,,tatoeba:1115783,synthetic,synthetic,yes,people
-86,sfz-0086,señora,noun,f,la señora,ma'am; Mrs.; lady,"Buenos días, señora.","Good morning, ma'am.",señora,327,,authored,synthetic,synthetic,yes,people
+85,sfz-0085,señor,noun,m/f,el señor · la señora,sir; Mr.; gentleman (señora: ma'am; Mrs.; lady),"Gracias, señor.","Thank you, sir.",señor,155,,tatoeba:1115783,synthetic,synthetic,yes,people
+86,sfz-1501,nos vemos,expression,,,see you; bye,¡Nos vemos!,See you!,Nos vemos,,expression,tatoeba:1036411,synthetic,synthetic,yes,greetings expression
 87,sfz-0087,mamá,noun,f,la mamá,mom,¿Dónde está mamá?,Where's Mom?,mamá,348,,tatoeba:687631,synthetic,synthetic,yes,family
 88,sfz-0088,papá,noun,m,el papá,dad,"Buenas noches, papá.","Good night, Dad.",papá,511,,tatoeba:7251970,synthetic,synthetic,yes,family
 89,sfz-0089,familia,noun,f,la familia,family,Mi familia está en México.,My family is in Mexico.,familia,212,,authored,human,synthetic,yes,family
@@ -95,7 +95,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 94,sfz-0094,tiempo,noun,m,el tiempo,time; weather,No tenemos tiempo.,We don't have time.,tiempo,81,,tatoeba:534183,human,human,yes,time
 95,sfz-0095,trabajo,noun,m,el trabajo,work; job,Me gusta mucho mi trabajo.,I like my job very much.,trabajo,161,,tatoeba:2950,human,human,yes,work
 96,sfz-0096,por qué,expression,,,why,¿Por qué no?,Why not?,Por qué,,expression,tatoeba:504549,synthetic,human,yes,question expression
-97,sfz-0097,trabajar,verb,,,to work,Tienes que trabajar más.,You have to work more.,trabajar,123,,tatoeba:473499,synthetic,human,yes,work everyday-verb
+97,sfz-0097,trabajar,verb,,,to work,Él trabaja toda la noche.,He works all night.,trabaja,123,,tatoeba:493722,synthetic,human,yes,work everyday-verb
 98,sfz-0098,decir,verb,,,"to say, to tell",¿Sabes qué quiero decir?,Do you know what I mean?,decir,28,,tatoeba:1136636,synthetic,human,yes,core-verb communication
 99,sfz-0099,vivir,verb,,,to live,¿Dónde vives?,Where do you live?,vives,124,,tatoeba:6144,synthetic,human,yes,everyday-verb home
 100,sfz-0100,lo siento,expression,,,I'm sorry,¡Lo siento mucho!,I'm really sorry!,Lo siento,,expression,tatoeba:458748,synthetic,human,yes,greetings expression
@@ -105,7 +105,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 104,sfz-0104,cuánto,adverb,,,how much,¿Cuánto es?,How much is it?,Cuánto,382,,tatoeba:988375,synthetic,synthetic,yes,question money
 105,sfz-0105,como,conjunction,,,"like, as",Habla como su papá.,He talks like his dad.,como,33,,authored,human,synthetic,yes,function-word
 106,sfz-0106,le,pronoun,,,"to him, to her, to you (formal)",¿Le gusta el café?,Do you like coffee?,Le,42,,authored,human,synthetic,yes,pronoun
-107,sfz-0107,nos,pronoun,,,"us, to us, ourselves",Nos vemos mañana.,See you tomorrow.,Nos,57,,tatoeba:2216149,human,synthetic,yes,pronoun
+107,sfz-0107,nos,pronoun,,,"us, to us, ourselves",Nos gusta.,We like it.,Nos,57,,tatoeba:4471831,human,synthetic,yes,pronoun
 108,sfz-0108,otro,determiner,,,another; other,"Otro café, por favor.","Another coffee, please.",Otro,47,,tatoeba:1713852,human,human,yes,function-word description
 109,sfz-0109,cosa,noun,f,la cosa,thing,Tengo muchas cosas que hacer.,I have many things to do.,cosas,103,,tatoeba:751828,synthetic,synthetic,yes,function-word
 110,sfz-0110,cuando,conjunction,,,when,Lo haremos cuando tengamos tiempo.,We'll do it when we have time.,cuando,51,,tatoeba:503196,human,human,yes,function-word time
@@ -220,7 +220,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 219,sfz-0219,ocho,numeral,,,eight,Su hijo tiene ocho años.,His son is eight years old.,ocho,836,,tatoeba:504475,synthetic,human,yes,numbers
 220,sfz-0220,nueve,numeral,,,nine,Dormí nueve horas.,I slept for nine hours.,nueve,1162,,tatoeba:558588,synthetic,synthetic,yes,numbers
 221,sfz-0221,diez,numeral,,,ten,Nos vemos a las diez.,See you at ten.,diez,604,,authored,synthetic,synthetic,yes,numbers time
-222,sfz-0222,aprender,verb,,,to learn,Tienes que aprender más.,You have to learn more.,aprender,404,,tatoeba:1705620,synthetic,human,yes,everyday-verb school
+222,sfz-0222,aprender,verb,,,to learn,Aprendí a vivir sin ella.,I learned to live without her.,Aprendí,404,,tatoeba:2688,synthetic,human,yes,everyday-verb school
 223,sfz-0223,cuál,pronoun,,,what; which (one),"¿Cuál es su nombre, señor?","What is your name, sir?",Cuál,385,,tatoeba:1713586,synthetic,human,yes,question
 224,sfz-0224,lugar,noun,m,el lugar,place,Me gusta mucho este lugar.,I really like this place.,lugar,133,,authored,human,synthetic,yes,places
 225,sfz-0225,mundo,noun,m,el mundo,world,No lo haría por nada del mundo.,I wouldn't do it for anything in the world.,mundo,131,,tatoeba:499666,human,human,yes,places
@@ -258,7 +258,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 257,sfz-0257,frío,adjective,,,cold,¿Me darías algo frío de beber?,Would you give me something cold to drink?,frío,1083,,tatoeba:1134288,human,human,yes,description weather
 258,sfz-0258,calor,noun,m,el calor,heat,¡Qué calor hace!,It's so hot!,calor,1197,,tatoeba:1705361,synthetic,human,yes,weather
 259,sfz-0259,tarde,noun,f,la tarde,afternoon; early evening,Vamos mañana por la tarde.,Let's go tomorrow afternoon.,tarde,283,,tatoeba:1713890,synthetic,human,yes,time
-260,sfz-0260,temprano,adverb,,,early,Mañana tengo que salir temprano.,Tomorrow I have to leave early.,temprano,1053,,authored,synthetic,synthetic,yes,time
+260,sfz-0260,temprano,adverb,,,early,Llegaste temprano.,You got here early.,temprano,1053,,tatoeba:3562629,synthetic,synthetic,yes,time
 261,sfz-0261,ayer,adverb,,,yesterday,Ayer terminé el trabajo.,I finished the work yesterday.,Ayer,608,,tatoeba:503565,synthetic,human,yes,time
 262,sfz-0262,mes,noun,m,el mes,month,Solo nos vemos una vez al mes.,We only see each other once a month.,mes,279,,authored,synthetic,synthetic,yes,time
 263,sfz-0263,número,noun,m,el número,number,¿Me das tu número?,Can I have your number?,número,289,,authored,human,synthetic,yes,numbers communication
@@ -321,7 +321,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 320,sfz-0320,a veces,expression,,,sometimes,"A veces voy, a veces no.","Sometimes I go, sometimes I don't.",A veces,,expression,tatoeba:452988,synthetic,human,yes,time expression
 321,sfz-0321,otra vez,expression,,,again,No pasará otra vez.,It won't happen again.,otra vez,,expression,tatoeba:1704819,synthetic,human,yes,time expression
 322,sfz-0322,de acuerdo,expression,,,"OK, all right; agreed","De acuerdo, lo haré de nuevo.","All right, I will do it again.",De acuerdo,,expression,tatoeba:1702625,synthetic,human,yes,expression communication
-323,sfz-0323,claro que sí,expression,,,"of course, sure","Claro que sí, ahora mismo.","Of course, right away.",Claro que sí,,expression,tatoeba:13477711,synthetic,synthetic,yes,expression communication
+323,sfz-1502,derecha,noun,f,la derecha,right (side),"Sí, es aquí a la derecha.","Yes, it's here on the right.",derecha,973,,tatoeba:1427805,human,synthetic,yes,places movement
 324,sfz-0324,tener que,expression,,,"to have to, must",Tengo que irme a dormir.,I have to go to sleep.,Tengo que,,expression,tatoeba:2482,synthetic,human,yes,expression core-verb
 325,sfz-0325,hay que,expression,,,"one has to, it's necessary to",Hay que hacer algo.,Something has to be done.,Hay que,,expression,tatoeba:2008655,synthetic,synthetic,yes,expression
 326,sfz-0326,cuidar,verb,,,"to take care of, to look after",Ella cuida a mis hijos.,She takes care of my children.,cuida,350,,tatoeba:1687981,synthetic,human,yes,everyday-verb family
@@ -336,7 +336,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 335,sfz-0335,levantarse,verb,,,"to get up, to stand up",Siempre me levanto temprano.,I always get up early.,me levanto,447,reflexive,authored,synthetic,synthetic,yes,reflexive everyday-verb time
 336,sfz-0336,acostarse,verb,,,to go to bed; to lie down,¿A qué hora te acuestas?,What time do you go to bed?,te acuestas,1314,reflexive,authored,synthetic,synthetic,yes,reflexive everyday-verb
 337,sfz-0337,despertarse,verb,,,to wake up,Cuando me desperté estaba triste.,"When I woke up, I was sad.",me desperté,576,reflexive,tatoeba:2567,synthetic,human,yes,reflexive everyday-verb
-338,sfz-0338,lavar,verb,,,to wash,"Lávate las manos, por favor.","Wash your hands, please.",Lávate,1212,,authored,synthetic,synthetic,yes,everyday-verb home body
+338,sfz-0338,lavar,verb,,,to wash,Voy a lavar el carro.,I'm going to wash the car.,lavar,1212,,authored,synthetic,synthetic,yes,everyday-verb home body
 339,sfz-0339,limpiar,verb,,,to clean,¿Y ahora quién limpia todo?,And now who's going to clean everything?,limpia,706,,tatoeba:1706366,human,human,yes,everyday-verb home
 340,sfz-0340,cocinar,verb,,,to cook,Ella tendrá que cocinar para todos.,She will have to cook for everyone.,cocinar,1060,,tatoeba:505661,synthetic,human,yes,food-drink everyday-verb
 341,sfz-0341,vender,verb,,,to sell,Tom quiere vender su carro.,Tom wants to sell his car.,vender,408,,tatoeba:9952473,synthetic,synthetic,yes,money everyday-verb
@@ -410,7 +410,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 409,sfz-0409,crear,verb,,,to create,¿Quién creó este juego?,Who created this game?,creó,221,,authored,synthetic,synthetic,yes,everyday-verb
 410,sfz-0410,forma,noun,f,la forma,"way (of doing something); shape, form",No me gusta su forma de hablar.,I don't like the way she speaks.,forma,233,,tatoeba:503609,human,human,yes,description
 411,sfz-0411,según,preposition,,,according to,"Según ella, él no viene.","According to her, he isn't coming.",Según,429,,tatoeba:1441578,human,synthetic,yes,function-word communication
-412,sfz-0412,fin,noun,m,el fin,end,¡Buen fin de semana!,Have a nice weekend!,fin,261,,tatoeba:863427,human,synthetic,yes,time
+412,sfz-0412,fin,noun,m,el fin,end,Este es el fin.,This is the end.,fin,261,,tatoeba:1606744,human,synthetic,yes,time
 413,sfz-0413,aún,adverb,,,"still, yet",Aún era de noche.,It was still night.,Aún,218,,tatoeba:1705610,human,human,yes,time
 414,sfz-0414,mantener,verb,,,"to keep, to maintain",Ella siempre mantiene su palabra.,She always keeps her word.,mantiene,256,,tatoeba:1136637,synthetic,human,yes,everyday-verb
 415,sfz-0415,punto,noun,m,el punto,point; dot; period (punctuation),Ese es el punto.,That's the point.,punto,252,,tatoeba:2998459,synthetic,synthetic,yes,communication
@@ -558,7 +558,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 557,sfz-0557,paso,noun,m,el paso,step,Aprender a escuchar es el primer paso.,Learning to listen is the first step.,paso,371,,authored,synthetic,synthetic,yes,movement
 558,sfz-0558,callarse,verb,,,"to go quiet, to be quiet; to shut up","Cuando el profesor entró, todos se callaron.","When the teacher came in, everyone went quiet.",se callaron,372,reflexive,authored,synthetic,synthetic,yes,communication reflexive
 559,sfz-0559,salvar,verb,,,"to save, to rescue",El doctor le salvó la vida.,The doctor saved his life.,salvó,373,,authored,synthetic,synthetic,yes,everyday-verb health
-560,sfz-0560,plan,noun,m,el plan,plan,¿Tienes planes para el fin de semana?,Do you have plans for the weekend?,planes,378,,authored,synthetic,synthetic,yes,time
+560,sfz-0560,plan,noun,m,el plan,plan,¿Tienes planes para esta noche?,Do you have plans for tonight?,planes,378,,tatoeba:569371,synthetic,synthetic,yes,time
 561,sfz-0561,echar,verb,,,"to throw out, to kick out; to throw",Lo echaron de la escuela.,He got kicked out of school.,echaron,383,,authored,synthetic,synthetic,yes,everyday-verb
 562,sfz-0562,desear,verb,,,to wish; to want (polite),¿Con quién desea hablar?,Who would you like to speak to?,desea,384,,tatoeba:1698546,synthetic,human,yes,everyday-verb feelings
 563,sfz-0563,sitio,noun,m,el sitio,place; site,Busco un sitio para dormir.,I'm looking for a place to sleep.,sitio,391,,tatoeba:449682,synthetic,human,yes,places
@@ -689,7 +689,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 688,sfz-0688,antiguo,adjective,,,"former, old (before a noun); ancient, antique",Ayer vi a mi antiguo jefe.,Yesterday I saw my old boss.,antiguo,647,,authored,synthetic,synthetic,yes,description time
 689,sfz-0689,muchacho,noun,m/f,el muchacho · la muchacha,"guys (muchachos); boy, young man","¿Qué dicen, muchachos?","What do you say, guys?",muchachos,648,,tatoeba:8699493,synthetic,synthetic,yes,people
 690,sfz-0690,valor,noun,m,el valor,courage; value,No tuve el valor de decirle la verdad.,I didn't have the courage to tell him the truth.,valor,652,,authored,synthetic,synthetic,yes,feelings
-691,sfz-0691,merecer,verb,,,to deserve,Todo el mundo se merece una segunda oportunidad.,Everyone deserves a second chance.,se merece,653,,tatoeba:3004,synthetic,human,yes,everyday-verb
+691,sfz-0691,merecer,verb,,,to deserve,Te lo merecías.,You deserved it.,merecías,653,,tatoeba:1690829,synthetic,human,yes,everyday-verb
 692,sfz-0692,cariño,noun,m,el cariño,"darling, honey; affection","Hola, cariño.","Hello, honey.",cariño,654,,tatoeba:2166345,synthetic,synthetic,yes,feelings people
 693,sfz-0693,vestirse,verb,,,to get dressed,"Espera, me visto y nos vamos.","Wait, I'll get dressed and then we'll go.",me visto,657,reflexive,authored,synthetic,synthetic,yes,reflexive clothes
 694,sfz-0694,guapo,adjective,,,"good-looking; pretty, handsome",Ella es muy guapa.,She is very pretty.,guapa,1275,,tatoeba:488851,synthetic,human,yes,description people
@@ -1027,7 +1027,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 1026,sfz-1026,juzgar,verb,,,to judge,Te juzgué mal.,I've misjudged you.,juzgué,1202,,tatoeba:1600524,synthetic,synthetic,yes,everyday-verb
 1027,sfz-1027,temporada,noun,f,la temporada,"season (of a show, sport or period)",La nueva temporada del programa empieza el viernes.,The new season of the show starts on Friday.,temporada,1203,,authored,synthetic,synthetic,yes,time media
 1028,sfz-1028,aprovechar,verb,,,"to take advantage of, to make the most of",Ella aprovechó cada oportunidad.,She took advantage of every opportunity.,aprovechó,1210,,tatoeba:1687973,synthetic,human,yes,everyday-verb
-1029,sfz-1029,lavarse,verb,,,"to wash (oneself, a part of one's body)",Lávate las manos antes de comer.,Wash your hands before you eat.,Lávate,1212,reflexive,authored,synthetic,synthetic,yes,reflexive everyday-verb body
+1029,sfz-1503,farmacia,noun,f,la farmacia,"pharmacy, drugstore",¿Hay una farmacia cerca?,Is there a pharmacy nearby?,farmacia,3673,,tatoeba:1542238,synthetic,synthetic,yes,places health
 1030,sfz-1030,esfuerzo,noun,m,el esfuerzo,effort,Nada se consigue sin esfuerzo.,Nothing is achieved without effort.,esfuerzo,1218,,tatoeba:2789,synthetic,human,yes,work
 1031,sfz-1031,límite,noun,m,el límite,limit,Todo tiene su límite.,Everything has its limits.,límite,1220,,tatoeba:3106828,synthetic,synthetic,yes,description
 1032,sfz-1032,secretario,noun,m/f,el secretario · la secretaria,secretary,Mi madre es secretaria.,My mother is a secretary.,secretaria,1221,,tatoeba:3376524,synthetic,synthetic,yes,work people
@@ -1134,7 +1134,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 1133,sfz-1133,compromiso,noun,m,el compromiso,"commitment, prior engagement","Lo siento, ya tengo otro compromiso.","Sorry, I already have another commitment.",compromiso,1468,,authored,synthetic,synthetic,yes,work people
 1134,sfz-1134,ladrón,noun,m/f,el ladrón · la ladrona,thief,El ladrón huyó.,The thief ran away.,ladrón,1470,,tatoeba:340666,synthetic,synthetic,yes,people
 1135,sfz-1135,ignorar,verb,,,to ignore,Me ignora cuando le hablo.,He ignores me when I talk to him.,ignora,1472,,authored,synthetic,synthetic,yes,everyday-verb
-1136,sfz-1136,izquierdo,adjective,,,left,Me duele el pie izquierdo.,My left foot hurts.,izquierdo,1475,,authored,synthetic,synthetic,yes,description body
+1136,sfz-1504,pluma,noun,f,la pluma,pen; feather,¿Tienes una pluma?,Do you have a pen?,pluma,2991,,tatoeba:611412,human,synthetic,yes,school work
 1137,sfz-1137,asiento,noun,m,el asiento,seat,Tome asiento.,Have a seat.,asiento,1476,,tatoeba:1705565,synthetic,human,yes,transport home
 1138,sfz-1138,dañar,verb,,,"to damage, to harm",El sol puede dañar tus ojos.,The sun can damage your eyes.,dañar,1481,,authored,synthetic,synthetic,yes,everyday-verb health
 1139,sfz-1139,obviamente,adverb,,,obviously,"Obviamente, él está equivocado.",Obviously he is wrong.,Obviamente,1482,,tatoeba:972970,synthetic,synthetic,yes,function-word
@@ -1319,7 +1319,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 1318,sfz-1318,de repente,expression,,,"suddenly, all at once",Todo sucedió de repente.,Everything happened all at once.,de repente,,expression,tatoeba:1455097,synthetic,synthetic,yes,expression time
 1319,sfz-1319,plato,noun,m,el plato,plate,¿Cuántos platos tenemos?,How many plates do we have?,platos,1355,,tatoeba:436164,synthetic,synthetic,yes,food-drink home
 1320,sfz-1320,tratamiento,noun,m,el tratamiento,treatment,Estoy recibiendo tratamiento en el hospital.,I am receiving treatment at the hospital.,tratamiento,1419,,tatoeba:1684066,synthetic,synthetic,yes,health
-1321,sfz-1321,herido,adjective,,,"hurt, injured, wounded",¿Estás herido?,Are you hurt?,herido,1441,,tatoeba:1110811,synthetic,synthetic,yes,health description
+1321,sfz-1505,tenedor,noun,m,el tenedor,fork,Este tenedor está sucio.,This fork is dirty.,tenedor,5392,,tatoeba:4762539,synthetic,synthetic,yes,food-drink home
 1322,sfz-1322,abril,noun,m,abril,April,El frío duró hasta abril.,The cold lasted until April.,abril,1386,,tatoeba:852389,synthetic,synthetic,yes,time
 1323,sfz-1323,nieve,noun,f,la nieve,snow,Tenemos mucha nieve en esta época del año.,We have a lot of snow at this time of the year.,nieve,2420,,tatoeba:1134354,synthetic,human,yes,weather nature
 1324,sfz-1324,impedir,verb,,,"to prevent, to stop (from)",¿Qué le impidió venir?,What prevented him from coming?,impidió,1447,,tatoeba:995823,synthetic,synthetic,yes,everyday-verb
@@ -1422,7 +1422,7 @@ position,id,headword,pos,gender,display,meaning,example,translation,target_form,
 1421,sfz-1421,orgullo,noun,m,el orgullo,pride,Las palabras hirieron su orgullo.,The words hurt his pride.,orgullo,1962,,tatoeba:453616,synthetic,human,yes,feelings
 1422,sfz-1422,licencia,noun,f,la licencia,license,¿Tienes una licencia de manejo?,Do you have a driver's license?,licencia,1970,,tatoeba:642215,synthetic,synthetic,yes,transport
 1423,sfz-1423,señorita,noun,f,la señorita,young lady; Miss,"Señorita, ¿me atiende, por favor?","Miss, could you help me, please?",Señorita,3889,,tatoeba:2270582,synthetic,synthetic,yes,people greetings
-1424,sfz-1424,actriz,noun,f,la actriz,actress,Ella quiere ser actriz.,She wants to be an actress.,actriz,1974,,authored,synthetic,synthetic,yes,people work media
+1424,sfz-1506,sobrino,noun,m/f,el sobrino · la sobrina,nephew (sobrina: niece),¿Tienes sobrinos?,Do you have any nephews or nieces?,sobrinos,2070,,tatoeba:11974408,synthetic,synthetic,yes,family people
 1425,sfz-1425,hace,expression,,,ago,Llegué a México hace dos años.,I arrived in Mexico two years ago.,hace,4490,expression,authored,human,synthetic,yes,time expression
 1426,sfz-1426,igualmente,adverb,,,likewise; same to you,"¡Gracias, igualmente!","Thanks, same to you!",igualmente,1989,,authored,synthetic,synthetic,yes,greetings expression
 1427,sfz-1427,jabón,noun,m,el jabón,soap,Lávate las manos con jabón.,Wash your hands with soap.,jabón,4002,,tatoeba:338528,synthetic,synthetic,yes,home health

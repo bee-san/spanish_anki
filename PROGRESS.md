@@ -47,7 +47,7 @@ export FFMPEG=/path/to/ffmpeg FFPROBE=/path/to/ffprobe CHROMIUM_PATH=/path/to/ch
 - Branch `implement-v1`, merged by pull request; `v1.0.0` tagged on `main`. Large artefacts are release assets, not committed.
 - Canonical data: `data/vocabulary/*.yaml` (one list split by position); selection record `data/curriculum/plan.tsv`.
 - Entry IDs `sfz-0001`… are permanent and independent of position/spelling; GUIDs derive from them.
-- Grouping: one entry per lexeme; personal/neuter pronouns separate; gender pairs share an entry; 64 reflexive verbs and expressions counted as entries (listed in `docs/SELECTION.md`).
+- Grouping: one entry per lexeme; personal/neuter pronouns separate; gender pairs share an entry; 63 reflexive verbs and expressions counted as entries (listed in `docs/SELECTION.md`). A duplicate/progression audit retired 6 entries (señora, claro que sí, lavarse, izquierdo, herido, actriz) in favour of nos vemos, derecha, farmacia, pluma, tenedor, sobrino (new ids sfz-1501…1506; see `data/curriculum/retired-ids.yaml`), and the checker now flags multiword expressions used before they are taught.
 - Human audio only from speakers with a documented native Mexican/Latin American variety: Lingua Libre (Precision27, Sinaloa, Rubýñ, MiguelAlanCS) for words; Tatoeba marcelostockle (Chile) for sentences. Spain recordings (arh) excluded.
 - Synthetic gaps: `es-MX-DaliaNeural`, rate −5%, labelled synthetic.
 - American English spelling throughout the English text.

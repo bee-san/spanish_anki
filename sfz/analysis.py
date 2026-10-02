@@ -114,6 +114,15 @@ class Analyzer:
                 result[k].status = 'target' if is_target else 'known'
             target_found |= is_target
 
+        # Multiword headwords the learner has not met yet: their words may each be known, but the
+        # expression's meaning is new (tienes que = you have to), so they count as new items.
+        later_expression: dict[int, str] = {}
+        later = {h for h in EXPRESSIONS if h in self.position and h not in allowed}
+        for headword, first, last in self._expression_matches(toks, later):
+            if not any(assigned[first:last + 1]):
+                for k in range(first, last + 1):
+                    later_expression.setdefault(k, headword)
+
         lowered = [lower(t) for t, _, _ in toks]
         known_plus = set(known) | {target}
         for i, tok in enumerate(result):
@@ -227,6 +236,12 @@ class Analyzer:
                 tok.form_description = describe(cands[tok.lemmas[0]], tok.lemmas[0], word,
                                                 lowered[i - 1] if i else '')
         self._commands(result, sentence)
+        for k, headword in later_expression.items():
+            tok = result[k]
+            if tok.status in ('known', 'target', 'ambiguous'):
+                tok.status = 'new'
+                tok.note = f'part of the expression “{headword}”, which is introduced later'
+                tok.unknown_lemmas = [headword]
         new_words = []
         for tok in result:
             if tok.status == 'new':

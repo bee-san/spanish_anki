@@ -326,21 +326,21 @@
   translation_source: "adapted from tatoeba:2270581"
   usage: "A polite way to address a young woman or a waitress or shop assistant. Abbreviated Srta. before a name."
   tags: [people, greetings]
-- id: "sfz-1424"
+- id: sfz-1506
   position: 1424
-  headword: "actriz"
+  headword: "sobrino"
   pos: noun
-  gender: f
-  display: "la actriz"
-  meaning: "actress"
-  example: "Ella quiere ser actriz."
-  target: "actriz"
-  translation: "She wants to be an actress."
-  source: authored
-  translation_source: authored
-  forms: "la actriz · las actrices · el actor (actor)"
-  usage: "The plural changes z to c: actrices. No un/una with ser and a profession: Es actriz."
-  tags: [people, work, media]
+  gender: m/f
+  display: "el sobrino · la sobrina"
+  meaning: "nephew (sobrina: niece)"
+  example: "¿Tienes sobrinos?"
+  target: "sobrinos"
+  translation: "Do you have any nephews or nieces?"
+  source: tatoeba:11974408
+  translation_source: adapted from tatoeba:11938481
+  forms: "sobrino (nephew) · sobrina (niece) · sobrinos (nephews; nephews and nieces)"
+  usage: "The masculine plural covers a mixed group: sobrinos = nephews and nieces, like hijos (children) and hermanos (siblings)."
+  tags: [family, people]
 - id: "sfz-1425"
   position: 1425
   headword: "hace"

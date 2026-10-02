@@ -277,11 +277,11 @@
   headword: "aprender"
   pos: verb
   meaning: "to learn"
-  example: "Tienes que aprender más."
-  target: "aprender"
-  translation: "You have to learn more."
-  source: tatoeba:1705620
-  translation_source: tatoeba:3105048
+  example: "Aprendí a vivir sin ella."
+  target: "Aprendí"
+  translation: "I learned to live without her."
+  source: tatoeba:2688
+  translation_source: tatoeba:1485
   forms: "aprendo (I learn) · aprendes · aprende · aprendemos · aprenden · past: aprendí, aprendió"
   usage: "aprender a + infinitive = to learn to do something: aprender a manejar."
   tags: [everyday-verb, school]
@@ -809,11 +809,11 @@
   headword: "temprano"
   pos: adverb
   meaning: "early"
-  example: "Mañana tengo que salir temprano."
+  example: "Llegaste temprano."
   target: "temprano"
-  translation: "Tomorrow I have to leave early."
-  source: authored
-  translation_source: authored
+  translation: "You got here early."
+  source: tatoeba:3562629
+  translation_source: tatoeba:3331086
   usage: "The opposite of tarde (late). más temprano = earlier."
   tags: [time]
 - id: sfz-0261

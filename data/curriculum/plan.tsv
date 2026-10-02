@@ -84,7 +84,7 @@ tres	numeral	three
 adiós	interjection	goodbye
 perdón	interjection	sorry; excuse me
 señor	noun	sir; Mr.; gentleman
-señora	noun	ma'am; Mrs.; lady
+nos vemos	expression	see you; bye
 mamá	noun	mom
 papá	noun	dad
 familia	noun	family
@@ -321,7 +321,7 @@ tal vez	expression	maybe, perhaps
 a veces	expression	sometimes
 otra vez	expression	again
 de acuerdo	expression	OK, agreed
-claro que sí	expression	of course
+derecha	noun	right (side)
 tener que	expression	to have to
 hay que	expression	one has to, you need to
 cuidar	verb	to take care of, to look after
@@ -1027,7 +1027,7 @@ plata	noun	silver; money (colloquial)
 juzgar	verb	to judge
 temporada	noun	season (TV, sports)
 aprovechar	verb	to make the most of, to take advantage of
-lavarse	verb	to wash (oneself)
+farmacia	noun	pharmacy, drugstore
 esfuerzo	noun	effort
 límite	noun	limit
 secretario	noun	secretary
@@ -1134,7 +1134,7 @@ botella	noun	bottle
 compromiso	noun	commitment; engagement
 ladrón	noun	thief
 ignorar	verb	to ignore; not to know
-izquierdo	adjective	left
+pluma	noun	pen
 asiento	noun	seat
 dañar	verb	to damage, to harm
 obviamente	adverb	obviously
@@ -1319,7 +1319,7 @@ bicicleta	noun	bicycle
 de repente	expression	suddenly
 plato	noun	plate, dish
 tratamiento	noun	treatment
-herido	adjective	injured, hurt
+tenedor	noun	fork
 abril	noun	April
 nieve	noun	snow
 impedir	verb	to prevent
@@ -1422,7 +1422,7 @@ correo	noun	mail; email
 orgullo	noun	pride
 licencia	noun	license
 señorita	noun	young lady; Miss
-actriz	noun	actress
+sobrino	noun	nephew (sobrina = niece)
 hace	expression	ago (hace dos años)
 igualmente	adverb	likewise, equally; same to you
 jabón	noun	soap

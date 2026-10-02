@@ -90,8 +90,8 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 82 | tres | three | Tengo tres niños. | I have three children. | 173 | H/S |
 | 83 | adiós | goodbye | Bueno, adiós. | Well, bye. | 795 | S/S |
 | 84 | perdón | sorry; excuse me | Perdón, no puedo ir. | Sorry, I can't go. | 748 | S/S |
-| 85 | el señor | sir; Mr.; gentleman | Gracias, señor. | Thank you, sir. | 155 | S/S |
-| 86 | la señora | ma'am; Mrs.; lady | Buenos días, señora. | Good morning, ma'am. | 327 | S/S |
+| 85 | el señor · la señora | sir; Mr.; gentleman (señora: ma'am; Mrs.; lady) | Gracias, señor. | Thank you, sir. | 155 | S/S |
+| 86 | nos vemos (expression) | see you; bye | ¡Nos vemos! | See you! |  | S/S |
 | 87 | la mamá | mom | ¿Dónde está mamá? | Where's Mom? | 348 | S/S |
 | 88 | el papá | dad | Buenas noches, papá. | Good night, Dad. | 511 | S/S |
 | 89 | la familia | family | Mi familia está en México. | My family is in Mexico. | 212 | H/S |
@@ -102,7 +102,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 94 | el tiempo | time; weather | No tenemos tiempo. | We don't have time. | 81 | H/H |
 | 95 | el trabajo | work; job | Me gusta mucho mi trabajo. | I like my job very much. | 161 | H/H |
 | 96 | por qué (expression) | why | ¿Por qué no? | Why not? |  | S/H |
-| 97 | trabajar | to work | Tienes que trabajar más. | You have to work more. | 123 | S/H |
+| 97 | trabajar | to work | Él trabaja toda la noche. | He works all night. | 123 | S/H |
 | 98 | decir | to say, to tell | ¿Sabes qué quiero decir? | Do you know what I mean? | 28 | S/H |
 | 99 | vivir | to live | ¿Dónde vives? | Where do you live? | 124 | S/H |
 | 100 | lo siento (expression) | I'm sorry | ¡Lo siento mucho! | I'm really sorry! |  | S/H |
@@ -117,7 +117,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 104 | cuánto | how much | ¿Cuánto es? | How much is it? | 382 | S/S |
 | 105 | como | like, as | Habla como su papá. | He talks like his dad. | 33 | H/S |
 | 106 | le | to him, to her, to you (formal) | ¿Le gusta el café? | Do you like coffee? | 42 | H/S |
-| 107 | nos | us, to us, ourselves | Nos vemos mañana. | See you tomorrow. | 57 | H/S |
+| 107 | nos | us, to us, ourselves | Nos gusta. | We like it. | 57 | H/S |
 | 108 | otro | another; other | Otro café, por favor. | Another coffee, please. | 47 | H/H |
 | 109 | la cosa | thing | Tengo muchas cosas que hacer. | I have many things to do. | 103 | S/S |
 | 110 | cuando | when | Lo haremos cuando tengamos tiempo. | We'll do it when we have time. | 51 | H/H |
@@ -232,7 +232,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 219 | ocho | eight | Su hijo tiene ocho años. | His son is eight years old. | 836 | S/H |
 | 220 | nueve | nine | Dormí nueve horas. | I slept for nine hours. | 1162 | S/S |
 | 221 | diez | ten | Nos vemos a las diez. | See you at ten. | 604 | S/S |
-| 222 | aprender | to learn | Tienes que aprender más. | You have to learn more. | 404 | S/H |
+| 222 | aprender | to learn | Aprendí a vivir sin ella. | I learned to live without her. | 404 | S/H |
 | 223 | cuál | what; which (one) | ¿Cuál es su nombre, señor? | What is your name, sir? | 385 | S/H |
 | 224 | el lugar | place | Me gusta mucho este lugar. | I really like this place. | 133 | H/S |
 | 225 | el mundo | world | No lo haría por nada del mundo. | I wouldn't do it for anything in the world. | 131 | H/H |
@@ -270,7 +270,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 257 | frío | cold | ¿Me darías algo frío de beber? | Would you give me something cold to drink? | 1083 | H/H |
 | 258 | el calor | heat | ¡Qué calor hace! | It's so hot! | 1197 | S/H |
 | 259 | la tarde | afternoon; early evening | Vamos mañana por la tarde. | Let's go tomorrow afternoon. | 283 | S/H |
-| 260 | temprano | early | Mañana tengo que salir temprano. | Tomorrow I have to leave early. | 1053 | S/S |
+| 260 | temprano | early | Llegaste temprano. | You got here early. | 1053 | S/S |
 | 261 | ayer | yesterday | Ayer terminé el trabajo. | I finished the work yesterday. | 608 | S/H |
 | 262 | el mes | month | Solo nos vemos una vez al mes. | We only see each other once a month. | 279 | S/S |
 | 263 | el número | number | ¿Me das tu número? | Can I have your number? | 289 | H/S |
@@ -333,7 +333,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 320 | a veces (expression) | sometimes | A veces voy, a veces no. | Sometimes I go, sometimes I don't. |  | S/H |
 | 321 | otra vez (expression) | again | No pasará otra vez. | It won't happen again. |  | S/H |
 | 322 | de acuerdo (expression) | OK, all right; agreed | De acuerdo, lo haré de nuevo. | All right, I will do it again. |  | S/H |
-| 323 | claro que sí (expression) | of course, sure | Claro que sí, ahora mismo. | Of course, right away. |  | S/S |
+| 323 | la derecha | right (side) | Sí, es aquí a la derecha. | Yes, it's here on the right. | 973 | H/S |
 | 324 | tener que (expression) | to have to, must | Tengo que irme a dormir. | I have to go to sleep. |  | S/H |
 | 325 | hay que (expression) | one has to, it's necessary to | Hay que hacer algo. | Something has to be done. |  | S/S |
 | 326 | cuidar | to take care of, to look after | Ella cuida a mis hijos. | She takes care of my children. | 350 | S/H |
@@ -348,7 +348,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 335 | levantarse (reflexive) | to get up, to stand up | Siempre me levanto temprano. | I always get up early. | 447 | S/S |
 | 336 | acostarse (reflexive) | to go to bed; to lie down | ¿A qué hora te acuestas? | What time do you go to bed? | 1314 | S/S |
 | 337 | despertarse (reflexive) | to wake up | Cuando me desperté estaba triste. | When I woke up, I was sad. | 576 | S/H |
-| 338 | lavar | to wash | Lávate las manos, por favor. | Wash your hands, please. | 1212 | S/S |
+| 338 | lavar | to wash | Voy a lavar el carro. | I'm going to wash the car. | 1212 | S/S |
 | 339 | limpiar | to clean | ¿Y ahora quién limpia todo? | And now who's going to clean everything? | 706 | H/H |
 | 340 | cocinar | to cook | Ella tendrá que cocinar para todos. | She will have to cook for everyone. | 1060 | S/H |
 | 341 | vender | to sell | Tom quiere vender su carro. | Tom wants to sell his car. | 408 | S/S |
@@ -422,7 +422,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 409 | crear | to create | ¿Quién creó este juego? | Who created this game? | 221 | S/S |
 | 410 | la forma | way (of doing something); shape, form | No me gusta su forma de hablar. | I don't like the way she speaks. | 233 | H/H |
 | 411 | según | according to | Según ella, él no viene. | According to her, he isn't coming. | 429 | H/S |
-| 412 | el fin | end | ¡Buen fin de semana! | Have a nice weekend! | 261 | H/S |
+| 412 | el fin | end | Este es el fin. | This is the end. | 261 | H/S |
 | 413 | aún | still, yet | Aún era de noche. | It was still night. | 218 | H/H |
 | 414 | mantener | to keep, to maintain | Ella siempre mantiene su palabra. | She always keeps her word. | 256 | S/H |
 | 415 | el punto | point; dot; period (punctuation) | Ese es el punto. | That's the point. | 252 | S/S |
@@ -575,7 +575,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 557 | el paso | step | Aprender a escuchar es el primer paso. | Learning to listen is the first step. | 371 | S/S |
 | 558 | callarse (reflexive) | to go quiet, to be quiet; to shut up | Cuando el profesor entró, todos se callaron. | When the teacher came in, everyone went quiet. | 372 | S/S |
 | 559 | salvar | to save, to rescue | El doctor le salvó la vida. | The doctor saved his life. | 373 | S/S |
-| 560 | el plan | plan | ¿Tienes planes para el fin de semana? | Do you have plans for the weekend? | 378 | S/S |
+| 560 | el plan | plan | ¿Tienes planes para esta noche? | Do you have plans for tonight? | 378 | S/S |
 | 561 | echar | to throw out, to kick out; to throw | Lo echaron de la escuela. | He got kicked out of school. | 383 | S/S |
 | 562 | desear | to wish; to want (polite) | ¿Con quién desea hablar? | Who would you like to speak to? | 384 | S/H |
 | 563 | el sitio | place; site | Busco un sitio para dormir. | I'm looking for a place to sleep. | 391 | S/H |
@@ -706,7 +706,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 688 | antiguo | former, old (before a noun); ancient, antique | Ayer vi a mi antiguo jefe. | Yesterday I saw my old boss. | 647 | S/S |
 | 689 | el muchacho · la muchacha | guys (muchachos); boy, young man | ¿Qué dicen, muchachos? | What do you say, guys? | 648 | S/S |
 | 690 | el valor | courage; value | No tuve el valor de decirle la verdad. | I didn't have the courage to tell him the truth. | 652 | S/S |
-| 691 | merecer | to deserve | Todo el mundo se merece una segunda oportunidad. | Everyone deserves a second chance. | 653 | S/H |
+| 691 | merecer | to deserve | Te lo merecías. | You deserved it. | 653 | S/H |
 | 692 | el cariño | darling, honey; affection | Hola, cariño. | Hello, honey. | 654 | S/S |
 | 693 | vestirse (reflexive) | to get dressed | Espera, me visto y nos vamos. | Wait, I'll get dressed and then we'll go. | 657 | S/S |
 | 694 | guapo | good-looking; pretty, handsome | Ella es muy guapa. | She is very pretty. | 1275 | S/H |
@@ -1044,7 +1044,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 1026 | juzgar | to judge | Te juzgué mal. | I've misjudged you. | 1202 | S/S |
 | 1027 | la temporada | season (of a show, sport or period) | La nueva temporada del programa empieza el viernes. | The new season of the show starts on Friday. | 1203 | S/S |
 | 1028 | aprovechar | to take advantage of, to make the most of | Ella aprovechó cada oportunidad. | She took advantage of every opportunity. | 1210 | S/H |
-| 1029 | lavarse (reflexive) | to wash (oneself, a part of one's body) | Lávate las manos antes de comer. | Wash your hands before you eat. | 1212 | S/S |
+| 1029 | la farmacia | pharmacy, drugstore | ¿Hay una farmacia cerca? | Is there a pharmacy nearby? | 3673 | S/S |
 | 1030 | el esfuerzo | effort | Nada se consigue sin esfuerzo. | Nothing is achieved without effort. | 1218 | S/H |
 | 1031 | el límite | limit | Todo tiene su límite. | Everything has its limits. | 1220 | S/S |
 | 1032 | el secretario · la secretaria | secretary | Mi madre es secretaria. | My mother is a secretary. | 1221 | S/S |
@@ -1151,7 +1151,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 1133 | el compromiso | commitment, prior engagement | Lo siento, ya tengo otro compromiso. | Sorry, I already have another commitment. | 1468 | S/S |
 | 1134 | el ladrón · la ladrona | thief | El ladrón huyó. | The thief ran away. | 1470 | S/S |
 | 1135 | ignorar | to ignore | Me ignora cuando le hablo. | He ignores me when I talk to him. | 1472 | S/S |
-| 1136 | izquierdo | left | Me duele el pie izquierdo. | My left foot hurts. | 1475 | S/S |
+| 1136 | la pluma | pen; feather | ¿Tienes una pluma? | Do you have a pen? | 2991 | H/S |
 | 1137 | el asiento | seat | Tome asiento. | Have a seat. | 1476 | S/H |
 | 1138 | dañar | to damage, to harm | El sol puede dañar tus ojos. | The sun can damage your eyes. | 1481 | S/S |
 | 1139 | obviamente | obviously | Obviamente, él está equivocado. | Obviously he is wrong. | 1482 | S/S |
@@ -1336,7 +1336,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 1318 | de repente (expression) | suddenly, all at once | Todo sucedió de repente. | Everything happened all at once. |  | S/S |
 | 1319 | el plato | plate | ¿Cuántos platos tenemos? | How many plates do we have? | 1355 | S/S |
 | 1320 | el tratamiento | treatment | Estoy recibiendo tratamiento en el hospital. | I am receiving treatment at the hospital. | 1419 | S/S |
-| 1321 | herido | hurt, injured, wounded | ¿Estás herido? | Are you hurt? | 1441 | S/S |
+| 1321 | el tenedor | fork | Este tenedor está sucio. | This fork is dirty. | 5392 | S/S |
 | 1322 | abril | April | El frío duró hasta abril. | The cold lasted until April. | 1386 | S/S |
 | 1323 | la nieve | snow | Tenemos mucha nieve en esta época del año. | We have a lot of snow at this time of the year. | 2420 | S/H |
 | 1324 | impedir | to prevent, to stop (from) | ¿Qué le impidió venir? | What prevented him from coming? | 1447 | S/S |
@@ -1439,7 +1439,7 @@ All entries in actual teaching order (the order new cards appear). *Rank* is the
 | 1421 | el orgullo | pride | Las palabras hirieron su orgullo. | The words hurt his pride. | 1962 | S/H |
 | 1422 | la licencia | license | ¿Tienes una licencia de manejo? | Do you have a driver's license? | 1970 | S/S |
 | 1423 | la señorita | young lady; Miss | Señorita, ¿me atiende, por favor? | Miss, could you help me, please? | 3889 | S/S |
-| 1424 | la actriz | actress | Ella quiere ser actriz. | She wants to be an actress. | 1974 | S/S |
+| 1424 | el sobrino · la sobrina | nephew (sobrina: niece) | ¿Tienes sobrinos? | Do you have any nephews or nieces? | 2070 | S/S |
 | 1425 | hace (expression) | ago | Llegué a México hace dos años. | I arrived in Mexico two years ago. | 4490 | H/S |
 | 1426 | igualmente | likewise; same to you | ¡Gracias, igualmente! | Thanks, same to you! | 1989 | S/S |
 | 1427 | el jabón | soap | Lávate las manos con jabón. | Wash your hands with soap. | 4002 | S/S |

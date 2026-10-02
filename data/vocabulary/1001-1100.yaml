@@ -385,19 +385,20 @@
   usage: "Usually positive: making good use of time or a chance. Aprovechar que + verb = to use the fact that: Aprovecho que estás aquí."
   region: "At meals Mexicans say ¡Provecho! (Enjoy your meal); ¡Que aproveche! is also heard."
   tags: [everyday-verb]
-- id: "sfz-1029"
+- id: sfz-1503
   position: 1029
-  headword: "lavarse"
-  pos: "verb"
-  meaning: "to wash (oneself, a part of one's body)"
-  example: "Lávate las manos antes de comer."
-  target: "Lávate"
-  translation: "Wash your hands before you eat."
-  source: "authored"
-  translation_source: "authored"
-  forms: "me lavo (I wash) · te lavas · se lava · nos lavamos · se lavan"
-  usage: "With body parts Spanish uses the article, not my or your: Me lavo las manos. Lavarse los dientes = to brush your teeth."
-  tags: [reflexive, everyday-verb, body]
+  headword: "farmacia"
+  pos: noun
+  gender: f
+  display: "la farmacia"
+  meaning: "pharmacy, drugstore"
+  example: "¿Hay una farmacia cerca?"
+  target: "farmacia"
+  translation: "Is there a pharmacy nearby?"
+  source: tatoeba:1542238
+  translation_source: tatoeba:1078081
+  usage: "Stress the middle: far-MA-cia. In Mexico many pharmacies have a small doctor's office next door, un consultorio."
+  tags: [places, health]
 - id: "sfz-1030"
   position: 1030
   headword: "esfuerzo"

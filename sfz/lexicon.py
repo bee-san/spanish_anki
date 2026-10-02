@@ -83,6 +83,7 @@ SUBJECTS = {'yo', 'tú', 'él', 'ella', 'usted', 'nosotros', 'nosotras', 'ustede
 # Multiword headwords: list of token patterns. "@verb" matches any form of verb.
 EXPRESSIONS: dict[str, list[list[str]]] = {
     'por favor': [['por', 'favor']],
+    'nos vemos': [['nos', 'vemos']],
     'por qué': [['por', 'qué']],
     'lo siento': [['lo', 'siento']],
     'de nada': [['de', 'nada']],

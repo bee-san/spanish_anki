@@ -15,15 +15,15 @@ Generated from `data/curriculum/plan.tsv` (the selected, ordered headwords), `da
 - Personal and neuter pronouns are separate entries by person/number (*él*, *ella*, *ellos*, *esto*, *eso*), because they are distinct, very frequent words; their gender pairs share an entry (*ellos/ellas*, *nosotros/nosotras*).
 - Reflexive verbs and lexicalised expressions are entries only when they carry a distinct meaning; all are listed below so the 1,500 count stays transparent.
 
-## Reflexive verbs and expressions counted as entries (64)
+## Reflexive verbs and expressions counted as entries (63)
 
-por favor (#5), llamarse (#28), por qué (#96), lo siento (#100), quedarse (#144), así que (#154), irse (#191), de nada (#199), tal vez (#319), a veces (#320), otra vez (#321), de acuerdo (#322), claro que sí (#323), tener que (#324), hay que (#325), sentarse (#334), levantarse (#335), acostarse (#336), despertarse (#337), acordarse (#352), preocuparse (#470), casarse (#472), divertirse (#474), equivocarse (#476), o sea (#514), convertirse (#539), a pesar de (#555), callarse (#558), ni siquiera (#581), acercarse (#588), enterarse (#651), vestirse (#693), vale la pena (#702), encargarse (#711), costar trabajo (#736), despedirse (#806), alejarse (#811), dedicarse (#820), fijarse (#870), calmarse (#890), enamorarse (#938), mudarse (#962), lavarse (#1029), fin de semana (#1057), quejarse (#1062), a lo mejor (#1075), acostumbrarse (#1118), relajarse (#1201), por supuesto (#1274), sin embargo (#1293), darse cuenta (#1299), por eso (#1305), qué tal (#1312), de repente (#1318), de hecho (#1330), en serio (#1338), sobre todo (#1350), acerca de (#1356), por lo menos (#1366), más o menos (#1378), todo el mundo (#1390), hace (#1425), bañarse (#1460), apurarse (#1473)
+por favor (#5), llamarse (#28), nos vemos (#86), por qué (#96), lo siento (#100), quedarse (#144), así que (#154), irse (#191), de nada (#199), tal vez (#319), a veces (#320), otra vez (#321), de acuerdo (#322), tener que (#324), hay que (#325), sentarse (#334), levantarse (#335), acostarse (#336), despertarse (#337), acordarse (#352), preocuparse (#470), casarse (#472), divertirse (#474), equivocarse (#476), o sea (#514), convertirse (#539), a pesar de (#555), callarse (#558), ni siquiera (#581), acercarse (#588), enterarse (#651), vestirse (#693), vale la pena (#702), encargarse (#711), costar trabajo (#736), despedirse (#806), alejarse (#811), dedicarse (#820), fijarse (#870), calmarse (#890), enamorarse (#938), mudarse (#962), fin de semana (#1057), quejarse (#1062), a lo mejor (#1075), acostumbrarse (#1118), relajarse (#1201), por supuesto (#1274), sin embargo (#1293), darse cuenta (#1299), por eso (#1305), qué tal (#1312), de repente (#1318), de hecho (#1330), en serio (#1338), sobre todo (#1350), acerca de (#1356), por lo menos (#1366), más o menos (#1378), todo el mundo (#1390), hace (#1425), bañarse (#1460), apurarse (#1473)
 
-## Entries outside the top 2,500 frequency candidates (35)
+## Entries outside the top 2,500 frequency candidates (38)
 
 Included for everyday usefulness (topics under-represented in subtitles) or Latin American usage:
 
-fruta (#241, rank 2941), sed (#256, rank 3476), platicar (#389, rank 28259), ahorita (#390, rank 16779), jugo (#1065, rank 2946), frijol (#1079, rank 5191), tortilla (#1090, rank 5439), sopa (#1156, rank 2578), pescado (#1168, rank 4687), emocionado (#1225, rank 4586), picante (#1242, rank 4438), aburrido (#1272, rank 2926), refresco (#1292, rank 4956), pantalón (#1325, rank 3234), enojado (#1327, rank 5921), cuchara (#1335, rank 4721), vestido (#1342, rank 2627), boleto (#1346, rank 2653), verdura (#1362, rank 3902), otoño (#1363, rank 3072), helado (#1382, rank 2832), muerto (#1400, rank 2501), lentes (#1414, rank 4647), señorita (#1423, rank 3889), jabón (#1427, rank 4002), limpio (#1439, rank 2657), cuento (#1445, rank 2687), mascota (#1447, rank 2654), fiebre (#1489, rank 2565), pasaporte (#1490, rank 2566), guitarra (#1491, rank 2535), pastilla (#1497, rank 2537), serpiente (#1498, rank 2572), conejo (#1499, rank 2575), desconocido (#1500, rank 2601)
+fruta (#241, rank 2941), sed (#256, rank 3476), platicar (#389, rank 28259), ahorita (#390, rank 16779), farmacia (#1029, rank 3673), jugo (#1065, rank 2946), frijol (#1079, rank 5191), tortilla (#1090, rank 5439), pluma (#1136, rank 2991), sopa (#1156, rank 2578), pescado (#1168, rank 4687), emocionado (#1225, rank 4586), picante (#1242, rank 4438), aburrido (#1272, rank 2926), refresco (#1292, rank 4956), tenedor (#1321, rank 5392), pantalón (#1325, rank 3234), enojado (#1327, rank 5921), cuchara (#1335, rank 4721), vestido (#1342, rank 2627), boleto (#1346, rank 2653), verdura (#1362, rank 3902), otoño (#1363, rank 3072), helado (#1382, rank 2832), muerto (#1400, rank 2501), lentes (#1414, rank 4647), señorita (#1423, rank 3889), jabón (#1427, rank 4002), limpio (#1439, rank 2657), cuento (#1445, rank 2687), mascota (#1447, rank 2654), fiebre (#1489, rank 2565), pasaporte (#1490, rank 2566), guitarra (#1491, rank 2535), pastilla (#1497, rank 2537), serpiente (#1498, rank 2572), conejo (#1499, rank 2575), desconocido (#1500, rank 2601)
 
 ## Top-2,000 candidates not included, by reason
 
@@ -126,6 +126,10 @@ ellas (321)
 ### grouped under convertirse (1)
 
 convertir (323)
+
+### grouped under señor (el señor · la señora) (1)
+
+señora (327)
 
 ### grouped under niño (1)
 
@@ -291,9 +295,17 @@ nueva (1339)
 
 acostumbrar (1430)
 
+### grouped under herir (past participle) (1)
+
+herido (1441)
+
 ### grouped under viejo (1)
 
 vieja (1456)
+
+### grouped under izquierda (adjective form) (1)
+
+izquierdo (1475)
 
 ### grouped under saber (1)
 
@@ -326,3 +338,7 @@ aburrir (1844)
 ### grouped under novio (1)
 
 novia (1863)
+
+### grouped under actor (el actor · la actriz) (1)
+
+actriz (1974)

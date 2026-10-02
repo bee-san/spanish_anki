@@ -1186,7 +1186,8 @@
   translation: "It's on the left."
   source: tatoeba:2781395
   translation_source: tatoeba:2780776
-  usage: "a la izquierda = on/to the left. The adjective agrees: la mano izquierda, el pie izquierdo. Opposite: la derecha."
+  forms: "a la izquierda (on/to the left) · izquierdo, izquierda (left, adjective): el pie izquierdo, la mano izquierda"
+  usage: "a la izquierda = on or to the left. As an adjective it agrees and follows the noun: el pie izquierdo. Opposite: la derecha."
   tags: [places, movement]
 - id: sfz-0987
   position: 987

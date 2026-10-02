@@ -119,3 +119,44 @@ def test_sources_are_declared(entries):
     for entry in entries:
         assert pattern.fullmatch(str(entry['source'])), entry['id']
         assert pattern.fullmatch(str(entry['translation_source'])), entry['id']
+
+
+# Headword pairs that Wiktionary relates by gender, number, participle, diminutive or comparison
+# but that are distinct lexemes for a learner (reviewed in the duplicate audit; see docs/SELECTION.md).
+ALLOWED_RELATED = {
+    ('él', 'ella'), ('ella', 'él'), ('ellos', 'él'), ('ellos', 'ella'), ('usted', 'ustedes'), ('ustedes', 'usted'),
+    ('este', 'aquel'), ('ese', 'este'), ('ese', 'aquel'), ('aquel', 'este'), ('eso', 'esto'), ('lo', 'el'),
+    ('mamá', 'papá'), ('papá', 'mamá'), ('madre', 'padre'), ('padre', 'madre'), ('música', 'músico'),
+    ('cara', 'caro'), ('lista', 'listo'), ('política', 'político'), ('práctica', 'práctico'),
+    ('comida', 'comer'), ('abierto', 'abrir'), ('muerto', 'morir'), ('cuidado', 'cuidar'), ('pescado', 'pescar'),
+    ('medida', 'medir'), ('resultado', 'resultar'), ('ahorita', 'ahora'), ('mejor', 'bueno'), ('mejor', 'bien'),
+    ('peor', 'malo'), ('peor', 'mal'), ('mayor', 'grande'), ('mayor', 'viejo'), ('nos', 'no'),
+    ('derecha', 'derecho'),  # la derecha (right side) vs el derecho (a right; straight ahead)
+    ('sed', 'ser'),  # homograph: la sed (thirst) vs sed (Spain-only vosotros command of ser)
+}
+VARIANT_TAGS = {'feminine', 'masculine', 'plural', 'participle', 'diminutive', 'comparative', 'superlative'}
+
+
+def test_no_gender_number_or_participle_duplicates(plan):
+    heads = [p['headword'] for p in plan]
+    head_set = set(heads)
+    lex = Lexicon.cached(heads)
+    found = set()
+    for head in heads:
+        if ' ' in head:
+            continue
+        for lemma, _, tags in lex.forms.get(head, []):
+            reflexive = head == lemma + 'se'  # checked by test_reflexive_entries_have_a_distinct_meaning
+            if (lemma in head_set and lemma != head and not reflexive and VARIANT_TAGS & set(tags)
+                    and 'alt-of' not in tags):
+                found.add((head, lemma))
+    assert found <= ALLOWED_RELATED, sorted(found - ALLOWED_RELATED)
+
+
+def test_reflexive_entries_have_a_distinct_meaning(entries):
+    by_head = {e['headword']: e for e in entries}
+    allowed = {'llamarse', 'quedarse', 'irse'}  # be called / stay / leave: distinct from llamar, quedar, ir
+    for entry in entries:
+        head = entry['headword']
+        if entry['pos'] == 'verb' and head.endswith('se') and head[:-2] in by_head:
+            assert head in allowed, head

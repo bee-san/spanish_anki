@@ -1,0 +1,8 @@
+# Entry ids are permanent and never reused. These were retired before the v1.0.0 release
+# by the duplicate audit (README §3: group gender variants, conjugations and repeated senses).
+- {id: sfz-0086, headword: señora, merged_into: sfz-0085 (señor · señora), reason: "gender variant of señor"}
+- {id: sfz-0323, headword: claro que sí, merged_into: sfz-0183 (claro), reason: "transparent once claro (of course) is known"}
+- {id: sfz-1029, headword: lavarse, merged_into: sfz-0338 (lavar), reason: "ordinary reflexive use of lavar, no distinct meaning"}
+- {id: sfz-1136, headword: izquierdo, merged_into: sfz-0986 (izquierda), reason: "adjective form of the same word"}
+- {id: sfz-1321, headword: herido, merged_into: sfz-0862 (herir), reason: "regular past participle of herir"}
+- {id: sfz-1424, headword: actriz, merged_into: sfz-1130 (actor · actriz), reason: "feminine form already shown with actor"}

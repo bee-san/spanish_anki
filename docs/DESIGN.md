@@ -90,7 +90,7 @@ Preset: 3 new cards/day, 9,999 reviews/day, gather by ascending position, sort i
 | Question | Decision |
 | --- | --- |
 | Data format | YAML files in `data/vocabulary/` (one list, split by position), validated by `tools/check.py`. |
-| Entry grouping | One entry per lexeme; personal and neuter pronouns separate; gender pairs share an entry; reflexive verbs and expressions only with a distinct meaning (64, all listed in SELECTION.md). |
+| Entry grouping | One entry per lexeme; personal and neuter pronouns separate; gender pairs share an entry; reflexive verbs and expressions only with a distinct meaning (63, all listed in SELECTION.md); duplicate audit and retired ids in `data/curriculum/retired-ids.yaml`. |
 | Example sources | Tatoeba first when the sentence fits the sense and progression; otherwise written for the deck. |
 | Human word audio | Lingua Libre speakers with documented Mexican or Latin American variety (not listed in the README's research, but free and attributable). |
 | Human sentence audio | Only Tatoeba's Chilean contributor qualifies (licence + documented variety). |

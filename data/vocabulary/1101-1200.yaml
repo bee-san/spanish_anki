@@ -486,19 +486,21 @@
   forms: "ignoro · ignoras · ignora · ignoramos · ignoran · ignoré (I ignored)"
   usage: "In formal Spanish it also means not to know: Ignoro la respuesta = I don't know the answer. Related: ignorante (ignorant)."
   tags: [everyday-verb]
-- id: sfz-1136
+- id: sfz-1504
   position: 1136
-  headword: izquierdo
-  pos: adjective
-  meaning: "left"
-  example: "Me duele el pie izquierdo."
-  target: "izquierdo"
-  translation: "My left foot hurts."
-  source: authored
-  translation_source: authored
-  forms: "izquierdo · izquierda · izquierdos · izquierdas"
-  usage: "Goes after the noun: la mano izquierda. For directions use the noun: a la izquierda = on / to the left. Opposite: derecho."
-  tags: [description, body]
+  headword: "pluma"
+  pos: noun
+  gender: f
+  display: "la pluma"
+  meaning: "pen; feather"
+  example: "¿Tienes una pluma?"
+  target: "pluma"
+  translation: "Do you have a pen?"
+  source: tatoeba:611412
+  translation_source: adapted from tatoeba:2301
+  usage: "In Mexico la pluma is the everyday word for a pen; it also means a feather."
+  region: "Mexico: pluma. Spain: bolígrafo (boli). Peru and much of Central America: lapicero. Argentina: birome."
+  tags: [school, work]
 - id: sfz-1137
   position: 1137
   headword: asiento
@@ -976,7 +978,7 @@
   translation_source: authored
   forms: "guío (I guide) · guías · guía · guiamos · guían · guie (I guided) · guio"
   usage: "The u is silent: guío sounds like “GHEE-o”. Past guie and guio take no accent. el / la guía = the guide (person); la guía = guidebook."
-  resolve: {señora: señora}
+  resolve: {señora: señor}
   tags: [movement, everyday-verb]
 - id: sfz-1172
   position: 1172

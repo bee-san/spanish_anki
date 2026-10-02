@@ -271,18 +271,21 @@
   usage: "On its own, De acuerdo = OK, agreed. estar de acuerdo = to agree: Estoy de acuerdo contigo."
   region: "Spain's ¡Vale! is not used for OK in Mexico; informal Mexican alternatives are sale and va."
   tags: [expression, communication]
-- id: sfz-0323
+- id: sfz-1502
   position: 323
-  headword: "claro que sí"
-  pos: expression
-  meaning: "of course, sure"
-  example: "Claro que sí, ahora mismo."
-  target: "Claro que sí"
-  translation: "Of course, right away."
-  source: tatoeba:13477711
-  translation_source: tatoeba:13477718
-  usage: "A warm, emphatic yes. The opposite is claro que no (of course not). ahora mismo = right now."
-  tags: [expression, communication]
+  headword: "derecha"
+  pos: noun
+  gender: f
+  display: "la derecha"
+  meaning: "right (side)"
+  example: "Sí, es aquí a la derecha."
+  target: "derecha"
+  translation: "Yes, it's here on the right."
+  source: tatoeba:1427805
+  translation_source: adapted from tatoeba:403091
+  forms: "a la derecha (on/to the right) · la mano derecha (the right hand)"
+  usage: "a la derecha = on or to the right. Don't confuse it with derecho: a right (tener derecho) or straight ahead (siga derecho)."
+  tags: [places, movement]
 - id: sfz-0324
   position: 324
   headword: "tener que"
@@ -471,13 +474,13 @@
   headword: "lavar"
   pos: verb
   meaning: "to wash"
-  example: "Lávate las manos, por favor."
-  target: "Lávate"
-  translation: "Wash your hands, please."
+  example: "Voy a lavar el carro."
+  target: "lavar"
+  translation: "I'm going to wash the car."
   source: authored
   translation_source: authored
-  forms: "lavo (I wash) · lavas · lava · lavamos · lavan"
-  usage: "With body parts Spanish uses the article, not your: Lávate las manos. lavarse = to wash oneself; lavar = to wash something: lavar el carro."
+  forms: "lavo (I wash) · lavas · lava · lavamos · lavan · lavarse (to wash yourself): me lavo, te lavas, se lava"
+  usage: "lavar = to wash something: lavar la ropa. To wash yourself, add the pronoun: Lávate las manos = Wash your hands (the article, not your, with body parts)."
   tags: [everyday-verb, home, body]
 - id: sfz-0339
   position: 339

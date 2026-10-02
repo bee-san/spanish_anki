@@ -1235,11 +1235,11 @@
   headword: "merecer"
   pos: "verb"
   meaning: "to deserve"
-  example: "Todo el mundo se merece una segunda oportunidad."
-  target: "se merece"
-  translation: "Everyone deserves a second chance."
-  source: "tatoeba:3004"
-  translation_source: "tatoeba:2198"
+  example: "Te lo merecías."
+  target: "merecías"
+  translation: "You deserved it."
+  source: tatoeba:1690829
+  translation_source: tatoeba:1690605
   forms: "merezco (I deserve) · mereces · merece · merecemos · merecen"
   usage: "Like conocer, yo adds z: merezco. merecer and merecerse mean the same: Te lo mereces = You deserve it."
   tags: [everyday-verb]

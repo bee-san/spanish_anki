@@ -25,6 +25,13 @@ excluded:
     federal tribunal gobernador embajador duque conde majestad emperador imperio reino alcalde
 grouped:
   # variant form: headword it belongs to
+  señora: "señor (el señor · la señora)"
+  izquierdo: "izquierda (adjective form)"
+  herido: "herir (past participle)"
+  actriz: "actor (el actor · la actriz)"
+  lavarse: "lavar (reflexive use)"
+  claro que sí: "claro (transparent once claro = of course)"
+  sobrina: sobrino
   del: "de + el (contraction)"
   al: "a + el (contraction)"
   la: "el (article) / lo (pronoun)"

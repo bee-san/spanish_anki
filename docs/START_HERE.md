@@ -60,7 +60,7 @@ Your first three cards are **hola**, **gracias** and **sí**.
 
 ## 5. About the recordings
 
-- **Word recordings:** 258 words are recorded by Lingua Libre volunteers — 254 by two Mexican speakers, 4 by speakers from Costa Rica and Peru. The other 1,242 use a clearly labelled Mexican synthetic voice (Microsoft *Dalia*).
+- **Word recordings:** 260 words are recorded by Lingua Libre volunteers — 256 by two Mexican speakers, 4 by speakers from Costa Rica and Peru. The other 1,240 use a clearly labelled Mexican synthetic voice (Microsoft *Dalia*).
 - **Sentence recordings:** 542 sentences are recorded by a native Chilean speaker from Tatoeba (his recording matches the sentence exactly); the other 958 use the same Mexican synthetic voice.
 - Labels on every card tell you which is which. Chilean and Mexican Spanish share the key features below (s for c/z, y for ll); Chilean speech is often faster and may soften s at the end of syllables.
 

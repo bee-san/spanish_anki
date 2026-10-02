@@ -25,6 +25,8 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA = ROOT / 'media'
+CACHE = ROOT / '.cache' / 'asr'
+VERSION = 'small-int8-b5-v2'  # bump when the decoding procedure changes
 FFMPEG = os.environ.get('FFMPEG', 'ffmpeg')
 NUMBERS = {'0': 'cero', '1': 'uno', '2': 'dos', '3': 'tres', '4': 'cuatro', '5': 'cinco', '6': 'seis', '7': 'siete',
            '8': 'ocho', '9': 'nueve', '10': 'diez', '20': 'veinte', '100': 'cien', '1000': 'mil'}
@@ -65,8 +67,22 @@ def main() -> None:
     from faster_whisper import WhisperModel
     parser = argparse.ArgumentParser()
     parser.add_argument('--only', nargs='*')
+    parser.add_argument('--seed-from', type=Path, help='store results of an earlier full report in the cache')
     args = parser.parse_args()
     manifest = json.loads((ROOT / 'data' / 'media-manifest.json').read_text(encoding='utf-8'))
+    CACHE.mkdir(parents=True, exist_ok=True)
+    if args.seed_from:
+        # Results are keyed by the processed clip's SHA-256, so they stay valid for unchanged audio.
+        old = json.loads(Path(args.seed_from).read_text(encoding='utf-8'))
+        sha_of = {(r['entry_id'], r['role'], r['spoken_text']): r['sha256'] for r in json.loads(
+            Path(args.seed_from).with_name('asr-manifest-snapshot.json').read_text(encoding='utf-8'))}
+        stored = 0
+        for row in old['results']:
+            sha = sha_of.get((row['entry_id'], row['role'], row['expected']))
+            if sha:
+                (CACHE / f'{VERSION}-{sha}.json').write_text(json.dumps(row, ensure_ascii=False))
+                stored += 1
+        print(f'seeded {stored} cached results')
     if args.only:
         manifest = [r for r in manifest if r['entry_id'] in set(args.only)]
     model = WhisperModel('small', device='cpu', compute_type='int8', cpu_threads=4, num_workers=4)
@@ -77,6 +93,16 @@ def main() -> None:
         return ' '.join(s.text.strip() for s in segments).strip()
 
     def run(record):
+        cached = CACHE / f"{VERSION}-{record['sha256']}.json"
+        if cached.exists():
+            row = json.loads(cached.read_text(encoding='utf-8'))
+            if row['expected'] == record['spoken_text']:
+                return {**row, 'entry_id': record['entry_id'], 'position': record['position'], 'kind': record['kind']}
+        result = transcribe(record)
+        cached.write_text(json.dumps(result, ensure_ascii=False))
+        return result
+
+    def transcribe(record):
         audio = load(MEDIA / record['filename'])
         heard = decode(audio)
         score = similarity(record['spoken_text'], heard)

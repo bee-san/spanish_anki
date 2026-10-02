@@ -4,7 +4,7 @@ This is a personal study deck kept in a private repository. Every source below a
 
 | Source | Used for | Licence | Attribution |
 | --- | --- | --- | --- |
-| [Tatoeba](https://tatoeba.org) sentences and English translations | 1,164 example sentences (verbatim or adapted) and 1,152 translations | CC BY 2.0 FR | Sentence number and contributor on every card; links to `tatoeba.org/en/sentences/show/<id>`. Adapted sentences are marked “adapted from”. |
+| [Tatoeba](https://tatoeba.org) sentences and English translations | 1,170 example sentences (verbatim or adapted) and 1,159 translations | CC BY 2.0 FR | Sentence number and contributor on every card; links to `tatoeba.org/en/sentences/show/<id>`. Adapted sentences are marked “adapted from”. |
 | Tatoeba audio by **marcelostockle** (Chile) | Human sentence recordings | CC BY-NC 4.0 (non-commercial; this deck is personal and non-commercial) | Speaker, licence and sentence link on each card and in the media manifest. Processing: silence trimmed, linear gain, padding. |
 | [Lingua Libre](https://lingualibre.org) recordings on Wikimedia Commons by **Precision27** (Mexico), **Sinaloa** (Mexico), **Rubýñ** (Costa Rica), **MiguelAlanCS** (Peru) | Human word recordings | CC BY 4.0 or CC0 (checked per file) | Speaker, licence and Commons file link on each card and in the manifest. Processing as above. CC BY-SA files would share alike; none were needed. |
 | Microsoft Edge neural text-to-speech via [edge-tts](https://github.com/rany2/edge-tts) 7.2.8 (LGPL-3.0 tool) — voice `es-MX-DaliaNeural` | Synthetic word and sentence audio where no suitable human recording exists | Generated for personal, non-commercial study; not redistributed outside this private repository | Labelled *Synthetic · Mexican Spanish voice (Microsoft Dalia)* on every card and in the manifest. |
@@ -19,4 +19,4 @@ This is a personal study deck kept in a private repository. Every source below a
 
 Not used, with reasons, in [docs/RESEARCH.md](docs/RESEARCH.md): Tatoeba recordings by Spain-based or unlicensed contributors, Lingua Libre speakers without a documented variety, Forvo, SpanishPod101, Lingopolo, and the AnkiWeb shared decks.
 
-Written content (meanings, usage notes, 336 example sentences and 348 translations) was drafted for this deck with AI assistance and checked by automated tools and a second, independent AI review; native-speaker proofreading is pending (see [docs/VALIDATION.md](docs/VALIDATION.md)).
+Written content (meanings, usage notes, 330 example sentences and 341 translations) was drafted for this deck with AI assistance and checked by automated tools and a second, independent AI review; native-speaker proofreading is pending (see [docs/VALIDATION.md](docs/VALIDATION.md)).
