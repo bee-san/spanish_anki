@@ -1,0 +1,1289 @@
+# Spanish From Zero · canonical vocabulary, positions 1–100 (introduction stage).
+# Field reference: docs/DATA.md. `id` is stable and never reused; `position` is the teaching order.
+- id: sfz-0001
+  position: 1
+  headword: hola
+  pos: interjection
+  meaning: hello, hi
+  example: "¡Hola!"
+  target: "Hola"
+  translation: "Hello!"
+  source: tatoeba:1502706
+  translation_source: tatoeba:373330
+  usage: "Use it with anyone, at any time of day. The h is silent: say “ola”."
+  tags: [greetings]
+- id: sfz-0002
+  position: 2
+  headword: gracias
+  pos: interjection
+  meaning: thank you, thanks
+  example: "¡Gracias!"
+  target: "Gracias"
+  translation: "Thank you!"
+  source: tatoeba:382058
+  translation_source: tatoeba:374827
+  usage: "Muchas gracias = thank you very much. The usual reply is de nada (you're welcome)."
+  tags: [greetings]
+- id: sfz-0003
+  position: 3
+  headword: sí
+  pos: adverb
+  meaning: "yes"
+  example: "Sí, gracias."
+  target: "Sí"
+  translation: "Yes, thank you."
+  source: authored
+  translation_source: authored
+  usage: "With an accent, sí means yes. Without one, si means if."
+  tags: [greetings]
+- id: sfz-0004
+  position: 4
+  headword: "no"
+  pos: adverb
+  meaning: no; not
+  example: "No, gracias."
+  target: "No"
+  translation: "No, thank you."
+  source: tatoeba:465492
+  translation_source: tatoeba:31390
+  usage: "Before a verb, no means not: No sé = I don't know."
+  tags: [greetings]
+- id: sfz-0005
+  position: 5
+  headword: por favor
+  pos: expression
+  meaning: please
+  example: "Sí, por favor."
+  target: "por favor"
+  translation: "Yes, please."
+  source: tatoeba:687875
+  translation_source: tatoeba:687874
+  usage: "Put it at the start or the end of a request."
+  tags: [greetings, expression]
+- id: sfz-0006
+  position: 6
+  headword: ser
+  pos: verb
+  meaning: to be (who or what someone or something is)
+  example: "Hola, soy Ana."
+  target: "soy"
+  translation: "Hi, I'm Ana."
+  source: authored
+  translation_source: authored
+  forms: "soy (I am) · eres (you are) · es (he/she/it is; you are, formal) · somos (we are) · son (they are; you all are)"
+  usage: "ser describes identity, origin and what something is like. Spanish has a second verb for “to be”, estar, which you meet soon."
+  more: "Past: fui, fue (was); era (used to be, was). The subject is usually dropped because the verb ending shows it: Soy Ana, not Yo soy Ana."
+  tags: [core-verb]
+- id: sfz-0007
+  position: 7
+  headword: yo
+  pos: pronoun
+  meaning: I
+  example: "Soy yo."
+  target: "yo"
+  translation: "It's me."
+  source: tatoeba:503555
+  translation_source: tatoeba:42400
+  usage: "Spanish usually leaves out yo, because the verb already shows who: Soy Ana. Use yo for emphasis or contrast, as here."
+  tags: [pronoun, people]
+- id: sfz-0008
+  position: 8
+  headword: tú
+  pos: pronoun
+  meaning: you (informal, one person)
+  example: "¿Eres tú?"
+  target: "tú"
+  translation: "Is that you?"
+  source: tatoeba:1469372
+  translation_source: tatoeba:1804760
+  usage: "tú is the informal you for friends, family, children and people your age. With an accent it means you; tu without an accent means your."
+  region: "In Argentina and parts of Central America vos is used instead of tú."
+  tags: [pronoun, people]
+- id: sfz-0009
+  position: 9
+  headword: bien
+  pos: adverb
+  meaning: well, fine
+  example: "Bien, gracias."
+  target: "Bien"
+  translation: "Fine, thanks."
+  source: tatoeba:5085818
+  translation_source: authored
+  usage: "bien is an adverb (well); the adjective “good” is bueno. Estoy bien = I'm fine."
+  tags: [greetings, description]
+- id: sfz-0010
+  position: 10
+  headword: "y"
+  pos: conjunction
+  meaning: and
+  example: "¿Y tú?"
+  target: "Y"
+  translation: "And you?"
+  source: tatoeba:524691
+  translation_source: tatoeba:524168
+  usage: "Before a word that starts with an “ee” sound (i-, hi-), y becomes e: padres e hijos."
+  tags: [function-word]
+- id: sfz-0011
+  position: 11
+  headword: estar
+  pos: verb
+  meaning: to be (how or where someone or something is)
+  example: "Estoy bien, gracias."
+  target: "Estoy"
+  translation: "I'm fine, thank you."
+  source: tatoeba:493008
+  translation_source: tatoeba:65115
+  forms: "estoy (I am) · estás (you are) · está (he/she/it is; you are, formal) · estamos (we are) · están (they are; you all are)"
+  usage: "estar is for states and location: Estoy bien, Estoy en casa. ser is for identity and description: Soy Ana."
+  more: "A useful test: if it answers “how?” or “where?”, use estar. Exceptions exist: events take ser (La fiesta es aquí)."
+  tags: [core-verb]
+- id: sfz-0012
+  position: 12
+  headword: muy
+  pos: adverb
+  meaning: very
+  example: "Muy bien, gracias."
+  target: "Muy"
+  translation: "Very well, thank you."
+  source: tatoeba:464309
+  translation_source: adapted from tatoeba:464308
+  usage: "muy goes before an adjective or adverb: muy bien, muy grande. “Very much” is mucho, not muy."
+  tags: [function-word, description]
+- id: sfz-0013
+  position: 13
+  headword: qué
+  pos: pronoun
+  meaning: what
+  example: "¿Qué es?"
+  target: "Qué"
+  translation: "What is it?"
+  source: tatoeba:1617999
+  translation_source: tatoeba:42849
+  usage: "qué (with accent) asks a question or exclaims: ¡Qué bueno! = How nice! que without an accent means that."
+  tags: [question]
+- id: sfz-0014
+  position: 14
+  headword: esto
+  pos: pronoun
+  meaning: this (thing)
+  example: "¿Qué es esto?"
+  target: "esto"
+  translation: "What is this?"
+  source: tatoeba:449942
+  translation_source: tatoeba:392210
+  usage: "esto points to a thing or idea and never goes before a noun. Before a noun use este: este café."
+  tags: [function-word]
+- id: sfz-0015
+  position: 15
+  headword: agua
+  pos: noun
+  gender: el-f
+  display: el agua
+  meaning: water
+  example: "Agua, por favor."
+  target: "Agua"
+  translation: "Water, please."
+  source: tatoeba:2097500
+  translation_source: tatoeba:2132096
+  usage: "agua is feminine, but takes el in the singular because it starts with a stressed a: el agua fría, but las aguas."
+  tags: [food-drink]
+- id: sfz-0016
+  position: 16
+  headword: café
+  pos: noun
+  gender: m
+  display: el café
+  meaning: coffee
+  example: "¿Café? Sí, por favor."
+  target: "Café"
+  translation: "Coffee? Yes, please."
+  source: authored
+  translation_source: authored
+  usage: "The stress falls on the last syllable, shown by the accent: ca-FÉ. In Mexico café is also the colour brown."
+  tags: [food-drink]
+- id: sfz-0017
+  position: 17
+  headword: querer
+  pos: verb
+  meaning: to want; to love (a person)
+  example: "Quiero agua, por favor."
+  target: "Quiero"
+  translation: "I'd like some water, please."
+  source: authored
+  translation_source: authored
+  forms: "quiero (I want) · quieres (you want) · quiere (he/she wants; you want, formal) · queremos · quieren"
+  usage: "With things, querer means to want; with people it means to love: Te quiero = I love you. The stem changes e → ie: querer → quiero."
+  tags: [core-verb]
+- id: sfz-0018
+  position: 18
+  headword: un
+  pos: article
+  meaning: a, an
+  example: "¿Quieres un café?"
+  target: "un"
+  translation: "Would you like a coffee?"
+  source: tatoeba:3883676
+  translation_source: tatoeba:3255730
+  forms: "un (masculine) · una (feminine) · unos, unas (some)"
+  usage: "un goes with masculine nouns (un café), una with feminine nouns (una casa)."
+  tags: [function-word]
+- id: sfz-0019
+  position: 19
+  headword: bueno
+  pos: adjective
+  meaning: good; tasty (food)
+  example: "Esto está muy bueno."
+  target: "bueno"
+  translation: "This is very good."
+  source: tatoeba:483383
+  translation_source: tatoeba:55871
+  forms: "bueno, buena, buenos, buenas · buen before a masculine noun: un buen día"
+  usage: "With estar it often means tasty. Bueno alone can mean “OK, well…”."
+  region: "In Mexico people answer the phone with ¿Bueno?"
+  tags: [description]
+- id: sfz-0020
+  position: 20
+  headword: el
+  pos: article
+  meaning: the
+  example: "El café es muy bueno."
+  target: "El"
+  translation: "The coffee is very good."
+  source: authored
+  translation_source: authored
+  forms: "el (masculine) · la (feminine) · los, las (plural) · a + el = al · de + el = del"
+  usage: "Every noun is masculine or feminine; learn each noun with el or la. Without an accent el means the; él means he."
+  tags: [function-word]
+- id: sfz-0021
+  position: 21
+  headword: mi
+  pos: determiner
+  meaning: my
+  example: "Es mi café."
+  target: "mi"
+  translation: "It's my coffee."
+  source: authored
+  translation_source: authored
+  forms: "mi (one thing) · mis (more than one): mis amigos"
+  usage: "mi without an accent means my; mí with an accent means me after a preposition: para mí."
+  tags: [function-word]
+- id: sfz-0022
+  position: 22
+  headword: casa
+  pos: noun
+  gender: f
+  display: la casa
+  meaning: house; home
+  example: "Es mi casa."
+  target: "casa"
+  translation: "It's my house."
+  source: authored
+  translation_source: authored
+  usage: "en casa = at home; a casa = (to) home, with no article."
+  tags: [home]
+- id: sfz-0023
+  position: 23
+  headword: en
+  pos: preposition
+  meaning: in, at, on
+  example: "Estoy en casa."
+  target: "en"
+  translation: "I'm at home."
+  source: tatoeba:1013884
+  translation_source: tatoeba:404046
+  usage: "en covers English in, at and on: en casa (at home), en la mesa (on the table)."
+  tags: [function-word]
+- id: sfz-0024
+  position: 24
+  headword: tu
+  pos: determiner
+  meaning: your (informal)
+  example: "Mi casa es tu casa."
+  target: "tu"
+  translation: "My home is your home."
+  source: tatoeba:487514
+  translation_source: tatoeba:1134064
+  forms: "tu (one thing) · tus (more than one)"
+  usage: "tu (no accent) = your; tú (accent) = you. Mi casa es tu casa is a common way to say “make yourself at home”."
+  tags: [function-word]
+- id: sfz-0025
+  position: 25
+  headword: tener
+  pos: verb
+  meaning: to have
+  example: "¿Tienes café?"
+  target: "Tienes"
+  translation: "Do you have any coffee?"
+  source: authored
+  translation_source: authored
+  forms: "tengo (I have) · tienes · tiene · tenemos · tienen"
+  usage: "Spanish also uses tener for age and some feelings: Tengo 20 años (I'm 20), Tengo sed (I'm thirsty)."
+  tags: [core-verb]
+- id: sfz-0026
+  position: 26
+  headword: hay
+  pos: verb
+  meaning: there is, there are
+  example: "No hay agua."
+  target: "hay"
+  translation: "There's no water."
+  source: tatoeba:1672070
+  translation_source: tatoeba:1349700
+  usage: "One form for singular and plural: Hay un café, Hay dos cafés. It comes from haber. Past: había (there was/were)."
+  tags: [core-verb]
+- id: sfz-0027
+  position: 27
+  headword: cómo
+  pos: adverb
+  meaning: how
+  example: "Hola, ¿cómo estás?"
+  target: "cómo"
+  translation: "Hi, how are you?"
+  source: tatoeba:473456
+  translation_source: tatoeba:473177
+  usage: "Question words carry an accent: ¿cómo?, ¿qué?, ¿dónde? ¿Cómo? alone also means “Sorry, what did you say?”"
+  tags: [question, greetings]
+- id: sfz-0028
+  position: 28
+  headword: llamarse
+  pos: verb
+  meaning: to be called, to be named
+  example: "Me llamo Jack."
+  target: "Me llamo"
+  translation: "My name is Jack."
+  source: tatoeba:2822
+  translation_source: tatoeba:1646
+  forms: "me llamo (my name is) · te llamas · se llama · nos llamamos · se llaman"
+  usage: "Literally “I call myself Jack”. Ask a name with ¿Cómo te llamas? (informal) or ¿Cómo se llama? (formal)."
+  more: "A reflexive verb: the pronoun (me, te, se…) refers back to the subject. Without the pronoun, llamar means to call."
+  tags: [greetings, reflexive]
+- id: sfz-0029
+  position: 29
+  headword: nombre
+  pos: noun
+  gender: m
+  display: el nombre
+  meaning: name
+  example: "Mi nombre es Luis."
+  target: "nombre"
+  translation: "My name is Luis."
+  source: tatoeba:435821
+  translation_source: tatoeba:716144
+  usage: "Me llamo Luis is the more everyday way to give your name."
+  tags: [greetings, people]
+- id: sfz-0030
+  position: 30
+  headword: usted
+  pos: pronoun
+  meaning: you (formal, one person)
+  example: "¿Cómo está usted?"
+  target: "usted"
+  translation: "How are you?"
+  source: tatoeba:1308776
+  translation_source: adapted from tatoeba:1285339
+  usage: "Use usted with strangers, older people and in service settings. It takes the same verb form as él and ella: usted está."
+  tags: [pronoun, people]
+- id: sfz-0031
+  position: 31
+  headword: mucho
+  pos: adjective
+  meaning: a lot (of), much, many
+  example: "¡Muchas gracias!"
+  target: "Muchas"
+  translation: "Thank you very much!"
+  source: tatoeba:2755
+  translation_source: tatoeba:1564
+  forms: "mucho, mucha, muchos, muchas"
+  usage: "Before a noun it matches the noun: mucho café, mucha agua, muchas gracias. After a verb it means a lot: Como mucho."
+  tags: [description, function-word]
+- id: sfz-0032
+  position: 32
+  headword: él
+  pos: pronoun
+  meaning: he; him (after a preposition)
+  example: "Él estaba en casa."
+  target: "Él"
+  translation: "He was at home."
+  source: tatoeba:497517
+  translation_source: tatoeba:294390
+  usage: "él (accent) = he; el (no accent) = the. After a preposition él means him: con él (with him)."
+  tags: [pronoun, people]
+- id: sfz-0033
+  position: 33
+  headword: ella
+  pos: pronoun
+  meaning: she; her (after a preposition)
+  example: "Ella es Ana."
+  target: "Ella"
+  translation: "This is Ana."
+  source: tatoeba:6150919
+  translation_source: authored
+  usage: "Ella es Ana literally means “She is Ana”, a natural way to introduce someone. After a preposition ella means her: con ella."
+  tags: [pronoun, people]
+- id: sfz-0034
+  position: 34
+  headword: de
+  pos: preposition
+  meaning: of, from
+  example: "Soy de México."
+  target: "de"
+  translation: "I'm from Mexico."
+  source: authored
+  translation_source: authored
+  usage: "de shows origin and possession: la casa de Ana = Ana's house. de + el = del."
+  tags: [function-word]
+- id: sfz-0035
+  position: 35
+  headword: dónde
+  pos: adverb
+  meaning: where (in questions)
+  example: "¿Dónde estás?"
+  target: "Dónde"
+  translation: "Where are you?"
+  source: tatoeba:2998
+  translation_source: tatoeba:2168
+  usage: "Location uses estar: ¿Dónde está? ¿De dónde eres? = Where are you from?"
+  tags: [question, places]
+- id: sfz-0036
+  position: 36
+  headword: aquí
+  pos: adverb
+  meaning: here
+  example: "¡Aquí están!"
+  target: "Aquí"
+  translation: "Here they are!"
+  source: tatoeba:1701689
+  translation_source: tatoeba:1700064
+  usage: "aquí = here, near the speaker. acá means much the same and is common in Latin America."
+  tags: [places]
+- id: sfz-0037
+  position: 37
+  headword: ya
+  pos: adverb
+  meaning: already; now
+  example: "Ya estoy aquí."
+  target: "Ya"
+  translation: "I'm here now."
+  source: tatoeba:6682426
+  translation_source: authored
+  usage: "ya means already or now; ya no means not any more. ¡Ya! can also mean “That's enough!” or “Done!”"
+  tags: [time]
+- id: sfz-0038
+  position: 38
+  headword: ir
+  pos: verb
+  meaning: to go
+  example: "¡Ya voy!"
+  target: "voy"
+  translation: "I'm coming!"
+  source: tatoeba:1391633
+  translation_source: tatoeba:5228926
+  forms: "voy (I go) · vas · va · vamos (we go; let's go) · van · past: fui, fue"
+  usage: "¡Ya voy! (literally “I'm already going”) is how you say “Coming!”. ir is very irregular."
+  tags: [core-verb, movement]
+- id: sfz-0039
+  position: 39
+  headword: a
+  pos: preposition
+  meaning: to, at
+  example: "Voy a casa."
+  target: "a"
+  translation: "I'm going home."
+  source: tatoeba:4417819
+  translation_source: tatoeba:773453
+  usage: "a shows direction (a casa) and time (a las dos). a + el = al: Voy al centro."
+  more: "a also comes before a person who is the object of a verb: Veo a Ana (I see Ana). This “personal a” has no English translation."
+  tags: [function-word, movement]
+- id: sfz-0040
+  position: 40
+  headword: hacer
+  pos: verb
+  meaning: to do, to make
+  example: "¿Qué haces?"
+  target: "haces"
+  translation: "What are you doing?"
+  source: tatoeba:4052592
+  translation_source: tatoeba:16492
+  forms: "hago (I do) · haces · hace · hacemos · hacen · past: hice, hizo"
+  usage: "One verb for both do and make. It also describes weather: Hace calor = It's hot."
+  tags: [core-verb]
+- id: sfz-0041
+  position: 41
+  headword: nada
+  pos: pronoun
+  meaning: nothing; (not) anything
+  example: "No hago nada."
+  target: "nada"
+  translation: "I'm not doing anything."
+  source: tatoeba:3293571
+  translation_source: adapted from tatoeba:2271830
+  usage: "Spanish uses double negatives: No hago nada = I do nothing. De nada = you're welcome."
+  tags: [function-word]
+- id: sfz-0042
+  position: 42
+  headword: también
+  pos: adverb
+  meaning: also, too
+  example: "Yo también estoy bien."
+  target: "también"
+  translation: "I'm fine too."
+  source: tatoeba:449930
+  translation_source: tatoeba:262357
+  usage: "Yo también = Me too. For a negative, use tampoco: Yo tampoco = Me neither."
+  tags: [function-word]
+- id: sfz-0043
+  position: 43
+  headword: pero
+  pos: conjunction
+  meaning: but
+  example: "Gracias, pero no."
+  target: "pero"
+  translation: "Thanks, but no."
+  source: tatoeba:1244482
+  translation_source: tatoeba:12069223
+  usage: "pero = but. Don't confuse it with perro (dog): one r is a single tap, rr is rolled."
+  tags: [function-word]
+- id: sfz-0044
+  position: 44
+  headword: ahora
+  pos: adverb
+  meaning: now
+  example: "¡Ahora no!"
+  target: "Ahora"
+  translation: "Not now!"
+  source: tatoeba:1745746
+  translation_source: tatoeba:1745743
+  usage: "The h is silent: a-O-ra. In Mexico ahorita (right now, in a moment) is very common."
+  tags: [time]
+- id: sfz-0045
+  position: 45
+  headword: hoy
+  pos: adverb
+  meaning: today
+  example: "Hoy estoy bien."
+  target: "Hoy"
+  translation: "I'm doing well today."
+  source: tatoeba:1055477
+  translation_source: tatoeba:1123557
+  usage: "The h is silent: say “oy”."
+  tags: [time]
+- id: sfz-0046
+  position: 46
+  headword: mañana
+  pos: adverb
+  meaning: tomorrow
+  example: "Mañana voy a tu casa."
+  target: "Mañana"
+  translation: "Tomorrow I'm going to your house."
+  source: authored
+  translation_source: authored
+  usage: "mañana = tomorrow; la mañana = the morning. Hasta mañana = See you tomorrow."
+  tags: [time]
+- id: sfz-0047
+  position: 47
+  headword: día
+  pos: noun
+  gender: m
+  display: el día
+  meaning: day
+  example: "¡Buenos días!"
+  target: "días"
+  translation: "Good morning!"
+  source: tatoeba:403913
+  translation_source: tatoeba:329713
+  usage: "día ends in -a but is masculine: el día, buenos días. Buenos días is the greeting until about midday."
+  tags: [time, greetings]
+- id: sfz-0048
+  position: 48
+  headword: noche
+  pos: noun
+  gender: f
+  display: la noche
+  meaning: night; evening
+  example: "¡Buenas noches!"
+  target: "noches"
+  translation: "Good night!"
+  source: tatoeba:528431
+  translation_source: tatoeba:426950
+  usage: "Buenas noches is both “good evening” and “good night”. Buenas tardes covers the afternoon."
+  tags: [time, greetings]
+- id: sfz-0049
+  position: 49
+  headword: amigo
+  pos: noun
+  gender: m/f
+  display: el amigo · la amiga
+  meaning: friend
+  example: "Él es mi amigo."
+  target: "amigo"
+  translation: "He is my friend."
+  source: tatoeba:453876
+  translation_source: tatoeba:298009
+  forms: "amigo (male friend) · amiga (female friend) · amigos (friends)"
+  usage: "A mixed group uses the masculine plural: mis amigos."
+  tags: [people]
+- id: sfz-0050
+  position: 50
+  headword: hombre
+  pos: noun
+  gender: m
+  display: el hombre
+  meaning: man
+  example: "Él ya es un hombre."
+  target: "hombre"
+  translation: "He's already a man."
+  source: tatoeba:503620
+  translation_source: tatoeba:1808
+  usage: "The h is silent: OM-bre. ¡Hombre! can also be an exclamation, like “Come on!”"
+  tags: [people]
+- id: sfz-0051
+  position: 51
+  headword: mujer
+  pos: noun
+  gender: f
+  display: la mujer
+  meaning: woman
+  example: "Ella es una mujer muy buena."
+  target: "mujer"
+  translation: "She's a very good woman."
+  source: authored
+  translation_source: authored
+  usage: "The j is a breathy sound from the throat, like a strong h. mi mujer can also mean my wife, but mi esposa is more neutral."
+  tags: [people]
+- id: sfz-0052
+  position: 52
+  headword: niño
+  pos: noun
+  gender: m/f
+  display: el niño · la niña
+  meaning: child; boy (niña = girl)
+  example: "Él ya no es un niño."
+  target: "niño"
+  translation: "He's not a boy anymore."
+  source: tatoeba:459177
+  translation_source: tatoeba:716114
+  forms: "niño (boy) · niña (girl) · niños (children)"
+  usage: "ñ sounds like the ny in canyon."
+  tags: [people, family]
+- id: sfz-0053
+  position: 53
+  headword: comer
+  pos: verb
+  meaning: to eat
+  example: "Él come mucho."
+  target: "come"
+  translation: "He eats a lot."
+  source: tatoeba:452959
+  translation_source: tatoeba:291622
+  forms: "como (I eat) · comes · come · comemos · comen"
+  usage: "In Mexico comer also means to have the main midday meal: ¿A qué hora comes?"
+  tags: [food-drink, everyday-verb]
+- id: sfz-0054
+  position: 54
+  headword: comida
+  pos: noun
+  gender: f
+  display: la comida
+  meaning: food; meal
+  example: "La comida está muy buena."
+  target: "comida"
+  translation: "The food is very good."
+  source: tatoeba:11835857
+  translation_source: authored
+  usage: "In Mexico la comida is also the main meal of the day, eaten in the afternoon."
+  tags: [food-drink]
+- id: sfz-0055
+  position: 55
+  headword: poder
+  pos: verb
+  meaning: can, to be able to
+  example: "¡No puede ser!"
+  target: "puede"
+  translation: "It can't be!"
+  source: tatoeba:2704
+  translation_source: tatoeba:1501
+  forms: "puedo (I can) · puedes · puede · podemos · pueden"
+  usage: "poder + infinitive: ¿Puedo ir? = Can I go? The stem changes o → ue: poder → puedo."
+  tags: [core-verb]
+- id: sfz-0056
+  position: 56
+  headword: hablar
+  pos: verb
+  meaning: to speak, to talk
+  example: "¿De qué estás hablando?"
+  target: "hablando"
+  translation: "What are you talking about?"
+  source: tatoeba:2961
+  translation_source: tatoeba:2066
+  forms: "hablo (I speak) · hablas · habla · hablamos · hablan · hablando (speaking)"
+  usage: "estar + -ando/-iendo describes what is happening right now: estás hablando = you are talking."
+  tags: [everyday-verb, communication]
+- id: sfz-0057
+  position: 57
+  headword: español
+  pos: noun
+  gender: m
+  display: el español
+  meaning: Spanish (language); Spaniard
+  example: "¿Hablas español?"
+  target: "español"
+  translation: "Do you speak Spanish?"
+  source: tatoeba:1550980
+  translation_source: tatoeba:719306
+  usage: "Names of languages are masculine and not capitalised: el español, el inglés. As an adjective: española (Spanish, feminine)."
+  more: "Spanish is also called castellano, especially in Spain and parts of South America."
+  tags: [communication]
+- id: sfz-0058
+  position: 58
+  headword: poco
+  pos: adjective
+  meaning: little, not much; (un poco) a bit
+  example: "Hablo un poco de español."
+  target: "poco"
+  translation: "I speak a little Spanish."
+  source: tatoeba:541290
+  translation_source: tatoeba:875742
+  forms: "poco, poca, pocos, pocas · un poco (de) = a little"
+  usage: "un poco = a little (positive); poco = not much (negative): Hablo poco = I don't talk much."
+  tags: [description, function-word]
+- id: sfz-0059
+  position: 59
+  headword: saber
+  pos: verb
+  meaning: to know (facts); to know how to
+  example: "Ya no sé qué hacer."
+  target: "sé"
+  translation: "I don't know what to do anymore."
+  source: tatoeba:2648
+  translation_source: tatoeba:1443
+  forms: "sé (I know) · sabes · sabe · sabemos · saben"
+  usage: "saber is for facts and skills (Sé nadar = I can swim). For knowing people and places Spanish uses conocer."
+  more: "sé (I know) has an accent to tell it apart from the pronoun se."
+  tags: [core-verb]
+- id: sfz-0060
+  position: 60
+  headword: ver
+  pos: verb
+  meaning: to see; to watch
+  example: "Yo no vi nada."
+  target: "vi"
+  translation: "I didn't see anything."
+  source: tatoeba:497573
+  translation_source: adapted from tatoeba:256395
+  forms: "veo (I see) · ves · ve · vemos · ven · past: vi (I saw), vio (he/she saw)"
+  usage: "ver also means to watch: ver la tele. A ver… = Let's see…"
+  tags: [everyday-verb]
+- id: sfz-0061
+  position: 61
+  headword: que
+  pos: conjunction
+  meaning: that
+  example: "Sé que ella sabe."
+  target: "que"
+  translation: "I know that she knows."
+  source: tatoeba:1687745
+  translation_source: tatoeba:1687478
+  usage: "Unlike English “that”, que is never left out: Sé que sabe = I know (that) she knows. qué with an accent means what."
+  tags: [function-word]
+- id: sfz-0062
+  position: 62
+  headword: me
+  pos: pronoun
+  meaning: me, to me; myself
+  example: "¿Me quieres?"
+  target: "Me"
+  translation: "Do you love me?"
+  source: tatoeba:460405
+  translation_source: tatoeba:321497
+  usage: "me goes before a conjugated verb (Me quieres) and is attached to commands and infinitives (Dame = Give me)."
+  tags: [pronoun]
+- id: sfz-0063
+  position: 63
+  headword: te
+  pos: pronoun
+  meaning: you, to you; yourself (informal)
+  example: "Te quiero."
+  target: "Te"
+  translation: "I love you."
+  source: tatoeba:2639
+  translation_source: tatoeba:1434
+  usage: "te is the object form of tú. Te quiero is the everyday “I love you” for family, friends and partners."
+  tags: [pronoun]
+- id: sfz-0064
+  position: 64
+  headword: gustar
+  pos: verb
+  meaning: "to like (literally: to please)"
+  example: "Me gusta mucho."
+  target: "gusta"
+  translation: "I like it very much."
+  source: tatoeba:2823
+  translation_source: tatoeba:1647
+  forms: "me gusta (I like it) · te gusta (you like it) · le gusta (he/she likes it) · me gustan (I like them)"
+  usage: "The thing you like is the subject: Me gusta el café = coffee pleases me. With a plural thing: Me gustan los perros."
+  tags: [everyday-verb, feelings]
+- id: sfz-0065
+  position: 65
+  headword: grande
+  pos: adjective
+  meaning: big, large; great
+  example: "Tu casa es muy grande."
+  target: "grande"
+  translation: "Your house is very big."
+  source: authored
+  translation_source: authored
+  forms: "grande, grandes · gran before a singular noun: un gran día (a great day)"
+  usage: "Same form for masculine and feminine. Before a noun, gran often means great rather than big."
+  tags: [description]
+- id: sfz-0066
+  position: 66
+  headword: pequeño
+  pos: adjective
+  meaning: small, little
+  example: "Mi casa es pequeña."
+  target: "pequeña"
+  translation: "My house is small."
+  source: tatoeba:2038367
+  translation_source: tatoeba:1765227
+  forms: "pequeño, pequeña, pequeños, pequeñas"
+  usage: "Adjectives match the noun: casa is feminine, so pequeña. In Mexico chico is also common for small."
+  tags: [description]
+- id: sfz-0067
+  position: 67
+  headword: dar
+  pos: verb
+  meaning: to give
+  example: "Dame agua, por favor."
+  target: "Dame"
+  translation: "Give me some water, please."
+  source: tatoeba:6706951
+  translation_source: authored
+  forms: "doy (I give) · das · da · damos · dan · dame (give me) · past: di, dio"
+  usage: "Object pronouns attach to commands: da + me = dame (give me)."
+  tags: [core-verb]
+- id: sfz-0068
+  position: 68
+  headword: este
+  pos: determiner
+  meaning: this (+ noun)
+  example: "Este café es muy bueno."
+  target: "Este"
+  translation: "This coffee is very good."
+  source: authored
+  translation_source: authored
+  forms: "este (masculine) · esta (feminine) · estos, estas (these)"
+  usage: "este goes before a noun and matches it: este café, esta casa. On its own for an idea or thing, use esto."
+  region: "In Mexico este… is also a filler word, like “um…”."
+  tags: [function-word]
+- id: sfz-0069
+  position: 69
+  headword: eso
+  pos: pronoun
+  meaning: that (thing)
+  example: "¡Eso es!"
+  target: "Eso"
+  translation: "That's right!"
+  source: tatoeba:781049
+  translation_source: tatoeba:433490
+  usage: "eso points to a thing or idea and never goes before a noun: ¿Qué es eso? Before a noun use ese: ese libro."
+  tags: [function-word]
+- id: sfz-0070
+  position: 70
+  headword: lo
+  pos: pronoun
+  meaning: it, him (object)
+  example: "Ya lo vi."
+  target: "lo"
+  translation: "I already saw it."
+  source: tatoeba:1701698
+  translation_source: tatoeba:1700485
+  forms: "lo (it, him) · la (it, her) · los, las (them)"
+  usage: "lo goes before a conjugated verb: Lo sé = I know (it). It attaches to commands and infinitives: hazlo, verlo."
+  tags: [pronoun]
+- id: sfz-0071
+  position: 71
+  headword: nosotros
+  pos: pronoun
+  meaning: we; us (after a preposition)
+  example: "Nosotros estamos bien."
+  target: "Nosotros"
+  translation: "We're fine."
+  source: authored
+  translation_source: authored
+  forms: "nosotros (men or mixed group) · nosotras (women only)"
+  usage: "Like yo, it is usually left out: Estamos bien. Use it for emphasis or contrast."
+  tags: [pronoun, people]
+- id: sfz-0072
+  position: 72
+  headword: ustedes
+  pos: pronoun
+  meaning: you (plural, all of you)
+  example: "¿Y ustedes?"
+  target: "ustedes"
+  translation: "And you all?"
+  source: tatoeba:4621017
+  translation_source: adapted from tatoeba:524168
+  usage: "In Latin America ustedes is the plural of both tú and usted, for friends and strangers alike. Verbs use the ellos form: ustedes están."
+  region: "Spain uses vosotros for informal plural you; you will hear it in Spanish films and series."
+  tags: [pronoun, people]
+- id: sfz-0073
+  position: 73
+  headword: ellos
+  pos: pronoun
+  meaning: they; them (after a preposition)
+  example: "Ellos están en casa."
+  target: "Ellos"
+  translation: "They're at home."
+  source: authored
+  translation_source: authored
+  forms: "ellos (men or mixed group) · ellas (women only)"
+  usage: "Usually left out unless needed for clarity: Están en casa."
+  tags: [pronoun, people]
+- id: sfz-0074
+  position: 74
+  headword: con
+  pos: preposition
+  meaning: with
+  example: "Estoy con él."
+  target: "con"
+  translation: "I'm with him."
+  source: tatoeba:1296790
+  translation_source: tatoeba:3436420
+  usage: "With me and with you have special forms: conmigo, contigo."
+  tags: [function-word]
+- id: sfz-0075
+  position: 75
+  headword: para
+  pos: preposition
+  meaning: for; (in order) to
+  example: "¿Para qué son?"
+  target: "Para"
+  translation: "What are they for?"
+  source: tatoeba:1713340
+  translation_source: tatoeba:41954
+  usage: "para points to a purpose, recipient or destination: para ti (for you), para comer (to eat). por covers cause, exchange and route."
+  tags: [function-word]
+- id: sfz-0076
+  position: 76
+  headword: o
+  pos: conjunction
+  meaning: or
+  example: "¿Sí o no?"
+  target: "o"
+  translation: "Yes or no?"
+  source: tatoeba:564505
+  translation_source: tatoeba:562905
+  usage: "Before a word starting with an “o” sound, o becomes u: siete u ocho."
+  tags: [function-word]
+- id: sfz-0077
+  position: 77
+  headword: quién
+  pos: pronoun
+  meaning: who (in questions)
+  example: "No sé quién es."
+  target: "quién"
+  translation: "I don't know who he is."
+  source: tatoeba:534280
+  translation_source: tatoeba:260118
+  forms: "quién (one person) · quiénes (more than one)"
+  usage: "The qu sounds like k: kee-EN. ¿De quién es? = Whose is it?"
+  tags: [question, people]
+- id: sfz-0078
+  position: 78
+  headword: porque
+  pos: conjunction
+  meaning: because
+  example: "Estoy aquí porque quiero."
+  target: "porque"
+  translation: "I'm here because I want to be."
+  source: tatoeba:2156017
+  translation_source: tatoeba:1890998
+  usage: "One word, no accent: porque = because. The question “why?” is two words with an accent: ¿por qué?"
+  tags: [function-word]
+- id: sfz-0079
+  position: 79
+  headword: dinero
+  pos: noun
+  gender: m
+  display: el dinero
+  meaning: money
+  example: "¿Tienes dinero?"
+  target: "dinero"
+  translation: "Do you have any money?"
+  source: tatoeba:685497
+  translation_source: tatoeba:69208
+  usage: "Uncountable, like English money: mucho dinero."
+  region: "Colloquial words for money include lana (Mexico) and plata (much of South America)."
+  tags: [money]
+- id: sfz-0080
+  position: 80
+  headword: uno
+  pos: numeral
+  meaning: one
+  example: "¿Tienes uno?"
+  target: "uno"
+  translation: "Do you have one?"
+  source: tatoeba:497500
+  translation_source: tatoeba:16547
+  forms: "uno (counting, or “one” on its own) · un before a masculine noun · una (feminine)"
+  usage: "Before a noun uno shortens to un: un café. Counting: uno, dos, tres."
+  tags: [numbers]
+- id: sfz-0081
+  position: 81
+  headword: dos
+  pos: numeral
+  meaning: two
+  example: "Quiero dos."
+  target: "dos"
+  translation: "I want two."
+  source: tatoeba:8773556
+  translation_source: tatoeba:8773561
+  usage: "Numbers from two up don't change for gender: dos cafés, dos casas."
+  tags: [numbers]
+- id: sfz-0082
+  position: 82
+  headword: tres
+  pos: numeral
+  meaning: three
+  example: "Tengo tres niños."
+  target: "tres"
+  translation: "I have three children."
+  source: tatoeba:2489916
+  translation_source: tatoeba:2360409
+  usage: "Tap the r once, quickly: tres."
+  tags: [numbers]
+- id: sfz-0083
+  position: 83
+  headword: adiós
+  pos: interjection
+  meaning: goodbye
+  example: "Bueno, adiós."
+  target: "adiós"
+  translation: "Well, bye."
+  source: authored
+  translation_source: authored
+  usage: "Informal alternatives: hasta luego (see you later), nos vemos (see you), chao/chau."
+  tags: [greetings]
+- id: sfz-0084
+  position: 84
+  headword: perdón
+  pos: interjection
+  meaning: sorry; excuse me
+  example: "Perdón, no puedo ir."
+  target: "Perdón"
+  translation: "Sorry, I can't go."
+  source: tatoeba:1169617
+  translation_source: adapted from tatoeba:28662
+  usage: "Use perdón to apologise or to get past someone. ¿Perdón? also asks someone to repeat."
+  region: "In Mexico ¿Mande? is the polite way to say “Pardon?”"
+  tags: [greetings]
+- id: sfz-0085
+  position: 85
+  headword: señor
+  pos: noun
+  gender: m
+  display: el señor
+  meaning: sir; Mr.; gentleman
+  example: "Gracias, señor."
+  target: "señor"
+  translation: "Thank you, sir."
+  source: tatoeba:1115783
+  translation_source: tatoeba:710692
+  usage: "Before a surname, it means Mr. and takes el when talking about someone: el señor López. Written abbreviation: Sr."
+  tags: [people]
+- id: sfz-0086
+  position: 86
+  headword: señora
+  pos: noun
+  gender: f
+  display: la señora
+  meaning: ma'am; Mrs.; lady
+  example: "Buenos días, señora."
+  target: "señora"
+  translation: "Good morning, ma'am."
+  source: authored
+  translation_source: authored
+  usage: "A polite way to address a woman, especially an older or married one. Written abbreviation: Sra."
+  tags: [people]
+- id: sfz-0087
+  position: 87
+  headword: mamá
+  pos: noun
+  gender: f
+  display: la mamá
+  meaning: mom, mum
+  example: "¿Dónde está mamá?"
+  target: "mamá"
+  translation: "Where's Mom?"
+  source: tatoeba:687631
+  translation_source: adapted from tatoeba:687630
+  usage: "Stress on the last syllable: ma-MÁ. Without the accent, mama means breast."
+  tags: [family]
+- id: sfz-0088
+  position: 88
+  headword: papá
+  pos: noun
+  gender: m
+  display: el papá
+  meaning: dad
+  example: "Buenas noches, papá."
+  target: "papá"
+  translation: "Good night, Dad."
+  source: tatoeba:7251970
+  translation_source: authored
+  usage: "Stress on the last syllable: pa-PÁ. mis papás = my parents (Latin America)."
+  tags: [family]
+- id: sfz-0089
+  position: 89
+  headword: familia
+  pos: noun
+  gender: f
+  display: la familia
+  meaning: family
+  example: "Mi familia está en México."
+  target: "familia"
+  translation: "My family is in Mexico."
+  source: authored
+  translation_source: authored
+  usage: "familia is singular in Spanish, so its verb is too: Mi familia está bien."
+  tags: [family]
+- id: sfz-0090
+  position: 90
+  headword: todo
+  pos: pronoun
+  meaning: all; everything
+  example: "Gracias, es todo."
+  target: "todo"
+  translation: "Thanks, that's all."
+  source: tatoeba:2828
+  translation_source: tatoeba:1653
+  forms: "todo, toda, todos (everyone), todas · todo el día = all day"
+  usage: "todos on its own means everyone: Todos están aquí. ¿Todo bien? = Everything OK?"
+  tags: [function-word]
+- id: sfz-0091
+  position: 91
+  headword: por
+  pos: preposition
+  meaning: for; by; through; because of
+  example: "Gracias por todo."
+  target: "por"
+  translation: "Thanks for everything."
+  source: tatoeba:878507
+  translation_source: tatoeba:2107841
+  usage: "Thank someone for something with por. por covers cause, exchange, route and time of day (por la mañana); para covers purpose and destination."
+  tags: [function-word]
+- id: sfz-0092
+  position: 92
+  headword: algo
+  pos: pronoun
+  meaning: something; anything (in questions)
+  example: "¿Quieres algo?"
+  target: "algo"
+  translation: "Do you want anything?"
+  source: tatoeba:1289763
+  translation_source: tatoeba:16449
+  usage: "In questions algo can mean anything. Before an adjective it means rather: algo difícil (rather hard)."
+  tags: [function-word]
+- id: sfz-0093
+  position: 93
+  headword: más
+  pos: adverb
+  meaning: more
+  example: "¿No quiere más café?"
+  target: "más"
+  translation: "Won't you have some more coffee?"
+  source: tatoeba:1702656
+  translation_source: tatoeba:31308
+  usage: "más (accent) = more; also forms comparisons: más grande = bigger. ¿Algo más? = Anything else?"
+  tags: [function-word]
+- id: sfz-0094
+  position: 94
+  headword: tiempo
+  pos: noun
+  gender: m
+  display: el tiempo
+  meaning: time; weather
+  example: "No tenemos tiempo."
+  target: "tiempo"
+  translation: "We don't have time."
+  source: tatoeba:534183
+  translation_source: tatoeba:449441
+  usage: "tiempo is time as an amount (No tengo tiempo). A time on the clock is la hora; an occasion is una vez."
+  tags: [time]
+- id: sfz-0095
+  position: 95
+  headword: trabajo
+  pos: noun
+  gender: m
+  display: el trabajo
+  meaning: work; job
+  example: "Me gusta mucho mi trabajo."
+  target: "trabajo"
+  translation: "I like my job very much."
+  source: tatoeba:2950
+  translation_source: tatoeba:2007
+  usage: "trabajo is also “I work” (from trabajar): Trabajo aquí. Context tells you which."
+  tags: [work]
+- id: sfz-0096
+  position: 96
+  headword: por qué
+  pos: expression
+  meaning: why
+  example: "¿Por qué no?"
+  target: "Por qué"
+  translation: "Why not?"
+  source: tatoeba:504549
+  translation_source: tatoeba:30545
+  usage: "Two words with an accent for the question; porque (one word) answers it: because."
+  tags: [question, expression]
+- id: sfz-0097
+  position: 97
+  headword: trabajar
+  pos: verb
+  meaning: to work
+  example: "Tienes que trabajar más."
+  target: "trabajar"
+  translation: "You have to work more."
+  source: tatoeba:473499
+  translation_source: adapted from tatoeba:2448
+  forms: "trabajo (I work) · trabajas · trabaja · trabajamos · trabajan"
+  usage: "tener que + infinitive = to have to: Tengo que trabajar."
+  tags: [work, everyday-verb]
+- id: sfz-0098
+  position: 98
+  headword: decir
+  pos: verb
+  meaning: to say, to tell
+  example: "¿Sabes qué quiero decir?"
+  target: "decir"
+  translation: "Do you know what I mean?"
+  source: tatoeba:1136636
+  translation_source: tatoeba:321488
+  forms: "digo (I say) · dices · dice · decimos · dicen · past: dije, dijo"
+  usage: "querer decir = to mean (literally “to want to say”). Dime = tell me."
+  tags: [core-verb, communication]
+- id: sfz-0099
+  position: 99
+  headword: vivir
+  pos: verb
+  meaning: to live
+  example: "¿Dónde vives?"
+  target: "vives"
+  translation: "Where do you live?"
+  source: tatoeba:6144
+  translation_source: tatoeba:370708
+  forms: "vivo (I live) · vives · vive · vivimos · viven"
+  usage: "v and b sound the same in Spanish: vivir sounds like bibir, with soft b's."
+  tags: [everyday-verb, home]
+- id: sfz-0100
+  position: 100
+  headword: lo siento
+  pos: expression
+  meaning: I'm sorry
+  example: "¡Lo siento mucho!"
+  target: "Lo siento"
+  translation: "I'm really sorry!"
+  source: tatoeba:458748
+  translation_source: tatoeba:458061
+  usage: "A sincere apology; literally “I feel it” (from sentir). For a small slip or to get past someone, use perdón or disculpe."
+  tags: [greetings, expression]
