@@ -1020,6 +1020,7 @@
   translation: "Did you see the video I sent you?"
   source: "authored"
   translation_source: "authored"
+  resolve: {viste: ver}
   usage: "Masculine: el video. Pronounced bi-DE-o in Latin America."
   region: "Latin America says video (stress on de); Spain writes and says vídeo (stress on ví)."
   tags: [media]

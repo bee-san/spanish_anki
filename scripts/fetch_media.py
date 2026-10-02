@@ -33,6 +33,18 @@ SENTENCE_LIMITS = (0.5, 16.0)
 TTS_LABEL = 'Synthetic · Mexican Spanish voice (Microsoft Dalia)'
 
 
+SPOKEN_EQUIVALENT = str.maketrans({'¡': ' ', '!': ' ', '¿': ' ', '?': ' ', '.': ' ', ',': ' ', ';': ' ', ':': ' ',
+                                   '"': ' ', '“': ' ', '”': ' ', '«': ' ', '»': ' ', '…': ' ', '—': ' ', '–': ' '})
+OLD_ACCENTS = {'éste': 'este', 'ésta': 'esta', 'éstos': 'estos', 'éstas': 'estas', 'ése': 'ese', 'ésa': 'esa',
+               'ésos': 'esos', 'ésas': 'esas', 'aquél': 'aquel', 'aquélla': 'aquella', 'sólo': 'solo'}
+
+
+def spoken_form(text: str) -> str:
+    """Text as pronounced: case, punctuation and pre-2010 accents on éste/sólo do not change the audio."""
+    tokens = nfc(text).lower().translate(SPOKEN_EQUIVALENT).split()
+    return ' '.join(OLD_ACCENTS.get(t, t) for t in tokens)
+
+
 def lingualibre_index(approved: dict) -> dict[str, list[tuple[int, str, str]]]:
     """word (lowercase) -> [(preference, speaker, title)] for approved speakers."""
     titles = json.loads(TITLES.read_text(encoding='utf-8'))
@@ -88,10 +100,13 @@ def plan_audio(entries, use_human: bool):
         jobs.append(word_job)
         example = nfc(entry['example'])
         sentence_job = {'entry': entry, 'role': 'sentence', 'text': example, 'kind': 'synthetic'}
-        m = re.fullmatch(r'tatoeba:(\d+)', str(entry['source']))
+        m = re.fullmatch(r'(?:adapted from )?tatoeba:(\d+)', str(entry['source']))
         if use_human and m:
             sentence = corpus.get(int(m.group(1)))
-            if sentence and nfc(sentence.text) == example:
+            if sentence and (nfc(sentence.text) == example or spoken_form(sentence.text) == spoken_form(example)):
+                if nfc(sentence.text) != example:
+                    sentence_job['note'] = (f'Recording of Tatoeba #{sentence.id} “{sentence.text}”; the example only '
+                                            'modernises spelling or punctuation, which does not change the audio.')
                 approved = [a for a in sentence.approved_audio if a['user'] in spk['tatoeba']]
                 if approved:
                     a = approved[0]
@@ -194,7 +209,8 @@ def main() -> None:
             'original_bytes': original.stat().st_size, 'processing': details,
             'retrieved_at': old['retrieved_at'] if old and old.get('original_sha256') == original_sha else media.now(),
             'review_status': 'automated checks passed; native listening review pending' if not problems else 'failed: ' + '; '.join(problems),
-            'notes': ('Bare headword; the answer also shows the article.' if job['role'] == 'word' and entry['pos'] == 'noun' else ''),
+            'notes': job.get('note') or ('Bare headword; the answer also shows the article.'
+                                         if job['role'] == 'word' and entry['pos'] == 'noun' else ''),
         }
         return record, problems
 

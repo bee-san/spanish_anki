@@ -14,7 +14,7 @@ DOMINANT_READING = {
     'voy': 'ir', 'vas': 'ir', 'va': 'ir', 'vamos': 'ir', 'van': 'ir', 'como': 'como', 'nada': 'nada',
     'casa': 'casa', 'para': 'para', 'entre': 'entre', 'sobre': 'sobre', 'trabajo': 'trabajo',
     'cuenta': 'cuenta', 'vino': 'vino', 'siento': 'sentir', 'llamo': 'llamarse', 'llamas': 'llamarse',
-    'quedo': 'quedarse', 've': 'ver', 'ven': 'venir', 'sea': 'ser', 'seas': 'ser', 'sean': 'ser',
+    'quedo': 'quedarse', 've': 'ver', 'ves': 'ver', 'sea': 'ser', 'seas': 'ser', 'sean': 'ser',
     'una': 'un', 'medio': 'medio', 'bajo': 'bajo', 'claro': 'claro', 'hecho': 'hacer',
 }
 
@@ -244,7 +244,10 @@ class Analyzer:
             return cands
         prev = lowered[i - 1] if i > 0 else ''
         prev2 = lowered[i - 2] if i > 1 else ''
-        with_pronoun = prev in REFLEXIVE_CLITICS or (prev in ('lo', 'la', 'los', 'las') and prev2 in REFLEXIVE_CLITICS)
+        word = lowered[i]
+        attached = any(word.endswith(c) and len(word) > len(c) + 2 for c in ('me', 'te', 'se', 'nos'))
+        with_pronoun = (prev in REFLEXIVE_CLITICS or attached
+                        or (prev in ('lo', 'la', 'los', 'las') and prev2 in REFLEXIVE_CLITICS))
         if with_pronoun:
             return cands
         return {c: t for c, t in cands.items() if c not in reflexives} or cands

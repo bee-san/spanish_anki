@@ -67,9 +67,11 @@ GROUPS: dict[str, list[str]] = {
     'cien': ['cien'], 'mil': ['mil', 'miles'], 'cero': ['cero'], 'hace': ['hace'],
     'medio': ['medio', 'media', 'medios', 'medias'], 'junto': ['junto', 'junta', 'juntos', 'juntas'],
 }
-CONTRACTIONS = {'al': ['a', 'el'], 'del': ['de', 'el']}
+CONTRACTIONS = {'al': ['a', 'el'], 'del': ['de', 'el'], 'conmigo': ['con', 'mí'], 'contigo': ['con', 'ti']}
 CLITICS = ['me', 'te', 'se', 'nos', 'lo', 'la', 'los', 'las', 'le', 'les', 'os']
 REFLEXIVE_CLITICS = {'me', 'te', 'se', 'nos'}
+VERB_PERSON_TAGS = {'first-person', 'second-person', 'third-person', 'infinitive', 'gerund', 'imperative',
+                    'indicative', 'subjunctive'}
 DETERMINERS = {'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'mi', 'mis', 'tu', 'tus', 'su', 'sus',
                'este', 'esta', 'estos', 'estas', 'ese', 'esa', 'esos', 'esas', 'aquel', 'aquella',
                'nuestro', 'nuestra', 'nuestros', 'nuestras', 'otro', 'otra', 'cada', 'mucho', 'mucha',
@@ -236,6 +238,13 @@ class Lexicon:
     def candidates(self, token: str) -> dict[str, list[list[str]]]:
         form = lower(token)
         found = dict(self.form_map.get(form, {}))
+        if form in found and len(found) > 1:
+            # A word that is itself a headword (mamá, madre, comida, señora) is not read as a
+            # gender/number variant or participle of another headword (papá, padre, comer, señor).
+            def inflectional_only(tag_lists):
+                return all(not any(t in tags for t in VERB_PERSON_TAGS) for tags in tag_lists)
+            found = {lemma: tags for lemma, tags in found.items()
+                     if lemma == form or not inflectional_only(tags)}
         return found
 
     def split_clitics(self, token: str) -> list[tuple[str, list[str]]]:
@@ -295,6 +304,7 @@ def describe(tags_options: list[list[str]], headword: str, form: str, subject: s
                       'usted': 'él/ella/usted', 'nosotros': 'nosotros', 'nosotras': 'nosotros',
                       'ustedes': 'ellos/ustedes', 'ellos': 'ellos/ustedes', 'ellas': 'ellos/ustedes'}.get(subject, '')
     readings = []
+    both_genders = any('feminine' in t for t in tags_options) and any('masculine' in t for t in tags_options)
     for tags in tags_options:
         tense = next((name for keys, name in TENSES if all(k in tags for k in keys)), '')
         person = next((name for (p, n), name in PERSON.items() if p in tags and n in tags), '')
@@ -309,7 +319,7 @@ def describe(tags_options: list[list[str]], headword: str, form: str, subject: s
         if not tense and not person:
             noun_like = not any(k in tags for k in ('masculine',)) or 'plural' in tags
             number = 'plural' if 'plural' in tags else ''
-            gender = 'feminine' if 'feminine' in tags else ('masculine' if 'masculine' in tags and 'plural' in tags and False else '')
+            gender = 'feminine' if 'feminine' in tags and not both_genders and 'masculine' not in tags else ''
             parts = [p for p in (gender, number) if p]
             if parts:
                 readings.append((60, '', ' · '.join(parts)))

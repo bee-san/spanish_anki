@@ -1231,13 +1231,12 @@
   gender: f
   display: "la cabeza"
   meaning: "head"
-  example: "Cuidado con la cabeza."
+  example: "¡Usa la cabeza!"
   target: "cabeza"
-  translation: "Mind your head."
-  source: tatoeba:461121
-  translation_source: tatoeba:460628
-  resolve: {cuidado: cuidar}
-  usage: "Body parts usually take the article, not my or your: Me duele la cabeza = My head hurts. ¡Cuidado con…! = Watch out for…"
+  translation: "Use your head!"
+  source: tatoeba:4009439
+  translation_source: tatoeba:1894373
+  usage: "Body parts usually take the article, not my or your: Me duele la cabeza = My head hurts."
   tags: [body]
 - id: sfz-0397
   position: 397

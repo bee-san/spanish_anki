@@ -163,11 +163,11 @@
   gender: f
   display: "la vez"
   meaning: "time (occasion)"
-  example: "No pasará otra vez."
+  example: "Lo vi una vez."
   target: "vez"
-  translation: "It won't happen again."
-  source: tatoeba:1704819
-  translation_source: tatoeba:1702534
+  translation: "I saw it once."
+  source: authored
+  translation_source: authored
   forms: "una vez (once) · dos veces (twice) · a veces (sometimes)"
   usage: "vez counts occasions; time as an amount is tiempo. Plural veces: the z becomes c."
   tags: [time]
