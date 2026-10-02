@@ -1345,7 +1345,7 @@
   example: "Toma tu pastilla."
   target: "pastilla"
   translation: "Take your pill."
-  form_notes: {Toma: "tú command: take"}
+  form_notes: {Toma: "tú · command"}
   source: tatoeba:11497415
   translation_source: tatoeba:11497410
   usage: "Medicine is taken with tomar: tomar una pastilla. Also a small candy or lozenge: pastillas para la tos."
@@ -1374,7 +1374,7 @@
   example: "¡Mira, hay un conejo!"
   target: "conejo"
   translation: "Look, there's a rabbit!"
-  form_notes: {Mira: "tú command: look"}
+  form_notes: {Mira: "tú · command"}
   source: tatoeba:1672066
   translation_source: tatoeba:1671948
   usage: "A female rabbit is una coneja; a bunny is un conejito. The Easter Bunny is el Conejo de Pascua."

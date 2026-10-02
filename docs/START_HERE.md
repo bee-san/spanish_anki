@@ -32,10 +32,14 @@ Some clients keep your existing preset instead of importing ours. If the deck sh
 Your first three cards are **hola**, **gracias** and **sí**.
 
 1. **Front.** You see *hola* in large type and the sentence *¡**Hola**!* with the word highlighted. Try to understand it. Don't worry if a card is completely new: on a new word, simply reveal the answer and learn it.
+
+   ![Card 17 (querer): the front on a phone](images/front-phone.png)
 2. **Show the answer.** The meaning comes first: *hello, hi*. Two recordings play automatically: first the word, then the sentence. Replay either with its own button.
 3. **Read the sentence and its translation.** Notes below explain the form used, a useful contrast, or a trap.
 4. **Listen and imitate once.** Say the word and the sentence out loud, copying the recording.
 5. **Grade.** Press **Again** if you didn't know what the word meant here. Press **Good** if you did.
+
+   ![Card 17 (querer): the answer on a phone](images/answer-phone.png)
 
 ### How to grade
 
@@ -56,8 +60,8 @@ Your first three cards are **hola**, **gracias** and **sí**.
 
 ## 5. About the recordings
 
-- **Word recordings:** Mexican speakers from Lingua Libre where they recorded that word; otherwise a clearly labelled Mexican synthetic voice (Microsoft *Dalia*).
-- **Sentence recordings:** a native Chilean speaker from Tatoeba where his recording matches the sentence exactly; otherwise the same Mexican synthetic voice.
+- **Word recordings:** 258 words are recorded by Lingua Libre volunteers — 254 by two Mexican speakers, 4 by speakers from Costa Rica and Peru. The other 1,242 use a clearly labelled Mexican synthetic voice (Microsoft *Dalia*).
+- **Sentence recordings:** 542 sentences are recorded by a native Chilean speaker from Tatoeba (his recording matches the sentence exactly); the other 958 use the same Mexican synthetic voice.
 - Labels on every card tell you which is which. Chilean and Mexican Spanish share the key features below (s for c/z, y for ll); Chilean speech is often faster and may soften s at the end of syllables.
 
 ## 6. Pronunciation in five minutes
@@ -98,6 +102,6 @@ At three new cards per study day, introducing all 1,500 words takes about **500 
 
 ## 9. What has and hasn't been checked
 
-Every card passed automated checks: exact counts, progression (one new word per example after card 100), sources, noun genders against Wiktionary, audio decoding and loudness, and import, rendering and scheduling in Anki's own engine. Two independent language passes reviewed every entry. **A native speaker has not yet listened to every recording or proofread every note**, and testing on AnkiDroid/AnkiMobile devices is still pending. The included *Language Review* page lets a native speaker check and export corrections.
+Every card passed automated checks: exact counts, progression (one new word per example after card 100), sources, noun genders against Wiktionary, audio decoding, loudness and a speech-recognition comparison with the text, and import, rendering and scheduling in Anki's own engine. Entries were drafted with AI assistance and then checked by a second, independent AI review. **No native speaker has yet listened to every recording or proofread every note**, and testing on AnkiDroid/AnkiMobile devices is still pending. The included *Language Review* page lets a native speaker check and export corrections.
 
 ¡Mucha suerte! — Good luck!

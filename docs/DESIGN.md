@@ -19,6 +19,18 @@ One note = one recognition card. The task is always the same: *What does this me
 
 The templates contain **no JavaScript**: collapsing uses `<details>`, audio uses Anki's own players, and everything works on desktop, AnkiDroid and AnkiMobile.
 
+## Screenshots
+
+Rendered from the real templates (`scripts/validate_visuals.py`), phone width 390 px:
+
+| Front | Answer | Dark mode | Details open |
+| --- | --- | --- | --- |
+| ![Front](images/front-phone.png) | ![Answer](images/answer-phone.png) | ![Dark mode](images/answer-phone-dark.png) | ![Details](images/answer-details-phone.png) |
+
+Desktop: ![Desktop](images/desktop-front-and-answer.png)
+
+Narrowest phone (320 px) with the longest headword and all details expanded: [narrow-320-long-word.png](images/narrow-320-long-word.png). Card HTML produced by Anki's own template engine: [native-anki-render.png](images/native-anki-render.png).
+
 ## Visual design
 
 - Warm cream paper, dark brown ink, terracotta for the top rule and highlight underline, teal for audio and links.
@@ -27,16 +39,24 @@ The templates contain **no JavaScript**: collapsing uses `<details>`, audio uses
 - Phone first: a single 620 px column, fluid target size (`clamp`), wrapping for long words, larger tap targets on audio buttons, and a narrower layout below 380 px.
 - Dark mode (`.nightMode` / `.night_mode`) uses a separate, separately checked palette.
 
-WCAG contrast ratios (computed by `scripts/validate_visuals.py`; AA requires 4.5 for text):
+WCAG contrast ratios measured by `scripts/validate_visuals.py` (AA requires 4.5:1 for text, 3:1 for the play icon):
 
 | Pair | Light | Dark |
 | --- | ---: | ---: |
-| ink on paper | see `build/visual-validation.json` | |
-| muted on paper / surface | ≥ 4.5 | ≥ 4.5 |
-| terracotta, teal on paper | ≥ 4.5 | ≥ 4.5 |
-| ink on highlight | ≥ 4.5 | ≥ 4.5 |
+| ink on paper | 14.11 | 14.52 |
+| muted on paper | 6.44 | 8.78 |
+| ink on surface | 15.05 | 13.26 |
+| muted on surface | 6.87 | 8.02 |
+| terracotta on paper | 5.66 | 7.67 |
+| teal on paper | 6.12 | 9.74 |
+| teal on surface | 6.53 | 8.9 |
+| ink on hl-bg | 11.63 | 9.88 |
+| ink on panel | 13.06 | 12.76 |
+| muted on panel | 5.96 | 7.71 |
+| terracotta on surface | 6.04 | 7.0 |
+| surface on teal | 6.53 | 8.9 |
 
-(The validation fails the build if any pair drops below its minimum; exact values are in the validation report.)
+The validation fails if any pair drops below its minimum.
 
 ## Note type, identities and scheduling
 

@@ -431,7 +431,7 @@
   translation: "Let's consider the worst that could happen."
   source: tatoeba:2559
   translation_source: tatoeba:1353
-  form_notes: {pensemos: "nosotros · command (let’s think)", podría: "él/ella/usted · conditional"}
+  form_notes: {pensemos: "nosotros · command (let's)", podría: "él/ella/usted · conditional"}
   forms: "peor · peores · lo peor (the worst thing)"
   usage: "peor replaces “más malo”. lo + adjective = the … thing: lo peor = the worst (part)."
   tags: [description]

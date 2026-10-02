@@ -806,7 +806,7 @@
   translation_source: tatoeba:23925
   forms: "bailo (I dance) · bailas · baila · bailamos · bailan"
   usage: "The -emos/-amos subjunctive forms mean “let's”: cantemos, bailemos. In speech, vamos a bailar is just as common."
-  form_notes: {bailemos: "nosotros · “let's” command", cantemos: "nosotros · “let's” command"}
+  form_notes: {bailemos: "nosotros · command (let's)", cantemos: "nosotros · command (let's)"}
   tags: [media, everyday-verb]
 - id: sfz-0364
   position: 364

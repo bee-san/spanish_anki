@@ -374,7 +374,7 @@
   meaning: "behind"
   example: "¡Mira detrás de ti!"
   target: "detrás"
-  form_notes: {Mira: "look (tú command)"}
+  form_notes: {Mira: "tú · command"}
   translation: "Look behind you!"
   source: "tatoeba:474262"
   translation_source: "tatoeba:473820"
@@ -767,7 +767,7 @@
   meaning: "a while, a short time"
   example: "Descansemos un rato."
   target: "rato"
-  form_notes: {Descansemos: "nosotros · “let's” command"}
+  form_notes: {Descansemos: "nosotros · command (let's)"}
   translation: "Let's rest for a while."
   source: "tatoeba:970762"
   translation_source: "adapted from tatoeba:40027"
@@ -879,7 +879,7 @@
   meaning: "to cross"
   example: "Crucemos la calle."
   target: "Crucemos"
-  form_notes: {Crucemos: "nosotros · “let's” command"}
+  form_notes: {Crucemos: "nosotros · command (let's)"}
   translation: "Let's cross the street."
   source: "tatoeba:501936"
   translation_source: "tatoeba:280435"
@@ -1330,7 +1330,7 @@
   meaning: "radio (set)"
   example: "Apaga el radio, por favor."
   target: "radio"
-  form_notes: {Apaga: "turn off (tú command)"}
+  form_notes: {Apaga: "tú · command"}
   translation: "Turn off the radio, please."
   source: "tatoeba:4474932"
   translation_source: "tatoeba:29754"

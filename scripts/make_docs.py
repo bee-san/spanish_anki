@@ -139,6 +139,14 @@ def inline(text: str) -> str:
     return re.sub(r'`([^`]+)`', r'<code>\1</code>', text)
 
 
+def image(alt: str, src: str) -> str:
+    """Embed a docs/ image as a data URI so the offline guide works anywhere."""
+    import base64
+    path = ROOT / 'docs' / src
+    data = base64.b64encode(path.read_bytes()).decode()
+    return f'<img class="shot" alt="{e(alt)}" src="data:image/png;base64,{data}">'
+
+
 def markdown(source: str) -> str:
     out, lines, i = [], source.splitlines(), 0
     while i < len(lines):
@@ -146,7 +154,10 @@ def markdown(source: str) -> str:
         if not line.strip():
             i += 1
             continue
-        if m := re.match(r'(#{1,3}) (.*)', line):
+        if m := re.match(r'\s*!\[([^\]]*)\]\(([^)]+)\)\s*$', line):
+            out.append(image(m.group(1), m.group(2)))
+            i += 1
+        elif m := re.match(r'(#{1,3}) (.*)', line):
             level = len(m.group(1))
             out.append(f'<h{level}>{inline(m.group(2))}</h{level}>')
             i += 1
@@ -164,11 +175,18 @@ def markdown(source: str) -> str:
         elif re.match(r'(- |\d+\. )', line):
             ordered = bool(re.match(r'\d+\. ', line))
             items = []
-            while i < len(lines) and re.match(r'(- |\d+\. )', lines[i]):
-                items.append(re.sub(r'^(- |\d+\. )', '', lines[i]))
+            while i < len(lines) and (re.match(r'(- |\d+\. )', lines[i]) or (items and (
+                    not lines[i].strip() and i + 1 < len(lines) and lines[i + 1].startswith('   ')
+                    or lines[i].startswith('   ')))):
+                if re.match(r'(- |\d+\. )', lines[i]):
+                    items.append(inline(re.sub(r'^(- |\d+\. )', '', lines[i])))
+                elif m := re.match(r'\s*!\[([^\]]*)\]\(([^)]+)\)\s*$', lines[i]):
+                    items[-1] += image(m.group(1), m.group(2))
+                elif lines[i].strip():
+                    items[-1] += ' ' + inline(lines[i].strip())
                 i += 1
             tag = 'ol' if ordered else 'ul'
-            out.append(f'<{tag}>' + ''.join(f'<li>{inline(x)}</li>' for x in items) + f'</{tag}>')
+            out.append(f'<{tag}>' + ''.join(f'<li>{x}</li>' for x in items) + f'</{tag}>')
         else:
             para = []
             while i < len(lines) and lines[i].strip() and not re.match(r'(#{1,3} |\||- |\d+\. )', lines[i]):
@@ -186,6 +204,7 @@ GUIDE_CSS = '''
 .table-wrap{overflow-x:auto}.guide table{border-collapse:collapse;width:100%;font-size:16px}
 .guide td,.guide th{border-bottom:1px solid #e3d5c1;padding:8px;text-align:left;vertical-align:top}
 .guide em{font-family:"SFZ Literata",serif;font-style:normal;color:#a3442a}
+.guide img.shot{display:block;width:100%;max-width:340px;margin:14px auto;border-radius:16px;box-shadow:0 2px 10px rgba(0,0,0,.15)}
 body.guide-body{background:#e9e1d3;margin:0}
 @media(max-width:480px){.guide{padding:18px 14px 40px;font-size:17px}.guide h1{font-size:30px}}
 '''
@@ -409,6 +428,9 @@ def main() -> None:
                 shutil.copyfile(deck.MEDIA / name, media_dir / name)
     for font in deck.FONT_FILES:
         shutil.copyfile(deck.FONTS / font, media_dir / font)
+    referenced = {name for n in notes for name in n['audio'].values() if name} | set(deck.FONT_FILES)
+    for stale in [p for p in media_dir.iterdir() if p.name not in referenced]:
+        stale.unlink()
     preview(notes, PREVIEW / 'Card_Preview.html', 'Spanish From Zero · all cards')
     preview(notes[: deck.PILOT_SIZE], PREVIEW / 'Pilot_Preview.html', 'Spanish From Zero · pilot (30 cards)')
     guide()

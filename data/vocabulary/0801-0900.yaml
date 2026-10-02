@@ -927,7 +927,7 @@
   source: tatoeba:3765076
   translation_source: tatoeba:3735969
   usage: "Also a celebrity: una estrella de cine (always la, even for a man). ll sounds like y in Mexico: es-TRE-ya."
-  form_notes: {Mira: "tú command of mirar (look!)"}
+  form_notes: {Mira: "tú · command"}
   tags: [nature]
 - id: sfz-0869
   position: 869
@@ -1007,7 +1007,7 @@
   translation_source: authored
   forms: "agarro (I grab) · agarras · agarra · agarramos · agarran"
   usage: "The everyday Latin American verb for grabbing or taking: agarrar un taxi. ¡Agárrate! = Hold on tight!"
-  form_notes: {Agarra: "tú command of agarrar (take!)"}
+  form_notes: {Agarra: "tú · command"}
   region: "In Spain coger is used here; in much of Latin America coger is vulgar, so use agarrar or tomar."
   tags: [everyday-verb]
 - id: sfz-0875
@@ -1021,7 +1021,7 @@
   source: tatoeba:965121
   translation_source: tatoeba:718898
   forms: "amenazo (I threaten) · amenazas · amenaza · amenazamos · amenazan"
-  form_notes: {amenaces: "negative tú command of amenazar (don't threaten)"}
+  form_notes: {amenaces: "tú · negative command"}
   usage: "No + subjunctive is the negative command: no amenaces. z becomes c before e. la amenaza = threat."
   tags: [communication]
 - id: sfz-0876
@@ -1356,7 +1356,7 @@
   translation: "Don't throw stones."
   source: tatoeba:1258042
   translation_source: tatoeba:272226
-  form_notes: {tires: "negative tú command of tirar (don't throw)"}
+  form_notes: {tires: "tú · negative command"}
   usage: "piedra is the everyday word for a stone or rock; a very large rock is una roca. de piedra = made of stone."
   tags: [nature]
 - id: sfz-0900

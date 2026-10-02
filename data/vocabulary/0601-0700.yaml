@@ -25,7 +25,7 @@
   source: "tatoeba:2696"
   translation_source: "tatoeba:1493"
   usage: "Usually los demás (the others, other people) or lo demás (the rest, everything else). Also before a noun: los demás niños."
-  form_notes: {esperes: "don't expect (negative tú command)"}
+  form_notes: {esperes: "tú · negative command"}
   tags: [function-word, people]
 - id: "sfz-0603"
   position: 603
@@ -179,7 +179,7 @@
   source: "tatoeba:451625"
   translation_source: "tatoeba:277657"
   usage: "poner atención (Latin America) or prestar atención = to pay attention. con atención = carefully. Plural atenciones, no accent."
-  form_notes: {escuche: "listen (usted command)"}
+  form_notes: {escuche: "usted · command"}
   tags: [communication]
 - id: "sfz-0614"
   position: 614
@@ -410,7 +410,7 @@
   source: "tatoeba:3628565"
   translation_source: "tatoeba:2648989"
   usage: "Also heaven: ir al cielo. mi cielo is also an affectionate “darling”."
-  form_notes: {mira: "look (tú command)"}
+  form_notes: {mira: "tú · command"}
   tags: [nature]
 - id: "sfz-0631"
   position: 631
@@ -558,7 +558,7 @@
   source: "tatoeba:1699510"
   translation_source: "adapted from tatoeba:31435"
   usage: "¡Adelante! invites someone in or on. As a place it means forward, ahead. de ahora en adelante = from now on."
-  form_notes: {toma: "take (tú command)"}
+  form_notes: {toma: "tú · command"}
   tags: [expression, places]
 - id: "sfz-0642"
   position: 642
@@ -653,7 +653,7 @@
   source: "tatoeba:1126389"
   translation_source: "adapted from tatoeba:23859"
   usage: "el fuego is fire or a flame. A building or forest fire is un incendio. ¿Tienes fuego? = Do you have a light?"
-  form_notes: {apaga: "put out (tú command)"}
+  form_notes: {apaga: "tú · command"}
   tags: [home, nature]
 - id: "sfz-0649"
   position: 649
@@ -922,7 +922,7 @@
   translation_source: "authored"
   forms: "disculpe (excuse me, formal) · disculpa (informal) · disculparse (to apologize)"
   usage: "Disculpe gets a stranger's attention or apologizes. Disculpa with friends. disculparse = to apologize."
-  form_notes: {disculpe: "excuse me (usted command)"}
+  form_notes: {disculpe: "usted · command"}
   tags: [expression, communication]
 - id: "sfz-0669"
   position: 669
@@ -1103,7 +1103,7 @@
   translation_source: "tatoeba:477387"
   forms: "abandono · abandonas · abandona · abandonamos · abandonan · no abandones (don't leave)"
   usage: "Stronger than dejar: to leave for good, desert, or give up: abandonar la escuela (to drop out of school)."
-  form_notes: {abandones: "don't leave (negative tú command)"}
+  form_notes: {abandones: "tú · negative command"}
   tags: [everyday-verb]
 - id: "sfz-0682"
   position: 682
@@ -1270,7 +1270,7 @@
   forms: "me visto (I get dressed) · te vistes · se viste · nos vestimos · se visten · past: se vistió"
   usage: "Stem change e → i: me visto. vestirse de = to dress as or in: vestirse de negro. el vestido = dress."
   more: "Careful: visto is also the participle of ver (he visto = I have seen), and viste is the past of ver (¿Viste? = Did you see?)."
-  form_notes: {espera: "wait (tú command)"}
+  form_notes: {espera: "tú · command"}
   tags: [reflexive, clothes]
 - id: "sfz-0694"
   position: 694
@@ -1336,7 +1336,7 @@
   translation: "The dog got out again."
   source: "authored"
   translation_source: "authored"
-  forms: "escapo · escapas · escapa · escapamos · escapan · past: se escapó"
+  forms: "escaparse: me escapo · te escapas · se escapa · nos escapamos · se escapan · past: se escapó (got away)"
   usage: "Often escaparse for people and pets getting away. ¡Me escapé! can also mean I slipped out for a while."
   tags: [everyday-verb, movement]
 - id: "sfz-0699"

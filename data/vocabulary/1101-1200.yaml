@@ -259,7 +259,7 @@
   translation_source: authored
   forms: "positivo · positiva · positivos · positivas"
   usage: "Also used for test results: Salió positivo = It came out positive. Opposite: negativo."
-  form_notes: {trata: "tú command of tratar: try (to)"}
+  form_notes: {trata: "tú · command"}
   tags: [description, feelings]
 - id: sfz-1120
   position: 1120
@@ -512,7 +512,7 @@
   source: tatoeba:1705565
   translation_source: tatoeba:1553500
   usage: "tomar asiento = to take a seat (polite). ¿Está libre este asiento? = Is this seat free? Related: sentarse."
-  form_notes: {tome: "usted command of tomar: take (a seat)"}
+  form_notes: {tome: "usted · command"}
   tags: [transport, home]
 - id: sfz-1138
   position: 1138
@@ -649,7 +649,7 @@
   translation_source: tatoeba:29839
   forms: "león · leones (plural, no accent) · leona · leonas"
   usage: "The accent drops in the plural: leones. León is also a city in Guanajuato, Mexico."
-  form_notes: {animales: "plural of animal"}
+  form_notes: {animales: "plural"}
   tags: [animals]
 - id: sfz-1148
   position: 1148
@@ -787,7 +787,7 @@
   source: tatoeba:463431
   translation_source: tatoeba:461955
   usage: "clara + mente. In everyday speech, claro is often used as an adverb too: Habla claro = Speak clearly."
-  form_notes: {habla: "tú command of hablar: speak"}
+  form_notes: {habla: "tú · command"}
   tags: [communication]
 - id: sfz-1158
   position: 1158
@@ -1212,7 +1212,7 @@
   source: tatoeba:453847
   translation_source: tatoeba:327350
   usage: "Also a city block in many countries: a dos manzanas = two blocks away. In Mexico cuadra is more common for blocks."
-  form_notes: {compra: "tú command of comprar: buy"}
+  form_notes: {compra: "tú · command"}
   tags: [food-drink]
 - id: sfz-1189
   position: 1189
@@ -1282,7 +1282,7 @@
   translation_source: authored
   forms: "vigilo · vigilas · vigila · vigilamos · vigilan · vigilé (I watched)"
   usage: "For supervising or guarding, not watching TV (ver). el / la vigilante = security guard."
-  form_notes: {vigila: "tú command of vigilar: keep an eye on"}
+  form_notes: {vigila: "tú · command"}
   tags: [everyday-verb]
 - id: sfz-1194
   position: 1194

@@ -624,7 +624,7 @@
   translation: "Consult your doctor."
   source: tatoeba:4600490
   translation_source: tatoeba:3735710
-  form_notes: {consulta: "tú command: consult!"}
+  form_notes: {consulta: "tú · command"}
   usage: "Use a before a person: consultar a un médico. Without a, it means look up: consultar el diccionario. A doctor's appointment is una consulta."
   tags: [everyday-verb, health]
 - id: sfz-1247
@@ -713,7 +713,7 @@
   meaning: "honest"
   example: "Seamos honestos."
   target: "honestos"
-  form_notes: {seamos: "nosotros · command (let's be)"}
+  form_notes: {seamos: "nosotros · command (let's)"}
   translation: "Let's be honest."
   source: tatoeba:1920658
   translation_source: "adapted from tatoeba:1904816"
@@ -1163,7 +1163,7 @@
   translation: "Take the treasure and take good care of it."
   source: tatoeba:1694541
   translation_source: tatoeba:3763418
-  form_notes: {toma: "tú command: take!"}
+  form_notes: {toma: "tú · command"}
   usage: "Also a term of endearment for a loved one: ¿Estás bien, tesoro? = Are you OK, sweetheart?"
   tags: [money, feelings]
 - id: sfz-1287

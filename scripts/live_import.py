@@ -59,6 +59,18 @@ def deck_counts(anki: AnkiConnect) -> dict[str, dict]:
     return counts
 
 
+def scheduling_snapshot(anki: AnkiConnect) -> tuple[dict, dict]:
+    """Scheduling state of every card outside this deck, and the latest review id per deck."""
+    cards = anki('findCards', query=f'-"deck:{DECK}"')
+    state = {}
+    for i in range(0, len(cards), 500):
+        for card in anki('cardsInfo', cards=cards[i:i + 500]):
+            state[card['cardId']] = [card.get(k) for k in ('deckName', 'reps', 'lapses', 'interval', 'due', 'queue', 'type')]
+    latest = {name: anki('getLatestReviewID', deck=name) for name in anki('deckNames')
+              if name != DECK and not name.startswith(DECK + '::')}
+    return state, latest
+
+
 def verify_archive(path: Path) -> dict:
     with zipfile.ZipFile(path) as archive:
         bad = archive.testzip()
@@ -90,6 +102,7 @@ def main() -> None:
               'package_sha256': hashlib.sha256(package.read_bytes()).hexdigest()}
     before = deck_counts(anki)
     report['decks_before'] = before
+    schedule_before, reviews_before = scheduling_snapshot(anki)
     if any(name == DECK or name.startswith(DECK + '::') for name in before):
         report['note'] = 'Deck already present: this is an update import; scheduling is kept.'
 
@@ -148,6 +161,13 @@ def main() -> None:
                and before[n] != after.get(n)}
     if changed:
         raise RuntimeError(f'unrelated decks changed: {changed}')
+    schedule_after, reviews_after = scheduling_snapshot(anki)
+    if schedule_after != schedule_before:
+        moved = [c for c in schedule_before if schedule_after.get(c) != schedule_before[c]]
+        raise RuntimeError(f'scheduling changed for {len(moved)} unrelated cards, e.g. {moved[:3]}')
+    if any(reviews_after.get(name) != latest for name, latest in reviews_before.items()):
+        raise RuntimeError('review history of an unrelated deck changed')
+    report['unrelated_scheduling_preserved'] = {'cards_checked': len(schedule_before), 'review_history_unchanged': True}
     report.update(imported={'deck': DECK, 'notes': len(notes), 'cards': len(cards), 'new_cards': len(new),
                             'audio_files_present': len(sounds), 'fonts_present': True, 'teaching_order': True},
                   preset=preset, unrelated_decks_preserved=len(before) - (1 if DECK in before else 0))
