@@ -1,5 +1,7 @@
 # Spanish From Zero · 1.5K
 
+[![Discord](https://img.shields.io/discord/754001738184392704?logo=discord&label=Discord)](https://discord.skerritt.blog)
+
 ## Project status
 
 **Version 1.0.0 is built and released.** Download it from the [v1.0.0 release](https://github.com/bee-san/spanish_anki/releases/tag/v1.0.0):
